@@ -37,6 +37,10 @@ Rscript fsqca_run_v7.R          # writes result_v7.txt, xyplot_core_v7.{pdf,png}
 cd figures/fig1-1
 python make_fig1_1.py           # Korean labels
 python make_fig1_1.py --lang en # English labels
+
+# Figure 4-1 (after the R script; Python >= 3.9, pandas, matplotlib)
+cd figures/fig4-1
+python make_fig4_1.py           # Korean and English, PNG and PDF
 ```
 
 Calibration rules are in `european_cases_coding_v6.xlsx` (sheet 코딩기준) and Table 3-1 of the paper;
