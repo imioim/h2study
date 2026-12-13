@@ -13,7 +13,7 @@ try(invisible(Sys.setlocale("LC_CTYPE", "C.UTF-8")), silent = TRUE)
 d0 <- read.csv("fsqca_input_v7.csv", encoding = "UTF-8", check.names = FALSE, stringsAsFactors = FALSE)
 names(d0)[1] <- sub("^﻿", "", names(d0)[1])
 conds <- c("PORT","GRID","OFFTAKE","LOCAL","SMALL","SUPPORT")
-d0 <- d0[, c("id","case","country","status","exclude_candidate","project_group","phase_keep", conds, "OUT","OUT_v6")]
+d0 <- d0[, c("id","case","country","status","exclude_candidate","project_group","phase_keep", conds, "ONSHORE", "OUT","OUT_v6")]
 d47 <- d0
 d   <- subset(d0, exclude_candidate == 0)          # 본 분석 40건
 d$NOUT <- 1 - d$OUT; d47$NOUT <- 1 - d47$OUT
@@ -102,6 +102,11 @@ d_nodemo <- subset(d, status != "DEMO")
 cat("\n(j) no-DEMO N =", nrow(d_nodemo), "\n")
 run_out(d_nodemo, conds, 2, 0.75, "(j) DEMO excluded, 37 cases")
 run_nout(d_nodemo, conds, 2, 0.75, "(j) DEMO excluded, 37 cases")
+
+# (k) 수전해 위치(ONSHORE: 육상 1 / 해상 0)를 일곱째 조건으로 추가
+conds7 <- c(conds, "ONSHORE")
+run_out(d, conds7, 2, 0.75, "(k) 7 conditions incl. ONSHORE")
+run_nout(d, conds7, 2, 0.75, "(k) 7 conditions incl. ONSHORE")
 
 # 4. 그림 4-1: 핵심 조합 소속값 대 결과 소속값 ------------------------------
 d$CORE <- pmin(d$OFFTAKE, d$SMALL, d$SUPPORT)
