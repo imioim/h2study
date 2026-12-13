@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it as below."
+title: "h2study: data and code for 'Conditions for the Realization of Offshore-Wind-Coupled Electrolysis Projects in Europe and Implications for Korea's Hydrogen Policy: An fsQCA of 40 European Cases'"
+type: dataset
+authors:
+  - family-names: "Im"
+    given-names: "Jeong-hyuk"
+    affiliation: "Department of Science and Technology Policy, Ajou University"
+repository-code: "https://github.com/imioim/h2study"
+license: "MIT AND CC-BY-4.0"
+version: "0.1.0"
+date-released: "2026-12-13"
+keywords:
+  - green hydrogen
+  - offshore wind
+  - electrolysis
+  - fsQCA
+  - hydrogen policy
+  - Korea

@@ -1,0 +1,58 @@
+# h2study — Data and code for the paper on offshore-wind-coupled electrolysis projects in Europe (fsQCA)
+
+**Paper (working title)**
+Conditions for the Realization of Offshore-Wind-Coupled Electrolysis Projects in Europe and Implications for Korea's Hydrogen Policy: An fsQCA of 40 European Cases
+(유럽 해상풍력 연계 수전해 사업의 성립 조건과 한국 수소정책에의 함의 — 유럽 사례 40건의 퍼지셋 질적비교분석)
+
+**Author** Im Jeong-hyuk (임정혁), Department of Science and Technology Policy, Ajou University
+
+This repository holds every data file, coding table, script and output used in the paper, so that the
+analysis can be re-run and the coding checked. It is a self-contained extract of the author's wider
+research repository (https://github.com/imioim/hydrogen); the full 96-page study and the data for the
+companion papers (site/cost analysis, EU–Korea legal comparison) remain there.
+
+## Contents
+
+| Path | What it is | Used in |
+|---|---|---|
+| `data/00_source/IEA_Hydrogen_Production_Projects_Database_2026-06.xlsx` | IEA Hydrogen Production Projects Database, June 2026 edition (CC BY 4.0, unchanged) | §1.1, §2.3, §3.1 |
+| `data/01_european_cases/european_cases_coding_v6.xlsx` | Coding table of the 47 candidate cases (40 analysed + 7 excluded) with the evidence for every membership score; sheet 코딩표 | §3.1–3.2, Supplement S3 |
+| `data/01_european_cases/fsqca_input_v7.csv` | fsQCA input (40 main cases + 7 robustness cases). `OUT` = commercial-scale realization (demo = 0.4); `OUT_v6` = earlier coding (demo = 0.6); `project_group`/`phase_keep` for the phase-collapsed robustness run | §3.2, §4 |
+| `data/01_european_cases/fsqca_run_v7.R` | R script: necessity tests, truth table, conservative/parsimonious/intermediate solutions, negated outcome, all robustness runs (a)–(j), XY-plot data | §4, Supplement S4 |
+| `data/01_european_cases/result_v7.txt` | Full R output (added after the run) | §4, Supplement S4 |
+| `data/02_population_78/europe78_features_v2.xlsx` | 78 European electrolysis projects ≥ 50 MW (22 realized, 56 not realized): seven features per project with sources; sheet 표2-1 집계 = Table 2-1 | §2.3, Supplement S2 |
+| `data/03_korea/korea_coding_tables_v3.xlsx` | 16 Korean renewable-electrolysis projects coded on the European scale (not used in fsQCA; comparison only) | §3.4, §5, Supplement S5 |
+| `data/03_korea/offshore_permits_list_2026-10.csv` | Korean offshore-wind generation licences, tabulated from the Electricity Regulatory Commission register (2026-10-28) | §1.1 |
+| `figures/fig1-1/` | Figure 1-1 (trend of European electrolysis projects by power source), script, data table (ko/en) | §1.1, Supplement S1 |
+| `figures/fig4-1/` | Figure 4-1 (XY plot of the core combination vs outcome), from `xyplot_core_v7_data.csv` produced by the R script | §4.2 |
+
+## Reproducing the analysis
+
+```bash
+# fsQCA (R >= 4.2, package QCA >= 3.20)
+cd data/01_european_cases
+Rscript fsqca_run_v7.R          # writes result_v7.txt, xyplot_core_v7.{pdf,png}, xyplot_core_v7_data.csv
+
+# Figure 1-1 (Python >= 3.9, openpyxl, matplotlib)
+cd figures/fig1-1
+python make_fig1_1.py           # Korean labels
+python make_fig1_1.py --lang en # English labels
+```
+
+Calibration rules are in `european_cases_coding_v6.xlsx` (sheet 코딩기준) and Table 3-1 of the paper;
+the Korean adaptation of the rules is in `korea_coding_tables_v3.xlsx` (sheet 코딩기준_v3).
+
+## Versions
+
+- `v6` coding tables: outcome calibrated as "facility built" (demo = 0.6); used in the 96-page study.
+- `v7` input/script: outcome recalibrated as "commercial-scale realization" (demo = 0.4) for this paper;
+  conditions and membership scores unchanged.
+
+## Licence
+
+- Code (`*.R`, `*.py`): MIT License.
+- Coding tables, feature tables and figure data produced by the author: CC BY 4.0.
+- `data/00_source/IEA_Hydrogen_Production_Projects_Database_2026-06.xlsx`: © IEA, redistributed under
+  CC BY 4.0 as published by the IEA (https://www.iea.org/data-and-statistics/data-product/hydrogen-production-and-infrastructure-projects-database).
+
+See `LICENSE` and `CITATION.cff`.

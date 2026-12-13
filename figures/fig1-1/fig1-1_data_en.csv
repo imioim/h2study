@@ -1,0 +1,145 @@
+﻿panel,year,power_source,MWel,n
+(a),2015,Offshore wind,0.0,0
+(a),2016,Offshore wind,0.0,0
+(a),2017,Offshore wind,0.0,0
+(a),2018,Offshore wind,0.0,0
+(a),2019,Offshore wind,0.0,0
+(a),2020,Offshore wind,0.0,0
+(a),2021,Offshore wind,0.4,1
+(a),2022,Offshore wind,2.0,1
+(a),2023,Offshore wind,1.0,1
+(a),2024,Offshore wind,18.6,5
+(a),2025,Offshore wind,5.0,1
+(a),2015,Onshore wind,2.8,3
+(a),2016,Onshore wind,0.4,1
+(a),2017,Onshore wind,6.7,2
+(a),2018,Onshore wind,0.2,1
+(a),2019,Onshore wind,3.4,2
+(a),2020,Onshore wind,3.4,3
+(a),2021,Onshore wind,6.0,3
+(a),2022,Onshore wind,0.0,0
+(a),2023,Onshore wind,1.0,1
+(a),2024,Onshore wind,0.0,0
+(a),2025,Onshore wind,27.0,3
+(a),2015,Solar PV,0.1,1
+(a),2016,Solar PV,0.1,1
+(a),2017,Solar PV,0.7,1
+(a),2018,Solar PV,0.6,1
+(a),2019,Solar PV,0.3,1
+(a),2020,Solar PV,0.0,0
+(a),2021,Solar PV,0.6,2
+(a),2022,Solar PV,27.2,7
+(a),2023,Solar PV,15.7,6
+(a),2024,Solar PV,6.0,2
+(a),2025,Solar PV,53.2,2
+(a),2015,Hydropower,0.0,0
+(a),2016,Hydropower,0.0,0
+(a),2017,Hydropower,0.0,0
+(a),2018,Hydropower,0.0,0
+(a),2019,Hydropower,0.0,0
+(a),2020,Hydropower,4.8,4
+(a),2021,Hydropower,0.0,1
+(a),2022,Hydropower,0.0,0
+(a),2023,Hydropower,0.0,0
+(a),2024,Hydropower,10.5,3
+(a),2025,Hydropower,0.0,0
+(a),2015,Mixed/other renewable,0.0,0
+(a),2016,Mixed/other renewable,0.0,0
+(a),2017,Mixed/other renewable,0.2,1
+(a),2018,Mixed/other renewable,0.0,0
+(a),2019,Mixed/other renewable,2.5,2
+(a),2020,Mixed/other renewable,2.5,1
+(a),2021,Mixed/other renewable,5.0,3
+(a),2022,Mixed/other renewable,18.3,6
+(a),2023,Mixed/other renewable,16.7,12
+(a),2024,Mixed/other renewable,46.3,11
+(a),2025,Mixed/other renewable,106.8,8
+(a),2015,Grid/unknown,2.9,14
+(a),2016,Grid/unknown,2.9,8
+(a),2017,Grid/unknown,5.3,6
+(a),2018,Grid/unknown,5.1,14
+(a),2019,Grid/unknown,11.4,15
+(a),2020,Grid/unknown,4.2,8
+(a),2021,Grid/unknown,21.8,10
+(a),2022,Grid/unknown,17.7,8
+(a),2023,Grid/unknown,39.6,17
+(a),2024,Grid/unknown,62.7,8
+(a),2025,Grid/unknown,54.2,7
+(b),2026,Offshore wind,341.0,5
+(b),2027,Offshore wind,400.0,3
+(b),2028,Offshore wind,20.0,1
+(b),2029,Offshore wind,0.0,0
+(b),2026,Onshore wind,147.9,8
+(b),2027,Onshore wind,0.0,0
+(b),2028,Onshore wind,0.0,0
+(b),2029,Onshore wind,0.0,0
+(b),2026,Solar PV,46.7,7
+(b),2027,Solar PV,15.0,2
+(b),2028,Solar PV,0.0,0
+(b),2029,Solar PV,300.0,1
+(b),2026,Hydropower,752.0,4
+(b),2027,Hydropower,31.0,1
+(b),2028,Hydropower,0.0,0
+(b),2029,Hydropower,0.0,0
+(b),2026,Mixed/other renewable,179.6,15
+(b),2027,Mixed/other renewable,292.5,5
+(b),2028,Mixed/other renewable,240.0,3
+(b),2029,Mixed/other renewable,0.0,0
+(b),2026,Grid/unknown,504.2,27
+(b),2027,Grid/unknown,519.0,6
+(b),2028,Grid/unknown,545.0,4
+(b),2029,Grid/unknown,200.0,2
+(c),2027,Offshore wind,2126.9,15
+(c),2028,Offshore wind,3218.6,7
+(c),2029,Offshore wind,3247.7,7
+(c),2030,Offshore wind,14038.5,14
+(c),2031,Offshore wind,200.0,1
+(c),2032,Offshore wind,90.0,1
+(c),2033,Offshore wind,500.0,1
+(c),2034,Offshore wind,3900.0,1
+(c),2035,Offshore wind,12392.0,4
+(c),2027,Onshore wind,272.0,7
+(c),2028,Onshore wind,440.7,9
+(c),2029,Onshore wind,0.0,0
+(c),2030,Onshore wind,4455.0,7
+(c),2031,Onshore wind,350.0,1
+(c),2032,Onshore wind,0.0,0
+(c),2033,Onshore wind,0.0,0
+(c),2034,Onshore wind,0.0,0
+(c),2035,Onshore wind,0.0,0
+(c),2027,Solar PV,335.1,15
+(c),2028,Solar PV,695.0,6
+(c),2029,Solar PV,863.5,5
+(c),2030,Solar PV,6964.4,7
+(c),2031,Solar PV,440.0,2
+(c),2032,Solar PV,1200.0,1
+(c),2033,Solar PV,0.0,0
+(c),2034,Solar PV,0.0,0
+(c),2035,Solar PV,125.0,1
+(c),2027,Hydropower,5.0,1
+(c),2028,Hydropower,0.0,0
+(c),2029,Hydropower,0.0,0
+(c),2030,Hydropower,110.0,2
+(c),2031,Hydropower,0.0,0
+(c),2032,Hydropower,0.0,0
+(c),2033,Hydropower,0.0,0
+(c),2034,Hydropower,0.0,0
+(c),2035,Hydropower,180.0,1
+(c),2027,Mixed/other renewable,4974.1,54
+(c),2028,Mixed/other renewable,2532.7,27
+(c),2029,Mixed/other renewable,4527.7,17
+(c),2030,Mixed/other renewable,7317.4,26
+(c),2031,Mixed/other renewable,294.1,1
+(c),2032,Mixed/other renewable,5997.6,2
+(c),2033,Mixed/other renewable,713.8,2
+(c),2034,Mixed/other renewable,225.0,2
+(c),2035,Mixed/other renewable,580.0,3
+(c),2027,Grid/unknown,2329.8,59
+(c),2028,Grid/unknown,4092.0,51
+(c),2029,Grid/unknown,4505.4,24
+(c),2030,Grid/unknown,10446.8,46
+(c),2031,Grid/unknown,5741.7,15
+(c),2032,Grid/unknown,1145.0,4
+(c),2033,Grid/unknown,780.0,2
+(c),2034,Grid/unknown,800.0,2
+(c),2035,Grid/unknown,783.0,3

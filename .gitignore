@@ -1,0 +1,7 @@
+*.Rhistory
+.RData
+__pycache__/
+*.pyc
+~$*.xlsx
+.DS_Store
+Thumbs.db
