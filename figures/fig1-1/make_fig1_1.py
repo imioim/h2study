@@ -2,7 +2,9 @@
 
 Source: IEA Hydrogen Production Projects Database, June 2026 edition
         (data/00_source/IEA_Hydrogen_Production_Projects_Database_2026-06.xlsx, CC BY 4.0).
-Scope : Europe = EU-27 + GBR, NOR, ISL, CHE; Technology in {ALK, PEM, SOEC, Other Electrolysis}.
+Scope : Europe = EU-27 + GBR, NOR, ISL, CHE; Technology in {ALK, PEM, AEM, SOEC, Other Electrolysis
+        (both spellings in the source), Electrolysis}; the aggregated rows "Other projects from
+        confidential sources" are excluded.
 Panels: (a) Operational + DEMO by year online, 2015-2025 (MWel)
         (b) FID/Construction by expected online year, 2026-2029 (MWel)
         (c) Feasibility study + Concept by expected online year, 2027-2035 (GWel)
@@ -27,7 +29,7 @@ SRC = os.path.join(HERE, '..', '..', 'data', '00_source',
                    'IEA_Hydrogen_Production_Projects_Database_2026-06.xlsx')
 EU = {'AUT','BEL','BGR','HRV','CYP','CZE','DNK','EST','FIN','FRA','DEU','GRC','HUN','IRL','ITA',
       'LVA','LTU','LUX','MLT','NLD','POL','PRT','ROU','SVK','SVN','ESP','SWE','GBR','NOR','ISL','CHE'}
-TECH = {'ALK', 'PEM', 'SOEC', 'Other Electrolysis'}
+TECH = {'ALK', 'PEM', 'AEM', 'SOEC', 'Other Electrolysis', 'Other electrolysis', 'Electrolysis'}
 
 LABELS = {
     'ko': dict(cats=['해상풍력', '육상풍력', '태양광', '수력', '복합·기타 재생', '계통·미상'],
@@ -51,6 +53,8 @@ def load_rows():
     rows = []
     for i, r in enumerate(ws.iter_rows(values_only=True)):
         if i < 2 or r[2] not in EU or str(r[6]) not in TECH:
+            continue
+        if 'confidential' in str(r[1]).lower():
             continue
         rows.append(dict(year=r[3], status=r[5], ptype=str(r[8]), ded=r[9], mw=r[26] or 0))
     return rows

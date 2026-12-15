@@ -1,0 +1,27 @@
+﻿statistic,value,filter
+"electrolysis projects, all statuses",2643,"Technology in {ALK, PEM, AEM, SOEC, Other Electrolysis/Other electrolysis, Electrolysis}; confidential-source aggregate rows excluded"
+of which with capacity (MWel) recorded,2181,"Technology in {ALK, PEM, AEM, SOEC, Other Electrolysis/Other electrolysis, Electrolysis}; confidential-source aggregate rows excluded"
+operational projects,357,"Technology in {ALK, PEM, AEM, SOEC, Other Electrolysis/Other electrolysis, Electrolysis}; confidential-source aggregate rows excluded"
+of which with capacity recorded,345,"Technology in {ALK, PEM, AEM, SOEC, Other Electrolysis/Other electrolysis, Electrolysis}; confidential-source aggregate rows excluded"
+"total capacity of operational projects with capacity, MWel",3699.4,"Technology in {ALK, PEM, AEM, SOEC, Other Electrolysis/Other electrolysis, Electrolysis}; confidential-source aggregate rows excluded"
+"median capacity of operational projects, MWel",1.25,"Technology in {ALK, PEM, AEM, SOEC, Other Electrolysis/Other electrolysis, Electrolysis}; confidential-source aggregate rows excluded"
+projects >= 100 MWel,930,"Technology in {ALK, PEM, AEM, SOEC, Other Electrolysis/Other electrolysis, Electrolysis}; confidential-source aggregate rows excluded"
+of which operational,8,"Technology in {ALK, PEM, AEM, SOEC, Other Electrolysis/Other electrolysis, Electrolysis}; confidential-source aggregate rows excluded"
+operational >= 100 MWel: dedicated renewable power,7,"Technology in {ALK, PEM, AEM, SOEC, Other Electrolysis/Other electrolysis, Electrolysis}; confidential-source aggregate rows excluded"
+operational >= 100 MWel: power type not recorded,1,"Technology in {ALK, PEM, AEM, SOEC, Other Electrolysis/Other electrolysis, Electrolysis}; confidential-source aggregate rows excluded"
+offshore-wind-dedicated projects with capacity recorded,103,"Technology in {ALK, PEM, AEM, SOEC, Other Electrolysis/Other electrolysis, Electrolysis}; confidential-source aggregate rows excluded"
+of which >= 100 MWel,63,"Technology in {ALK, PEM, AEM, SOEC, Other Electrolysis/Other electrolysis, Electrolysis}; confidential-source aggregate rows excluded"
+operational,0,"Technology in {ALK, PEM, AEM, SOEC, Other Electrolysis/Other electrolysis, Electrolysis}; confidential-source aggregate rows excluded"
+FID/Construction,5,"Technology in {ALK, PEM, AEM, SOEC, Other Electrolysis/Other electrolysis, Electrolysis}; confidential-source aggregate rows excluded"
+"of which >= 1,000 MWel",20,"Technology in {ALK, PEM, AEM, SOEC, Other Electrolysis/Other electrolysis, Electrolysis}; confidential-source aggregate rows excluded"
+FID/Construction or operational,0,"Technology in {ALK, PEM, AEM, SOEC, Other Electrolysis/Other electrolysis, Electrolysis}; confidential-source aggregate rows excluded"
+
+operational projects >= 100 MWel,IEA ref,country,power type,renewable type,MWel,end uses (IEA)
+Chifeng Energy Internet of Things Zero Carbon Hydrogen Ammonia Demostration Project- Phase 2,2789,CHN,Dedicated renewable,Others/Various,472.0,Ammonia
+CEEC Songyuan Hydrogen Energy Industrial Park (Green H2-NH3 Integration) Phase 1,2533,CHN,Dedicated renewable,Others/Various,320.0,Ammonia; Methanol
+Goldwind e-methanol project,2603,CHN,Dedicated renewable,Onshore wind,276.1,Methanol
+Sinopec - Kuqa,1124,CHN,Dedicated renewable,Solar PV,260.0,Refining
+Advanced Clean Energy Storage (ACES) ,1712,USA,Dedicated renewable,Others/Various,220.0,Power
+Da'an Jilin Power Wind-Solar-Hydrogen-Ammonia Integration Project,1795,CHN,Dedicated renewable,Others/Various,184.7,Ammonia
+"Ningxia Solar Hydrogen Project, Phase 2",1451,CHN,Dedicated renewable,Solar PV,120.0,Methanol
+"Shenghong Petrochemical 100,00 tons/year Carbon Dioxide to Green Methanol Project",2988,CHN,Other/Unknown,,110.4,Methanol

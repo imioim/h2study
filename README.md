@@ -16,6 +16,7 @@ companion papers (site/cost analysis, EU–Korea legal comparison) remain there.
 | Path | What it is | Used in |
 |---|---|---|
 | `data/00_source/IEA_Hydrogen_Production_Projects_Database_2026-06.xlsx` | IEA Hydrogen Production Projects Database, June 2026 edition (CC BY 4.0, unchanged) | §1.1, §2.3, §3.1 |
+| `data/00_source/summarize_electrolysis.py`, `electrolysis_summary_2026-06.csv` | Global electrolysis counts cited in §1.1 (projects, operational capacity, ≥100 MW, offshore-wind-dedicated) and the list of operational projects ≥100 MW; technology filter = all electrolysis labels, confidential-source aggregate rows excluded | §1.1 (footnote 2) |
 | `data/01_european_cases/european_cases_coding_v6.xlsx` | Coding table of the 47 candidate cases (40 analysed + 7 excluded) with the evidence for every membership score; sheet 코딩표 | §3.1–3.2, Supplement S3 |
 | `data/01_european_cases/fsqca_input_v7.csv` | fsQCA input (40 main cases + 7 robustness cases). `OUT` = commercial-scale realization (demo = 0.4); `OUT_v6` = earlier coding (demo = 0.6); `project_group`/`phase_keep` for the phase-collapsed robustness run | §3.2, §4 |
 | `data/01_european_cases/fsqca_run_v7.R` | R script: necessity tests, truth table, conservative/parsimonious/intermediate solutions, negated outcome, all robustness runs (a)–(j), XY-plot data | §4, Supplement S4 |
@@ -32,6 +33,10 @@ companion papers (site/cost analysis, EU–Korea legal comparison) remain there.
 # fsQCA (R >= 4.2, package QCA >= 3.20)
 cd data/01_european_cases
 Rscript fsqca_run_v7.R          # writes result_v7.txt, xyplot_core_v7.{pdf,png}, xyplot_core_v7_data.csv
+
+# Section 1.1 global counts (Python >= 3.9, openpyxl)
+cd data/00_source
+python summarize_electrolysis.py   # writes electrolysis_summary_2026-06.csv
 
 # Figure 1-1 (Python >= 3.9, openpyxl, matplotlib)
 cd figures/fig1-1
