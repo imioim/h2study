@@ -1,19 +1,31 @@
 cff-version: 1.2.0
-message: "If you use this dataset or code, please cite it as below."
-title: "h2study: data and code for 'Conditions for the Realization of Offshore-Wind-Coupled Electrolysis Projects in Europe and Implications for Korea's Hydrogen Policy: An fsQCA of 40 European Cases'"
+message: "If you use this paper, its data or code, please cite it as below."
 type: dataset
+title: "Conditions for the Realization of Offshore-Wind-Coupled Electrolysis Projects in Europe and Implications for Korea's Hydrogen Policy: An fsQCA of 40 Cases (paper, data and code)"
 authors:
   - family-names: "Im"
-    given-names: "Jeong-hyuk"
-    affiliation: "Department of Science and Technology Policy, Ajou University"
+    given-names: "Junghyuk"
+    affiliation: "Department of Science and Technology Policy, Graduate School, Ajou University"
+version: "1.0.0"
+date-released: "2026-12-15"
+url: "https://imioim.github.io/h2study/"
 repository-code: "https://github.com/imioim/h2study"
 license: "MIT AND CC-BY-4.0"
-version: "0.1.0"
-date-released: "2026-12-13"
 keywords:
+  - production-site-centered hydrogen economy
   - green hydrogen
-  - offshore wind
-  - electrolysis
+  - offshore-wind-coupled electrolysis
   - fsQCA
-  - hydrogen policy
-  - Korea
+  - offtake
+  - public support
+  - Korean hydrogen policy
+abstract: >-
+  Fuzzy-set qualitative comparative analysis of all 40 European projects in the IEA
+  Hydrogen Production Projects Database (June 2026) that couple electrolysis to dedicated
+  offshore wind. The parsimonious solution for commercial-scale realization is the
+  conjunction of secured offtake, small scale and public support (consistency 0.792,
+  coverage 0.456); non-realization is explained by large scale without public support and
+  by grid connection without offtake. None of Korea's 16 renewable-powered electrolysis
+  projects follows the European commercial path. The repository holds the Korean preprint
+  (v4.1), the supplement S1-S5, coding tables, fsQCA input, R script, full output and
+  figure scripts.
