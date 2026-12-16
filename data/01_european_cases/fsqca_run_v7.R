@@ -1,4 +1,4 @@
-# fsQCA 실행 스크립트 v7 (2026-12-13) — 투고 논문 (가)용
+# fsQCA 실행 스크립트 v7 (2026-12-13; 2026-12-16 (l) 추가, HOPE 국가 BEL) — 투고 논문 (가)용
 # v6과 같은 40건·6개 조건. 결과 변수를 '상업 규모의 성립'으로 정의해
 # 실증 사업(status == DEMO) 3건의 OUT을 0.6 -> 0.4로 재보정했다(fsqca_input_v7.csv의 OUT; v6 값은 OUT_v6).
 # 본 분석과 강건성 점검을 한 스크립트에서 모두 실행하고 result_v7.txt에 기록한다.
@@ -107,6 +107,13 @@ run_nout(d_nodemo, conds, 2, 0.75, "(j) DEMO excluded, 37 cases")
 conds7 <- c(conds, "ONSHORE")
 run_out(d, conds7, 2, 0.75, "(k) 7 conditions incl. ONSHORE")
 run_nout(d, conds7, 2, 0.75, "(k) 7 conditions incl. ONSHORE")
+
+# (l) 용량 미발표 3건(Green Fuels Hamburg, RWE–ArcelorMittal, Dogger Bank Green Hydrogen)의 SMALL 1 -> 0.67 (2026-12-16 추가)
+d_unk <- d; sel_unk <- grepl("Green Fuels|RWE-Arcelor|Dogger Bank", d_unk$case)
+cat("\n(l) unknown-capacity cases rescored:", d_unk$case[sel_unk], "\n")
+d_unk$SMALL[sel_unk] <- 0.67
+run_out(d_unk, conds, 2, 0.75, "(l) unknown-capacity SMALL 0.67")
+run_nout(d_unk, conds, 2, 0.75, "(l) unknown-capacity SMALL 0.67")
 
 # 4. 그림 4-1: 핵심 조합 소속값 대 결과 소속값 ------------------------------
 d$CORE <- pmin(d$OFFTAKE, d$SMALL, d$SUPPORT)

@@ -24,7 +24,7 @@ companion papers (site/cost analysis, EU–Korea legal comparison) remain there.
 | `data/01_european_cases/fsqca_run_v7.R` | R script: necessity tests, truth table, conservative/parsimonious/intermediate solutions, negated outcome, all robustness runs (a)–(j), XY-plot data | §4, Supplement S4 |
 | `data/01_european_cases/result_v7.txt` | Full R output (added after the run) | §4, Supplement S4 |
 | `data/02_population_78/europe78_features_v2.xlsx` | 78 European electrolysis projects ≥ 50 MW (22 realized, 56 not realized): seven features per project with sources; sheet 표2-1 집계 = Table 2-1 | §2.3, Supplement S2 |
-| `data/03_korea/korea_coding_tables_v3.xlsx` | 16 Korean renewable-electrolysis projects coded on the European scale (not used in fsQCA; comparison only) | §3.4, §5, Supplement S5 |
+| `data/03_korea/korea_coding_tables_v4.xlsx` | 16 Korean renewable-electrolysis projects coded on the European scale (not used in fsQCA; comparison only) | §3.4, §5, Supplement S5 |
 | `data/03_korea/offshore_permits_list_2026-10.csv` | Korean offshore-wind generation licences, tabulated from the Electricity Regulatory Commission register (2026-10-28) | §1.1 |
 | `figures/fig1-1/` | Figure 1-1 (trend of European electrolysis projects by power source), script, data table (CSV ko/en and `fig1-1_data.xlsx` with pivot tables), PNG/PDF (ko/en) | §1.1, Supplement S1 |
 | `figures/fig4-1/` | Figure 4-1 (XY plot of the core combination vs outcome), from `xyplot_core_v7_data.csv` produced by the R script | §4.2 |
@@ -51,7 +51,7 @@ python make_fig4_1.py           # Korean and English, PNG and PDF
 ```
 
 Calibration rules are in `european_cases_coding_v6.xlsx` (sheet 코딩기준) and Table 3-1 of the paper;
-the Korean adaptation of the rules is in `korea_coding_tables_v3.xlsx` (sheet 코딩기준_v3).
+the Korean adaptation of the rules is in `korea_coding_tables_v4.xlsx` (sheet 코딩기준_v3).
 
 ## Versions
 
