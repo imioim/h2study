@@ -2,7 +2,7 @@
 509,"Hyoffwind Zeebrugge, expansion",BEL,Concept,75.0,100MW (phase 2: 75 MW),,H2,Zeebrugge,소식 없음,2026-12-17 검색에서 2026-06-30 이전 중단·보류·허가 불허 발표를 찾지 못함,제외: 판정 불가,2026-12-17
 1646,HydrGEN I,DEU,Concept,100.0,100 MW,,Ammonia,Weser-Ems,소식 없음,2026-12-17 검색에서 2026-06-30 이전 중단·보류·허가 불허 발표를 찾지 못함,제외: 판정 불가,2026-12-17
 3327,"H2APEX Lubmin, phase 2",DEU,Concept,500.0,600MW (phase 2: 500 MW),,H2,Lubmin,진행 중,위와 같음,제외: 진행 중,2026-12-17
-1805,Nordsee Two Offshore Wind Farm,DEU,Feasibility study,4.0,4MW,2027.0,H2,Aprox location of Nordsee Two Offshore Wind Farm,확인 보류,"EU 혁신기금 N2OWF(9,600만 유로), 풍력단지 2026 건설. 검토 의견이 든 CINEA 워크숍 자료(2025-05-07)는 열람하지 못했고, CINEA 2025-11 기사에는 수소 언급 없음","본 분석 제외(확인 대기), 강건성 검정에만 포함(fsqca_input_v8.csv exclude_candidate 3)",2026-12-17
+1805,Nordsee Two Offshore Wind Farm,DEU,Feasibility study,4.0,4MW,2027.0,H2,Aprox location of Nordsee Two Offshore Wind Farm,수전해 부문 중단 확인(부대설비),CINEA 혁신기금 인허가 워크숍(2025-05-07) N2OWF 발표자료 152쪽: 수전해 설비 작업 중단 결정. 433MW 풍력단지 변전소의 4MW 부대설비(작업선 연료·비상 전원용),제외: 풍력단지에 딸린 시험 설비로 수전해 사업이 아님(exclude_candidate 3),2026-12-17
 1191,AquaVentus (completion),DEU,Concept,9972.0,10GW (phase 2-3: 9972MW),2035.0,H2,Heligoland,소식 없음,2026-12-17 검색에서 2026-06-30 이전 중단·보류·허가 불허 발표를 찾지 못함,제외: 판정 불가,2026-12-17
 1973,Wilhelmshaven - VoltH2,DEU,Feasibility study,100.0,100MW,2027.0,H2,Wilhelmshaven,진행 중,"VoltH2 독일 사업, 중단 발표 없음",제외: 진행 중,2026-12-17
 888,"AquaPrimus (AquaVentus, phase 1), Helgoland",DEU,Feasibility study,28.0,28MW,2027.0,H2,Heligoland,소식 없음,2026-12-17 검색에서 2026-06-30 이전 중단·보류·허가 불허 발표를 찾지 못함,제외: 판정 불가,2026-12-17

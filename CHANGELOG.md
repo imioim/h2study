@@ -8,6 +8,14 @@ dated notes in the coding table; the earlier v4/v5 coding of the 96-page study i
 
 ## 2.0.0 — 2026-12-17
 
+**Nordsee Two electrolyser (IEA 1805): verified and excluded from the analysis.** The presentation of the
+N2OWF project at the CINEA Innovation Fund workshop on permitting (7 May 2025, slide 152) states that work on the
+hydrogen electrolyser was stopped because the area is not designated for hydrogen production and the permitting and
+certification standards were unclear. The 4 MW unit was ancillary equipment on the substation of a 433 MW wind farm
+(hydrogen for vessel fuel and emergency power), a test unit and not an electrolysis project, so it is excluded from
+the analysis; `exclude_candidate` = 3 now means "test unit ancillary to a wind farm, excluded", and robustness run (u),
+which had added it, is removed from `fsqca_run_v8.R` and `result_v8.txt`. No other data value or result changes.
+
 **Follow-up on the same day (no change to data values or results).**
 - `screening_concept_feasibility_2026-12.csv`: the verdict rows for Herne Bay (IEA 1393) and Flotta Hydrogen Hub
   (IEA 1342) now record their admission and the primary sources (Kent County Council; Orkney Islands Council), and

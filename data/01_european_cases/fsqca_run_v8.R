@@ -6,7 +6,7 @@
 #  - 조건: LOCAL(현지 수요) 대신 INTEGRATION(생산·소비의 물리적 통합: 같은 부지·가동 중 배관 1 / 배관 FID·건설 중 0.67 /
 #    배관 계획(FID 전)·트럭 0.33 / 선박·연결 없음 0)을 본 모형에 사용. 구척도 LOCAL과 대안 보정 SUPPORT_opex(자본 0.67 / 자본+운영 1)는
 #    단계별 분석 A1~A5에서 비교.
-#  - exclude_candidate: 0 본 분석 / 1 모집단 제외(Måde 등) / 2 강건성 전용(RVO 해상 실증 1·2) / 3 확인 대기(Nordsee Two 수전해)
+#  - exclude_candidate: 0 본 분석 / 1 모집단 제외(Måde 등) / 2 강건성 전용(RVO 해상 실증 1·2) / 3 제외(Nordsee Two 수전해: 풍력단지에 딸린 시험 설비로 수전해 사업이 아님)
 #  - 증빙 상태 열 ev_OFFTAKE, ev_SUPPORT, ev_INTEGRATION (A 1차 자료 / B 문헌·보도 / C 미확인) → 강건성 (v)(w)
 # 결과 변수 OUT: 가동 1 / FID·건설 0.9 / 실증 0.4 / 보류 0.4 / 휴면 0.3 / 취소 0 (OUT_v6: 실증 0.6)
 # 실행: fsqca_input_v8.csv가 있는 폴더에서  Rscript fsqca_run_v8.R > /dev/null   (result_v8.txt에 기록)
@@ -141,9 +141,6 @@ run_both(d_nl1, conds, "(s) Lingen phase 1 excluded")
 # (t) 정부 주도 해상 실증 구상(RVO 1·2) 포함 — 분석 단위 검정 (2026-12-17 추가)
 d_rvo <- subset(d0, exclude_candidate %in% c(0, 2)); cat("\n(t) RVO demos included N =", nrow(d_rvo), "\n")
 run_both(d_rvo, conds, "(t) RVO offshore demos included")
-# (u) Nordsee Two 수전해(검토자 인용 문서 확인 대기) 포함
-d_n2 <- subset(d0, exclude_candidate %in% c(0, 3)); cat("\n(u) Nordsee Two included N =", nrow(d_n2), "\n")
-run_both(d_n2, conds, "(u) Nordsee Two electrolyser included")
 # (v) 미확인(C) 조건값을 교차점 아래(0.45)와 위(0.55)로 대체 — 공개 자료 부재와 조건 부재의 구분 (QCA는 정확히 0.5를 허용하지 않음)
 cat("\n(v) unconfirmed conditions: OFFTAKE", sum(d$ev_OFFTAKE == "C"), " SUPPORT", sum(d$ev_SUPPORT == "C"), " INTEGRATION", sum(d$ev_INTEGRATION == "C"), "\n")
 for (v in c(0.45, 0.55)) {
