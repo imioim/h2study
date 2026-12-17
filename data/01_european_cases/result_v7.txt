@@ -1,28 +1,34 @@
+Loading required package: admisc
+
+To cite package QCA in publications, please use:
+  Dusa, Adrian (2019) QCA with R. A Comprehensive Resource.
+  Springer International Publishing.
+
 fsqca_run_v7 — 실행일: 2026-12-16  QCA 버전: 3.26.4 
 
-N(본 분석) = 40   실증 재보정 건수: 3 
+N(본 분석) = 38   실증 재보정 건수: 3 
 
        Cancelled             DEMO          Dormant FID/Construction 
               12                3               11                8 
          On hold      Operational 
-               1                5 
+               1                3 
 
 BEL DEU DNK FRA GBR IRL NLD POL PRT 
-  5  10   3   2   5   3  10   1   1 
+  5  10   1   2   5   3  10   1   1 
 
 
-######## 1. 본 분석(40건, 실증 0.4) ########
+######## 1. 본 분석(38건, 실증 0.4) ########
 
 [1-1] 성립(OUT)의 필요조건
 
             inclN   RoN   covN  
 ------------------------------- 
-1     PORT  0.807  0.496  0.511 
-2     GRID  0.749  0.551  0.512 
-3  OFFTAKE  0.785  0.741  0.662 
-4    LOCAL  0.845  0.438  0.502 
-5    SMALL  0.801  0.622  0.579 
-6  SUPPORT  0.670  0.842  0.718 
+1     PORT  0.781  0.496  0.472 
+2     GRID  0.715  0.551  0.470 
+3  OFFTAKE  0.757  0.741  0.625 
+4    LOCAL  0.825  0.438  0.465 
+5    SMALL  0.775  0.622  0.540 
+6  SUPPORT  0.685  0.837  0.697 
 ------------------------------- 
 
 
@@ -30,12 +36,12 @@ BEL DEU DNK FRA GBR IRL NLD POL PRT
 
             inclN   RoN   covN  
 ------------------------------- 
-1     PORT  0.576  0.485  0.489 
-2     GRID  0.533  0.540  0.488 
-3  OFFTAKE  0.367  0.623  0.414 
-4    LOCAL  0.749  0.490  0.595 
-5    SMALL  0.536  0.590  0.519 
-6  SUPPORT  0.284  0.718  0.408 
+1     PORT  0.576  0.524  0.528 
+2     GRID  0.533  0.581  0.530 
+3  OFFTAKE  0.367  0.666  0.459 
+4    LOCAL  0.749  0.537  0.640 
+5    SMALL  0.536  0.636  0.567 
+6  SUPPORT  0.284  0.735  0.438 
 ------------------------------- 
 
 
@@ -43,66 +49,66 @@ BEL DEU DNK FRA GBR IRL NLD POL PRT
 
              inclN   RoN   covN  
 -------------------------------- 
-1     nPORT  0.424  0.891  0.746 
-2     nGRID  0.467  0.853  0.713 
-3  nOFFTAKE  0.700  0.847  0.814 
-4    nLOCAL  0.373  0.916  0.763 
-5    nSMALL  0.566  0.874  0.792 
-6  nSUPPORT  0.803  0.738  0.765 
+1     nPORT  0.424  0.883  0.746 
+2     nGRID  0.467  0.842  0.713 
+3  nOFFTAKE  0.700  0.833  0.814 
+4    nLOCAL  0.373  0.910  0.763 
+5    nSMALL  0.566  0.864  0.792 
+6  nSUPPORT  0.803  0.758  0.795 
 -------------------------------- 
 
 
-=== [2] MAIN 40 cases, DEMO 0.4 | OUT truth table (incl.cut 0.75, n.cut 2) ===
+=== [2] MAIN 38 cases, DEMO 0.4 | OUT truth table (incl.cut 0.75, n.cut 2) ===
 
   OUT: output value
     n: number of cases in configuration
  incl: sufficiency inclusion score
   PRI: proportional reduction in inconsistency
 
-     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n   incl  PRI  
-64    1    1      1      1     1      1       1     10  0.805 0.772
- 8    0    0      0      1     1      1       1     3   0.848 0.600
- 5    0    0      0      1     0      0       0     7   0.416 0.000
-33    1    0      0      0     0      0       0     2   0.359 0.000
-49    1    1      0      0     0      0       0     2   0.180 0.000
-53    1    1      0      1     0      0       0     2   0.142 0.000
-56    1    1      0      1     1      1       0     2   0.210 0.000
-61    1    1      1      1     0      0       0     2   0.292 0.000
-62    1    1      1      1     0      1       0     2   0.619 0.520
-63    1    1      1      1     1      0       0     2   0.571 0.512
-     cases                       
-64   9,10,12,13,16,18,19,20,21,22
- 8   1,4,11                      
- 5   26,27,33,37,39,46,47        
-33   42,45                       
-49   38,41                       
-53   23,40                       
-56   24,44                       
-61   34,43                       
-62   15,17                       
-63   32,36                       
+     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n  incl  PRI  
+64    1    1      1      1     1      1       1     8  0.777 0.733
+ 8    0    0      0      1     1      1       1     3  0.848 0.600
+ 5    0    0      0      1     0      0       0     7  0.416 0.000
+33    1    0      0      0     0      0       0     2  0.359 0.000
+49    1    1      0      0     0      0       0     2  0.180 0.000
+53    1    1      0      1     0      0       0     2  0.142 0.000
+56    1    1      0      1     1      1       0     2  0.210 0.000
+61    1    1      1      1     0      0       0     2  0.292 0.000
+62    1    1      1      1     0      1       0     2  0.619 0.520
+63    1    1      1      1     1      0       0     2  0.492 0.407
+     cases                 
+64   9,10,12,13,16,18,19,20
+ 8   1,4,11                
+ 5   26,27,33,37,39,46,47  
+33   42,45                 
+49   38,41                 
+53   23,40                 
+56   24,44                 
+61   34,43                 
+62   15,17                 
+63   32,36                 
 
 
---- [2] MAIN 40 cases, DEMO 0.4 | conservative ---
+--- [2] MAIN 38 cases, DEMO 0.4 | conservative ---
 
 M1: PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT +
     ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
 
                                              inclS   PRI   covS   covU  
 ----------------------------------------------------------------------- 
-1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.805  0.772  0.416  0.416 
-2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  0.848  0.600  0.098  0.098 
+1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.777  0.733  0.398  0.398 
+2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  0.848  0.600  0.111  0.111 
 ----------------------------------------------------------------------- 
-                                         M1  0.813  0.756  0.514 
+                                         M1  0.792  0.719  0.509 
 
                                              cases 
 -------------------------------------------------- 
-1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20
 2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  1,4,11
 -------------------------------------------------- 
 
 
---- [2] MAIN 40 cases, DEMO 0.4 | parsimonious ---
+--- [2] MAIN 38 cases, DEMO 0.4 | parsimonious ---
 
 M1: OFFTAKE*SMALL*SUPPORT + (~PORT*SMALL) -> OUT 
 M2: OFFTAKE*SMALL*SUPPORT + (~PORT*SUPPORT) -> OUT 
@@ -112,17 +118,17 @@ M4: OFFTAKE*SMALL*SUPPORT + (~GRID*SUPPORT) -> OUT
 -------------------------------------------------------------------------------- 
                           inclS   PRI   covS   covU   (M1)   (M2)   (M3)   (M4)  
 -------------------------------------------------------------------------------- 
-1  OFFTAKE*SMALL*SUPPORT  0.792  0.751  0.456  0.437  0.456  0.456  0.437  0.437 
+1  OFFTAKE*SMALL*SUPPORT  0.766  0.712  0.444  0.422  0.444  0.444  0.422  0.422 
 -------------------------------------------------------------------------------- 
-2            ~PORT*SMALL  0.383  0.145  0.171  0.000  0.171                      
-3          ~PORT*SUPPORT  0.565  0.250  0.102  0.000         0.102               
-4            ~GRID*SMALL  0.435  0.156  0.195  0.000                0.175        
-5          ~GRID*SUPPORT  0.694  0.321  0.126  0.000                       0.106 
+2            ~PORT*SMALL  0.383  0.145  0.194  0.000  0.194                      
+3          ~PORT*SUPPORT  0.565  0.250  0.116  0.000         0.116               
+4            ~GRID*SMALL  0.435  0.156  0.221  0.000                0.199        
+5          ~GRID*SUPPORT  0.694  0.321  0.142  0.000                       0.121 
 -------------------------------------------------------------------------------- 
 
                           cases 
 ------------------------------- 
-1  OFFTAKE*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+1  OFFTAKE*SMALL*SUPPORT  9,10,12,13,16,18,19,20
 ------------------------------- 
 2            ~PORT*SMALL  1,4,11
 3          ~PORT*SUPPORT  1,4,11
@@ -131,7 +137,7 @@ M4: OFFTAKE*SMALL*SUPPORT + (~GRID*SUPPORT) -> OUT
 ------------------------------- 
 
 
---- [2] MAIN 40 cases, DEMO 0.4 | intermediate (dir.exp = 1) ---
+--- [2] MAIN 38 cases, DEMO 0.4 | intermediate (dir.exp = 1) ---
 
 From C1P1, C1P2: 
 
@@ -139,15 +145,15 @@ M1:    ~PORT*LOCAL*SMALL*SUPPORT + GRID*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
 
                                      inclS   PRI   covS   covU  
 --------------------------------------------------------------- 
-1         ~PORT*LOCAL*SMALL*SUPPORT  0.664  0.346  0.098  0.098 
-2  GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.776  0.739  0.416  0.416 
+1         ~PORT*LOCAL*SMALL*SUPPORT  0.664  0.346  0.111  0.111 
+2  GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.746  0.697  0.398  0.398 
 --------------------------------------------------------------- 
-                                 M1  0.774  0.709  0.514 
+                                 M1  0.750  0.668  0.509 
 
                                      cases 
 ------------------------------------------ 
 1         ~PORT*LOCAL*SMALL*SUPPORT  1,4,11
-2  GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+2  GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20
 ------------------------------------------ 
 
 
@@ -157,50 +163,50 @@ M1:    ~GRID*LOCAL*SMALL*SUPPORT + PORT*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
 
                                      inclS   PRI   covS   covU  
 --------------------------------------------------------------- 
-1         ~GRID*LOCAL*SMALL*SUPPORT  0.822  0.500  0.122  0.102 
-2  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  0.812  0.772  0.435  0.416 
+1         ~GRID*LOCAL*SMALL*SUPPORT  0.822  0.500  0.138  0.116 
+2  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  0.787  0.733  0.420  0.398 
 --------------------------------------------------------------- 
-                                 M1  0.809  0.743  0.537 
+                                 M1  0.788  0.704  0.536 
 
                                      cases 
 ------------------------------------------ 
 1         ~GRID*LOCAL*SMALL*SUPPORT  1,4,11
-2  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+2  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20
 ------------------------------------------ 
 
 
-=== [3] MAIN 40 cases, DEMO 0.4 | NOUT truth table ===
+=== [3] MAIN 38 cases, DEMO 0.4 | NOUT truth table ===
 
   OUT: output value
     n: number of cases in configuration
  incl: sufficiency inclusion score
   PRI: proportional reduction in inconsistency
 
-     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n   incl  PRI  
- 5    0    0      0      1     0      0       1     7   1.000 1.000
-33    1    0      0      0     0      0       1     2   0.820 0.720
-49    1    1      0      0     0      0       1     2   1.000 1.000
-53    1    1      0      1     0      0       1     2   1.000 1.000
-56    1    1      0      1     1      1       1     2   1.000 1.000
-61    1    1      1      1     0      0       1     2   1.000 1.000
-64    1    1      1      1     1      1       0     10  0.331 0.215
- 8    0    0      0      1     1      1       0     3   0.773 0.400
-62    1    1      1      1     0      1       0     2   0.588 0.480
-63    1    1      1      1     1      0       0     2   0.550 0.488
-     cases                       
- 5   26,27,33,37,39,46,47        
-33   42,45                       
-49   38,41                       
-53   23,40                       
-56   24,44                       
-61   34,43                       
-64   9,10,12,13,16,18,19,20,21,22
- 8   1,4,11                      
-62   15,17                       
-63   32,36                       
+     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n  incl  PRI  
+ 5    0    0      0      1     0      0       1     7  1.000 1.000
+33    1    0      0      0     0      0       1     2  0.820 0.720
+49    1    1      0      0     0      0       1     2  1.000 1.000
+53    1    1      0      1     0      0       1     2  1.000 1.000
+56    1    1      0      1     1      1       1     2  1.000 1.000
+61    1    1      1      1     0      0       1     2  1.000 1.000
+64    1    1      1      1     1      1       0     8  0.378 0.252
+ 8    0    0      0      1     1      1       0     3  0.773 0.400
+62    1    1      1      1     0      1       0     2  0.588 0.480
+63    1    1      1      1     1      0       0     2  0.652 0.593
+     cases                 
+ 5   26,27,33,37,39,46,47  
+33   42,45                 
+49   38,41                 
+53   23,40                 
+56   24,44                 
+61   34,43                 
+64   9,10,12,13,16,18,19,20
+ 8   1,4,11                
+62   15,17                 
+63   32,36                 
 
 
---- [3] MAIN 40 cases, DEMO 0.4 | NOUT parsimonious ---
+--- [3] MAIN 38 cases, DEMO 0.4 | NOUT parsimonious ---
 
 M1: ~SMALL*~SUPPORT + (PORT*~OFFTAKE) -> NOUT 
 M2: ~SMALL*~SUPPORT + (GRID*~OFFTAKE) -> NOUT 
@@ -225,7 +231,7 @@ M2: ~SMALL*~SUPPORT + (GRID*~OFFTAKE) -> NOUT
 ------------------------- 
 
 
---- [3] MAIN 40 cases, DEMO 0.4 | NOUT intermediate (dir.exp = 0) ---
+--- [3] MAIN 38 cases, DEMO 0.4 | NOUT intermediate (dir.exp = 0) ---
 
 From C1P1: 
 
@@ -267,19 +273,19 @@ M1:    GRID*~OFFTAKE + ~SMALL*~SUPPORT -> NOUT
 
                           inclS   PRI   covS   covU  
 ---------------------------------------------------- 
-1  OFFTAKE*SMALL*SUPPORT  0.792  0.751  0.456    -   
+1  OFFTAKE*SMALL*SUPPORT  0.766  0.712  0.444    -   
 ---------------------------------------------------- 
 
 
                     inclS   PRI   covS   covU  
 ---------------------------------------------- 
-1  OFFTAKE*SUPPORT  0.783  0.750  0.563    -   
+1  OFFTAKE*SUPPORT  0.762  0.721  0.565    -   
 ---------------------------------------------- 
 
 
                                      inclS   PRI   covS   covU  
 --------------------------------------------------------------- 
-1  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  0.812  0.772  0.435    -   
+1  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  0.787  0.733  0.420    -   
 --------------------------------------------------------------- 
 
 
@@ -305,28 +311,28 @@ M1:    GRID*~OFFTAKE + ~SMALL*~SUPPORT -> NOUT
  incl: sufficiency inclusion score
   PRI: proportional reduction in inconsistency
 
-     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n   incl  PRI  
-64    1    1      1      1     1      1       1     10  0.805 0.772
- 8    0    0      0      1     1      1       1     3   1.000 1.000
- 5    0    0      0      1     0      0       0     7   0.416 0.000
-33    1    0      0      0     0      0       0     2   0.359 0.000
-49    1    1      0      0     0      0       0     2   0.180 0.000
-53    1    1      0      1     0      0       0     2   0.142 0.000
-56    1    1      0      1     1      1       0     2   0.210 0.000
-61    1    1      1      1     0      0       0     2   0.292 0.000
-62    1    1      1      1     0      1       0     2   0.619 0.520
-63    1    1      1      1     1      0       0     2   0.571 0.512
-     cases                       
-64   9,10,12,13,16,18,19,20,21,22
- 8   1,4,11                      
- 5   26,27,33,37,39,46,47        
-33   42,45                       
-49   38,41                       
-53   23,40                       
-56   24,44                       
-61   34,43                       
-62   15,17                       
-63   32,36                       
+     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n  incl  PRI  
+64    1    1      1      1     1      1       1     8  0.777 0.733
+ 8    0    0      0      1     1      1       1     3  1.000 1.000
+ 5    0    0      0      1     0      0       0     7  0.416 0.000
+33    1    0      0      0     0      0       0     2  0.359 0.000
+49    1    1      0      0     0      0       0     2  0.180 0.000
+53    1    1      0      1     0      0       0     2  0.142 0.000
+56    1    1      0      1     1      1       0     2  0.210 0.000
+61    1    1      1      1     0      0       0     2  0.292 0.000
+62    1    1      1      1     0      1       0     2  0.619 0.520
+63    1    1      1      1     1      0       0     2  0.492 0.407
+     cases                 
+64   9,10,12,13,16,18,19,20
+ 8   1,4,11                
+ 5   26,27,33,37,39,46,47  
+33   42,45                 
+49   38,41                 
+53   23,40                 
+56   24,44                 
+61   34,43                 
+62   15,17                 
+63   32,36                 
 
 
 --- (a) DEMO 0.6 (v6 coding) | conservative ---
@@ -336,14 +342,14 @@ M1: PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT +
 
                                              inclS   PRI   covS   covU  
 ----------------------------------------------------------------------- 
-1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.805  0.772  0.402  0.402 
-2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  1.000  1.000  0.112  0.112 
+1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.777  0.733  0.383  0.383 
+2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  1.000  1.000  0.126  0.126 
 ----------------------------------------------------------------------- 
-                                         M1  0.841  0.792  0.514 
+                                         M1  0.823  0.760  0.509 
 
                                              cases 
 -------------------------------------------------- 
-1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20
 2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  1,4,11
 -------------------------------------------------- 
 
@@ -358,17 +364,17 @@ M4: OFFTAKE*SMALL*SUPPORT + (~GRID*SUPPORT) -> OUT
 -------------------------------------------------------------------------------- 
                           inclS   PRI   covS   covU   (M1)   (M2)   (M3)   (M4)  
 -------------------------------------------------------------------------------- 
-1  OFFTAKE*SMALL*SUPPORT  0.792  0.751  0.441  0.422  0.441  0.441  0.422  0.422 
+1  OFFTAKE*SMALL*SUPPORT  0.766  0.712  0.427  0.406  0.427  0.427  0.406  0.406 
 -------------------------------------------------------------------------------- 
-2            ~PORT*SMALL  0.435  0.217  0.188  0.000  0.188                      
-3          ~PORT*SUPPORT  0.677  0.444  0.119  0.000         0.119               
-4            ~GRID*SMALL  0.514  0.273  0.222  0.003                0.203        
-5          ~GRID*SUPPORT  0.855  0.679  0.150  0.000                       0.131 
+2            ~PORT*SMALL  0.435  0.217  0.212  0.000  0.212                      
+3          ~PORT*SUPPORT  0.677  0.444  0.134  0.000         0.134               
+4            ~GRID*SMALL  0.514  0.273  0.250  0.003                0.229        
+5          ~GRID*SUPPORT  0.855  0.679  0.169  0.000                       0.148 
 -------------------------------------------------------------------------------- 
 
                           cases 
 ------------------------------- 
-1  OFFTAKE*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+1  OFFTAKE*SMALL*SUPPORT  9,10,12,13,16,18,19,20
 ------------------------------- 
 2            ~PORT*SMALL  1,4,11
 3          ~PORT*SUPPORT  1,4,11
@@ -385,15 +391,15 @@ M1:    ~PORT*LOCAL*SMALL*SUPPORT + GRID*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
 
                                      inclS   PRI   covS   covU  
 --------------------------------------------------------------- 
-1         ~PORT*LOCAL*SMALL*SUPPORT  0.783  0.577  0.112  0.112 
-2  GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.776  0.739  0.402  0.402 
+1         ~PORT*LOCAL*SMALL*SUPPORT  0.783  0.577  0.126  0.126 
+2  GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.746  0.697  0.383  0.383 
 --------------------------------------------------------------- 
-                                 M1  0.800  0.743  0.514 
+                                 M1  0.779  0.706  0.509 
 
                                      cases 
 ------------------------------------------ 
 1         ~PORT*LOCAL*SMALL*SUPPORT  1,4,11
-2  GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+2  GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20
 ------------------------------------------ 
 
 
@@ -403,19 +409,19 @@ M1:    ~GRID*LOCAL*SMALL*SUPPORT + PORT*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
 
                                      inclS   PRI   covS   covU  
 --------------------------------------------------------------- 
-1         ~GRID*LOCAL*SMALL*SUPPORT  1.000  1.000  0.143  0.124 
-2  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  0.812  0.772  0.420  0.402 
+1         ~GRID*LOCAL*SMALL*SUPPORT  1.000  1.000  0.161  0.140 
+2  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  0.787  0.733  0.404  0.383 
 --------------------------------------------------------------- 
-                                 M1  0.849  0.796  0.545 
+                                 M1  0.832  0.765  0.544 
 
                                      cases 
 ------------------------------------------ 
 1         ~GRID*LOCAL*SMALL*SUPPORT  1,4,11
-2  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+2  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20
 ------------------------------------------ 
 
 
-(b) phase-collapsed N = 34 
+(b) phase-collapsed N = 33 
 
 === (b) phase-collapsed | OUT truth table (incl.cut 0.75, n.cut 2) ===
 
@@ -425,16 +431,16 @@ M1:    ~GRID*LOCAL*SMALL*SUPPORT + PORT*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
   PRI: proportional reduction in inconsistency
 
      PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n  incl  PRI  
-64    1    1      1      1     1      1       1     6  0.779 0.733
+64    1    1      1      1     1      1       1     5  0.758 0.701
  8    0    0      0      1     1      1       1     3  0.848 0.600
  5    0    0      0      1     0      0       0     7  0.416 0.000
 33    1    0      0      0     0      0       0     2  0.359 0.000
 53    1    1      0      1     0      0       0     2  0.142 0.000
 56    1    1      0      1     1      1       0     2  0.210 0.000
 62    1    1      1      1     0      1       0     2  0.629 0.526
-63    1    1      1      1     1      0       0     2  0.527 0.442
+63    1    1      1      1     1      0       0     2  0.476 0.368
      cases               
-64   9,13,16,18,20,21    
+64   9,13,16,18,20       
  8   1,4,11              
  5   26,27,33,37,39,46,47
 33   42,45               
@@ -451,14 +457,14 @@ M1: PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT +
 
                                              inclS   PRI   covS   covU  
 ----------------------------------------------------------------------- 
-1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.779  0.733  0.378  0.378 
-2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  0.848  0.600  0.129  0.129 
+1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.758  0.701  0.363  0.363 
+2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  0.848  0.600  0.140  0.140 
 ----------------------------------------------------------------------- 
-                                         M1  0.796  0.716  0.507 
+                                         M1  0.781  0.687  0.503 
 
                                              cases 
 -------------------------------------------------- 
-1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,13,16,18,20,21
+1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,13,16,18,20
 2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  1,4,11
 -------------------------------------------------- 
 
@@ -473,17 +479,17 @@ M4: OFFTAKE*SMALL*SUPPORT + (~GRID*SUPPORT) -> OUT
 -------------------------------------------------------------------------------- 
                           inclS   PRI   covS   covU   (M1)   (M2)   (M3)   (M4)  
 -------------------------------------------------------------------------------- 
-1  OFFTAKE*SMALL*SUPPORT  0.757  0.696  0.412  0.387  0.412  0.412  0.387  0.387 
+1  OFFTAKE*SMALL*SUPPORT  0.737  0.663  0.401  0.373  0.401  0.401  0.373  0.373 
 -------------------------------------------------------------------------------- 
-2            ~PORT*SMALL  0.383  0.145  0.225  0.000  0.225                      
-3          ~PORT*SUPPORT  0.565  0.250  0.135  0.000         0.135               
-4            ~GRID*SMALL  0.435  0.156  0.256  0.000                0.231        
-5          ~GRID*SUPPORT  0.694  0.321  0.165  0.000                       0.140 
+2            ~PORT*SMALL  0.383  0.145  0.244  0.000  0.244                      
+3          ~PORT*SUPPORT  0.565  0.250  0.146  0.000         0.146               
+4            ~GRID*SMALL  0.435  0.156  0.277  0.000                0.250        
+5          ~GRID*SUPPORT  0.694  0.321  0.179  0.000                       0.152 
 -------------------------------------------------------------------------------- 
 
                           cases 
 ------------------------------- 
-1  OFFTAKE*SMALL*SUPPORT  9,13,16,18,20,21
+1  OFFTAKE*SMALL*SUPPORT  9,13,16,18,20
 ------------------------------- 
 2            ~PORT*SMALL  1,4,11
 3          ~PORT*SUPPORT  1,4,11
@@ -499,11 +505,11 @@ From C1P1, C1P2:
 M1:    ~PORT*LOCAL*SMALL*SUPPORT + GRID*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT 
 
                                      inclS   PRI   covS   covU   cases 
---------------------------------------------------------------------------------- 
-1         ~PORT*LOCAL*SMALL*SUPPORT  0.664  0.346  0.129  0.129  1,4,11 
-2  GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.741  0.689  0.378  0.378  9,13,16,18,20,21 
---------------------------------------------------------------------------------- 
-                                 M1  0.746  0.655  0.507 
+------------------------------------------------------------------------------ 
+1         ~PORT*LOCAL*SMALL*SUPPORT  0.664  0.346  0.140  0.140  1,4,11 
+2  GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.717  0.655  0.363  0.363  9,13,16,18,20 
+------------------------------------------------------------------------------ 
+                                 M1  0.729  0.624  0.503 
 
 
 From C1P3, C1P4: 
@@ -511,11 +517,11 @@ From C1P3, C1P4:
 M1:    ~GRID*LOCAL*SMALL*SUPPORT + PORT*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT 
 
                                      inclS   PRI   covS   covU   cases 
---------------------------------------------------------------------------------- 
-1         ~GRID*LOCAL*SMALL*SUPPORT  0.822  0.500  0.160  0.135  1,4,11 
-2  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  0.790  0.733  0.403  0.378  9,13,16,18,20,21 
---------------------------------------------------------------------------------- 
-                                 M1  0.792  0.698  0.538 
+------------------------------------------------------------------------------ 
+1         ~GRID*LOCAL*SMALL*SUPPORT  0.822  0.500  0.173  0.146  1,4,11 
+2  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  0.771  0.701  0.391  0.363  9,13,16,18,20 
+------------------------------------------------------------------------------ 
+                                 M1  0.778  0.668  0.537 
 
 
 === (b) phase-collapsed, n.cut 1 | OUT truth table (incl.cut 0.75, n.cut 1) ===
@@ -526,14 +532,14 @@ M1:    ~GRID*LOCAL*SMALL*SUPPORT + PORT*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
   PRI: proportional reduction in inconsistency
 
      PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n  incl  PRI  
-64    1    1      1      1     1      1       1     6  0.779 0.733
+64    1    1      1      1     1      1       1     5  0.758 0.701
  8    0    0      0      1     1      1       1     3  0.848 0.600
  5    0    0      0      1     0      0       0     7  0.416 0.000
 33    1    0      0      0     0      0       0     2  0.359 0.000
 53    1    1      0      1     0      0       0     2  0.142 0.000
 56    1    1      0      1     1      1       0     2  0.210 0.000
 62    1    1      1      1     0      1       0     2  0.629 0.526
-63    1    1      1      1     1      0       0     2  0.527 0.442
+63    1    1      1      1     1      0       0     2  0.476 0.368
  7    0    0      0      1     1      0       0     1  0.671 0.255
 15    0    0      1      1     1      0       0     1  0.000 0.000
 24    0    1      0      1     1      1       0     1  0.000 0.000
@@ -543,7 +549,7 @@ M1:    ~GRID*LOCAL*SMALL*SUPPORT + PORT*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
 55    1    1      0      1     1      0       0     1  0.135 0.000
 61    1    1      1      1     0      0       0     1  0.356 0.000
      cases               
-64   9,13,16,18,20,21    
+64   9,13,16,18,20       
  8   1,4,11              
  5   26,27,33,37,39,46,47
 33   42,45               
@@ -568,14 +574,14 @@ M1: PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT +
 
                                              inclS   PRI   covS   covU  
 ----------------------------------------------------------------------- 
-1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.779  0.733  0.378  0.378 
-2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  0.848  0.600  0.129  0.129 
+1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.758  0.701  0.363  0.363 
+2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  0.848  0.600  0.140  0.140 
 ----------------------------------------------------------------------- 
-                                         M1  0.796  0.716  0.507 
+                                         M1  0.781  0.687  0.503 
 
                                              cases 
 -------------------------------------------------- 
-1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,13,16,18,20,21
+1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,13,16,18,20
 2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  1,4,11
 -------------------------------------------------- 
 
@@ -585,11 +591,11 @@ M1: PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT +
 M1: ~PORT*~GRID*SUPPORT + OFFTAKE*SMALL*SUPPORT -> OUT
 
                           inclS   PRI   covS   covU   cases 
----------------------------------------------------------------------- 
-1    ~PORT*~GRID*SUPPORT  0.686  0.360  0.135  0.135  1,4,11 
-2  OFFTAKE*SMALL*SUPPORT  0.757  0.696  0.412  0.412  9,13,16,18,20,21 
----------------------------------------------------------------------- 
-                      M1  0.738  0.635  0.547 
+------------------------------------------------------------------- 
+1    ~PORT*~GRID*SUPPORT  0.686  0.360  0.146  0.146  1,4,11 
+2  OFFTAKE*SMALL*SUPPORT  0.737  0.663  0.401  0.401  9,13,16,18,20 
+------------------------------------------------------------------- 
+                      M1  0.722  0.603  0.547 
 
 
 --- (b) phase-collapsed, n.cut 1 | intermediate (dir.exp = 1) ---
@@ -599,18 +605,12 @@ From C1P1:
 M1:    ~PORT*~GRID*LOCAL*SMALL*SUPPORT + PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT
        -> OUT 
 
-                                          inclS   PRI   covS   covU  
--------------------------------------------------------------------- 
-1        ~PORT*~GRID*LOCAL*SMALL*SUPPORT  0.848  0.600  0.129  0.129 
-2  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.779  0.733  0.378  0.378 
--------------------------------------------------------------------- 
-                                      M1  0.796  0.716  0.507 
-
-                                          cases 
------------------------------------------------ 
-1        ~PORT*~GRID*LOCAL*SMALL*SUPPORT  1,4,11
-2  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,13,16,18,20,21
------------------------------------------------ 
+                                          inclS   PRI   covS   covU   cases 
+----------------------------------------------------------------------------------- 
+1        ~PORT*~GRID*LOCAL*SMALL*SUPPORT  0.848  0.600  0.140  0.140  1,4,11 
+2  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.758  0.701  0.363  0.363  9,13,16,18,20 
+----------------------------------------------------------------------------------- 
+                                      M1  0.781  0.687  0.503 
 
 
 === (b) phase-collapsed | NOUT truth table ===
@@ -625,16 +625,16 @@ M1:    ~PORT*~GRID*LOCAL*SMALL*SUPPORT + PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT
 33    1    0      0      0     0      0       1     2  0.820 0.720
 53    1    1      0      1     0      0       1     2  1.000 1.000
 56    1    1      0      1     1      1       1     2  1.000 1.000
-64    1    1      1      1     1      1       0     6  0.379 0.248
+64    1    1      1      1     1      1       0     5  0.416 0.277
  8    0    0      0      1     1      1       0     3  0.773 0.400
 62    1    1      1      1     0      1       0     2  0.589 0.474
-63    1    1      1      1     1      0       0     2  0.626 0.558
+63    1    1      1      1     1      0       0     2  0.695 0.632
      cases               
  5   26,27,33,37,39,46,47
 33   42,45               
 53   23,40               
 56   24,44               
-64   9,13,16,18,20,21    
+64   9,13,16,18,20       
  8   1,4,11              
 62   15,17               
 63   32,36               
@@ -794,92 +794,67 @@ M1:    GRID*~OFFTAKE + ~OFFTAKE*~SMALL*~SUPPORT -> NOUT
  incl: sufficiency inclusion score
   PRI: proportional reduction in inconsistency
 
-     GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n   incl  PRI  
-32    1      1      1     1      1       1     10  0.776 0.739
- 8    0      0      1     1      1       1     4   0.822 0.500
- 5    0      0      1     0      0       0     7   0.416 0.000
-24    1      0      1     1      1       0     3   0.152 0.000
- 1    0      0      0     0      0       0     2   0.456 0.000
-17    1      0      0     0      0       0     2   0.180 0.000
-21    1      0      1     0      0       0     2   0.142 0.000
-29    1      1      1     0      0       0     2   0.292 0.000
-30    1      1      1     0      1       0     2   0.619 0.520
-31    1      1      1     1      0       0     2   0.540 0.481
-     cases                       
-32   9,10,12,13,16,18,19,20,21,22
- 8   1,4,5,11                    
- 5   26,27,33,37,39,46,47        
-24   24,31,44                    
- 1   42,45                       
-17   38,41                       
-21   23,40                       
-29   34,43                       
-30   15,17                       
-31   32,36                       
+     GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n  incl  PRI  
+ 8    0      0      1     1      1       1     4  0.822 0.500
+32    1      1      1     1      1       0     8  0.746 0.697
+ 5    0      0      1     0      0       0     7  0.416 0.000
+24    1      0      1     1      1       0     3  0.152 0.000
+ 1    0      0      0     0      0       0     2  0.456 0.000
+17    1      0      0     0      0       0     2  0.180 0.000
+21    1      0      1     0      0       0     2  0.142 0.000
+29    1      1      1     0      0       0     2  0.292 0.000
+30    1      1      1     0      1       0     2  0.619 0.520
+31    1      1      1     1      0       0     2  0.461 0.377
+     cases                 
+ 8   1,4,5,11              
+32   9,10,12,13,16,18,19,20
+ 5   26,27,33,37,39,46,47  
+24   24,31,44              
+ 1   42,45                 
+17   38,41                 
+21   23,40                 
+29   34,43                 
+30   15,17                 
+31   32,36                 
 
 
 --- (c) drop PORT | conservative ---
 
-M1: GRID*OFFTAKE*LOCAL*SMALL*SUPPORT + ~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT
-    -> OUT
+M1: ~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
 
-                                       inclS   PRI   covS   covU  
------------------------------------------------------------------ 
-1    GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.776  0.739  0.416  0.416 
-2  ~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  0.822  0.500  0.122  0.122 
------------------------------------------------------------------ 
-                                   M1  0.786  0.715  0.537 
-
-                                       cases 
--------------------------------------------- 
-1    GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
-2  ~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  1,4,5,11
--------------------------------------------- 
+                                       inclS   PRI   covS   covU   cases 
+--------------------------------------------------------------------------- 
+1  ~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  0.822  0.500  0.138    -    1,4,5,11 
+--------------------------------------------------------------------------- 
+                                   M1  0.822  0.500  0.138 
 
 
 --- (c) drop PORT | parsimonious ---
 
-M1: OFFTAKE*SMALL*SUPPORT + (~GRID*SMALL) -> OUT 
-M2: OFFTAKE*SMALL*SUPPORT + (~GRID*SUPPORT) -> OUT 
+M1: ~GRID*SMALL -> OUT 
+M2: ~GRID*SUPPORT -> OUT 
 
-                                               ------------------- 
-                          inclS   PRI   covS   covU   (M1)   (M2)  
------------------------------------------------------------------- 
-1 OFFTAKE*SMALL*SUPPORT  0.792  0.751  0.456  0.437  0.437  0.437 
------------------------------------------------------------------- 
-2            ~GRID*SMALL  0.435  0.156  0.195  0.073  0.175        
-3          ~GRID*SUPPORT  0.694  0.321  0.126  0.004         0.106 
------------------------------------------------------------------- 
-                      M1  0.629  0.522  0.632 
-                      M2  0.762  0.688  0.563 
-
-                          cases 
-------------------------------- 
-1  OFFTAKE*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
-------------------------------- 
-2            ~GRID*SMALL  1,4,5,11
-3          ~GRID*SUPPORT  1,4,5,11
-------------------------------- 
+                                       ------------------- 
+                  inclS   PRI   covS   covU   (M1)   (M2)   cases 
+-------------------------------------------------------------------- 
+1    ~GRID*SMALL  0.435  0.156  0.221  0.083    -           1,4,5,11 
+2  ~GRID*SUPPORT  0.694  0.321  0.142  0.005           -    1,4,5,11 
+-------------------------------------------------------------------- 
+              M1  0.435  0.156  0.221 
+              M2  0.694  0.321  0.142 
 
 
 --- (c) drop PORT | intermediate (dir.exp = 1) ---
 
 From C1P1, C1P2: 
 
-M1:    ~GRID*LOCAL*SMALL*SUPPORT + OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT 
+M1:    ~GRID*LOCAL*SMALL*SUPPORT -> OUT 
 
-                                inclS   PRI   covS   covU  
----------------------------------------------------------- 
-1    ~GRID*LOCAL*SMALL*SUPPORT  0.822  0.500  0.122  0.102 
-2  OFFTAKE*LOCAL*SMALL*SUPPORT  0.784  0.739  0.435  0.416 
----------------------------------------------------------- 
-                            M1  0.786  0.715  0.537 
-
-                                cases 
-------------------------------------- 
-1    ~GRID*LOCAL*SMALL*SUPPORT  1,4,5,11
-2  OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
-------------------------------------- 
+                              inclS   PRI   covS   covU   cases 
+------------------------------------------------------------------ 
+1  ~GRID*LOCAL*SMALL*SUPPORT  0.822  0.500  0.138    -    1,4,5,11 
+------------------------------------------------------------------ 
+                          M1  0.822  0.500  0.138 
 
 
 === (c) drop GRID | OUT truth table (incl.cut 0.75, n.cut 2) ===
@@ -889,26 +864,26 @@ M1:    ~GRID*LOCAL*SMALL*SUPPORT + OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
  incl: sufficiency inclusion score
   PRI: proportional reduction in inconsistency
 
-     PORT OFFTAKE LOCAL SMALL SUPPORT   OUT    n   incl  PRI  
-32    1      1      1     1      1       1     10  0.812 0.772
- 5    0      0      1     0      0       0     7   0.416 0.000
- 8    0      0      1     1      1       0     4   0.664 0.346
-17    1      0      0     0      0       0     4   0.269 0.000
-24    1      0      1     1      1       0     3   0.354 0.000
-21    1      0      1     0      0       0     2   0.142 0.000
-29    1      1      1     0      0       0     2   0.292 0.000
-30    1      1      1     0      1       0     2   0.619 0.520
-31    1      1      1     1      0       0     2   0.594 0.512
-     cases                       
-32   9,10,12,13,16,18,19,20,21,22
- 5   26,27,33,37,39,46,47        
- 8   1,4,11,31                   
-17   38,41,42,45                 
-24   5,24,44                     
-21   23,40                       
-29   34,43                       
-30   15,17                       
-31   32,36                       
+     PORT OFFTAKE LOCAL SMALL SUPPORT   OUT    n  incl  PRI  
+32    1      1      1     1      1       1     8  0.787 0.733
+ 5    0      0      1     0      0       0     7  0.416 0.000
+ 8    0      0      1     1      1       0     4  0.664 0.346
+17    1      0      0     0      0       0     4  0.269 0.000
+24    1      0      1     1      1       0     3  0.354 0.000
+21    1      0      1     0      0       0     2  0.142 0.000
+29    1      1      1     0      0       0     2  0.292 0.000
+30    1      1      1     0      1       0     2  0.619 0.520
+31    1      1      1     1      0       0     2  0.524 0.407
+     cases                 
+32   9,10,12,13,16,18,19,20
+ 5   26,27,33,37,39,46,47  
+ 8   1,4,11,31             
+17   38,41,42,45           
+24   5,24,44               
+21   23,40                 
+29   34,43                 
+30   15,17                 
+31   32,36                 
 
 
 --- (c) drop GRID | conservative ---
@@ -917,13 +892,13 @@ M1: PORT*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
 
                                      inclS   PRI   covS   covU  
 --------------------------------------------------------------- 
-1  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  0.812  0.772  0.435    -   
+1  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  0.787  0.733  0.420    -   
 --------------------------------------------------------------- 
-                                 M1  0.812  0.772  0.435 
+                                 M1  0.787  0.733  0.420 
 
                                      cases 
 ------------------------------------------ 
-1  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+1  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20
 ------------------------------------------ 
 
 
@@ -932,10 +907,10 @@ M1: PORT*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
 M1: OFFTAKE*SMALL*SUPPORT -> OUT
 
                           inclS   PRI   covS   covU   cases 
----------------------------------------------------------------------------------- 
-1  OFFTAKE*SMALL*SUPPORT  0.792  0.751  0.456    -    9,10,12,13,16,18,19,20,21,22 
----------------------------------------------------------------------------------- 
-                      M1  0.792  0.751  0.456 
+---------------------------------------------------------------------------- 
+1  OFFTAKE*SMALL*SUPPORT  0.766  0.712  0.444    -    9,10,12,13,16,18,19,20 
+---------------------------------------------------------------------------- 
+                      M1  0.766  0.712  0.444 
 
 
 --- (c) drop GRID | intermediate (dir.exp = 1) ---
@@ -946,13 +921,13 @@ M1:    PORT*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
 
                                      inclS   PRI   covS   covU  
 --------------------------------------------------------------- 
-1  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  0.812  0.772  0.435    -   
+1  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  0.787  0.733  0.420    -   
 --------------------------------------------------------------- 
-                                 M1  0.812  0.772  0.435 
+                                 M1  0.787  0.733  0.420 
 
                                      cases 
 ------------------------------------------ 
-1  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+1  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20
 ------------------------------------------ 
 
 
@@ -964,77 +939,75 @@ M1:    PORT*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
   PRI: proportional reduction in inconsistency
 
      PORT GRID LOCAL SMALL SUPPORT   OUT    n   incl  PRI  
-32    1    1     1     1      1       1     12  0.767 0.729
  8    0    0     1     1      1       1     3   0.848 0.600
+32    1    1     1     1      1       0     10  0.736 0.686
  5    0    0     1     0      0       0     7   0.416 0.000
 29    1    1     1     0      0       0     4   0.214 0.000
 30    1    1     1     0      1       0     3   0.586 0.485
-31    1    1     1     1      0       0     3   0.493 0.434
+31    1    1     1     1      0       0     3   0.415 0.334
  7    0    0     1     1      0       0     2   0.570 0.182
 17    1    0     0     0      0       0     2   0.300 0.000
 25    1    1     0     0      0       0     2   0.283 0.000
-     cases                             
-32   9,10,12,13,16,18,19,20,21,22,24,44
- 8   1,4,11                            
- 5   26,27,33,37,39,46,47              
-29   23,34,40,43                       
-30   15,17,25                          
-31   29,32,36                          
- 7   30,35                             
-17   42,45                             
-25   38,41                             
+     cases                       
+ 8   1,4,11                      
+32   9,10,12,13,16,18,19,20,24,44
+ 5   26,27,33,37,39,46,47        
+29   23,34,40,43                 
+30   15,17,25                    
+31   29,32,36                    
+ 7   30,35                       
+17   42,45                       
+25   38,41                       
 
 
 --- (c) drop OFFTAKE | conservative ---
 
-M1: PORT*GRID*LOCAL*SMALL*SUPPORT + ~PORT*~GRID*LOCAL*SMALL*SUPPORT -> OUT
+M1: ~PORT*~GRID*LOCAL*SMALL*SUPPORT -> OUT
 
-                                    inclS   PRI   covS   covU  
--------------------------------------------------------------- 
-1    PORT*GRID*LOCAL*SMALL*SUPPORT  0.767  0.729  0.416  0.416 
-2  ~PORT*~GRID*LOCAL*SMALL*SUPPORT  0.848  0.600  0.098  0.098 
--------------------------------------------------------------- 
-                                M1  0.781  0.718  0.514 
-
-                                    cases 
------------------------------------------ 
-1    PORT*GRID*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22,24,44
-2  ~PORT*~GRID*LOCAL*SMALL*SUPPORT  1,4,11
------------------------------------------ 
+                                    inclS   PRI   covS   covU   cases 
+---------------------------------------------------------------------- 
+1  ~PORT*~GRID*LOCAL*SMALL*SUPPORT  0.848  0.600  0.111    -    1,4,11 
+---------------------------------------------------------------------- 
+                                M1  0.848  0.600  0.111 
 
 
 --- (c) drop OFFTAKE | parsimonious ---
 
-M1: SMALL*SUPPORT -> OUT
+M1: ~PORT*SUPPORT -> OUT 
+M2: ~GRID*SUPPORT -> OUT 
 
-                  inclS   PRI   covS   covU  
--------------------------------------------- 
-1  SMALL*SUPPORT  0.726  0.647  0.558    -   
--------------------------------------------- 
-              M1  0.726  0.647  0.558 
-
-                  cases 
------------------------ 
-1  SMALL*SUPPORT  1,4,11; 9,10,12,13,16,18,19,20,21,22,24,44
------------------------ 
+                                       ------------------- 
+                  inclS   PRI   covS   covU   (M1)   (M2)   cases 
+------------------------------------------------------------------ 
+1  ~PORT*SUPPORT  0.565  0.250  0.116  0.000    -           1,4,11 
+2  ~GRID*SUPPORT  0.694  0.321  0.142  0.026           -    1,4,11 
+------------------------------------------------------------------ 
+              M1  0.565  0.250  0.116 
+              M2  0.694  0.321  0.142 
 
 
 --- (c) drop OFFTAKE | intermediate (dir.exp = 1) ---
 
 From C1P1: 
 
-M1:    LOCAL*SMALL*SUPPORT -> OUT 
+M1:    ~PORT*LOCAL*SMALL*SUPPORT -> OUT 
 
-                        inclS   PRI   covS   covU  
--------------------------------------------------- 
-1  LOCAL*SMALL*SUPPORT  0.744  0.665  0.537    -   
--------------------------------------------------- 
-                    M1  0.744  0.665  0.537 
+                              inclS   PRI   covS   covU   cases 
+---------------------------------------------------------------- 
+1  ~PORT*LOCAL*SMALL*SUPPORT  0.664  0.346  0.111    -    1,4,11 
+---------------------------------------------------------------- 
+                          M1  0.664  0.346  0.111 
 
-                        cases 
------------------------------ 
-1  LOCAL*SMALL*SUPPORT  1,4,11; 9,10,12,13,16,18,19,20,21,22,24,44
------------------------------ 
+
+From C1P2: 
+
+M1:    ~GRID*LOCAL*SMALL*SUPPORT -> OUT 
+
+                              inclS   PRI   covS   covU   cases 
+---------------------------------------------------------------- 
+1  ~GRID*LOCAL*SMALL*SUPPORT  0.822  0.500  0.138    -    1,4,11 
+---------------------------------------------------------------- 
+                          M1  0.822  0.500  0.138 
 
 
 === (c) drop LOCAL | OUT truth table (incl.cut 0.75, n.cut 2) ===
@@ -1044,26 +1017,26 @@ M1:    LOCAL*SMALL*SUPPORT -> OUT
  incl: sufficiency inclusion score
   PRI: proportional reduction in inconsistency
 
-     PORT GRID OFFTAKE SMALL SUPPORT   OUT    n   incl  PRI  
-32    1    1      1      1      1       1     10  0.813 0.782
- 1    0    0      0      0      0       0     7   0.306 0.000
-25    1    1      0      0      0       0     4   0.158 0.000
- 4    0    0      0      1      1       0     3   0.691 0.375
-17    1    0      0      0      0       0     2   0.359 0.000
-28    1    1      0      1      1       0     2   0.210 0.000
-29    1    1      1      0      0       0     2   0.311 0.000
-30    1    1      1      0      1       0     2   0.641 0.555
-31    1    1      1      1      0       0     2   0.589 0.509
-     cases                       
-32   9,10,12,13,16,18,19,20,21,22
- 1   26,27,33,37,39,46,47        
-25   23,38,40,41                 
- 4   1,4,11                      
-17   42,45                       
-28   24,44                       
-29   34,43                       
-30   15,17                       
-31   32,36                       
+     PORT GRID OFFTAKE SMALL SUPPORT   OUT    n  incl  PRI  
+32    1    1      1      1      1       1     8  0.787 0.747
+ 1    0    0      0      0      0       0     7  0.306 0.000
+25    1    1      0      0      0       0     4  0.158 0.000
+ 4    0    0      0      1      1       0     3  0.691 0.375
+17    1    0      0      0      0       0     2  0.359 0.000
+28    1    1      0      1      1       0     2  0.210 0.000
+29    1    1      1      0      0       0     2  0.311 0.000
+30    1    1      1      0      1       0     2  0.641 0.555
+31    1    1      1      1      0       0     2  0.518 0.404
+     cases                 
+32   9,10,12,13,16,18,19,20
+ 1   26,27,33,37,39,46,47  
+25   23,38,40,41           
+ 4   1,4,11                
+17   42,45                 
+28   24,44                 
+29   34,43                 
+30   15,17                 
+31   32,36                 
 
 
 --- (c) drop LOCAL | conservative ---
@@ -1072,13 +1045,13 @@ M1: PORT*GRID*OFFTAKE*SMALL*SUPPORT -> OUT
 
                                     inclS   PRI   covS   covU  
 -------------------------------------------------------------- 
-1  PORT*GRID*OFFTAKE*SMALL*SUPPORT  0.813  0.782  0.437    -   
+1  PORT*GRID*OFFTAKE*SMALL*SUPPORT  0.787  0.747  0.422    -   
 -------------------------------------------------------------- 
-                                M1  0.813  0.782  0.437 
+                                M1  0.787  0.747  0.422 
 
                                     cases 
 ----------------------------------------- 
-1  PORT*GRID*OFFTAKE*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+1  PORT*GRID*OFFTAKE*SMALL*SUPPORT  9,10,12,13,16,18,19,20
 ----------------------------------------- 
 
 
@@ -1087,10 +1060,10 @@ M1: PORT*GRID*OFFTAKE*SMALL*SUPPORT -> OUT
 M1: OFFTAKE*SMALL*SUPPORT -> OUT
 
                           inclS   PRI   covS   covU   cases 
----------------------------------------------------------------------------------- 
-1  OFFTAKE*SMALL*SUPPORT  0.792  0.751  0.456    -    9,10,12,13,16,18,19,20,21,22 
----------------------------------------------------------------------------------- 
-                      M1  0.792  0.751  0.456 
+---------------------------------------------------------------------------- 
+1  OFFTAKE*SMALL*SUPPORT  0.766  0.712  0.444    -    9,10,12,13,16,18,19,20 
+---------------------------------------------------------------------------- 
+                      M1  0.766  0.712  0.444 
 
 
 --- (c) drop LOCAL | intermediate (dir.exp = 1) ---
@@ -1101,13 +1074,13 @@ M1:    PORT*GRID*OFFTAKE*SMALL*SUPPORT -> OUT
 
                                     inclS   PRI   covS   covU  
 -------------------------------------------------------------- 
-1  PORT*GRID*OFFTAKE*SMALL*SUPPORT  0.813  0.782  0.437    -   
+1  PORT*GRID*OFFTAKE*SMALL*SUPPORT  0.787  0.747  0.422    -   
 -------------------------------------------------------------- 
-                                M1  0.813  0.782  0.437 
+                                M1  0.787  0.747  0.422 
 
                                     cases 
 ----------------------------------------- 
-1  PORT*GRID*OFFTAKE*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+1  PORT*GRID*OFFTAKE*SMALL*SUPPORT  9,10,12,13,16,18,19,20
 ----------------------------------------- 
 
 
@@ -1119,23 +1092,23 @@ M1:    PORT*GRID*OFFTAKE*SMALL*SUPPORT -> OUT
   PRI: proportional reduction in inconsistency
 
      PORT GRID OFFTAKE LOCAL SUPPORT   OUT    n   incl  PRI  
-32    1    1      1      1      1       1     12  0.804 0.773
+32    1    1      1      1      1       1     10  0.778 0.737
  4    0    0      0      1      1       1     3   0.833 0.562
  3    0    0      0      1      0       0     8   0.462 0.109
-31    1    1      1      1      0       0     4   0.567 0.466
+31    1    1      1      1      0       0     4   0.502 0.363
 27    1    1      0      1      0       0     3   0.179 0.000
 28    1    1      0      1      1       0     3   0.182 0.000
 17    1    0      0      0      0       0     2   0.359 0.000
 25    1    1      0      0      0       0     2   0.180 0.000
-     cases                             
-32   9,10,12,13,15,16,17,18,19,20,21,22
- 4   1,4,11                            
- 3   26,27,33,35,37,39,46,47           
-31   32,34,36,43                       
-27   23,29,40                          
-28   24,25,44                          
-17   42,45                             
-25   38,41                             
+     cases                       
+32   9,10,12,13,15,16,17,18,19,20
+ 4   1,4,11                      
+ 3   26,27,33,35,37,39,46,47     
+31   32,34,36,43                 
+27   23,29,40                    
+28   24,25,44                    
+17   42,45                       
+25   38,41                       
 
 
 --- (c) drop SMALL | conservative ---
@@ -1144,14 +1117,14 @@ M1: PORT*GRID*OFFTAKE*LOCAL*SUPPORT + ~PORT*~GRID*~OFFTAKE*LOCAL*SUPPORT -> OUT
 
                                        inclS   PRI   covS   covU  
 ----------------------------------------------------------------- 
-1     PORT*GRID*OFFTAKE*LOCAL*SUPPORT  0.804  0.773  0.442  0.442 
-2  ~PORT*~GRID*~OFFTAKE*LOCAL*SUPPORT  0.833  0.562  0.102  0.102 
+1     PORT*GRID*OFFTAKE*LOCAL*SUPPORT  0.778  0.737  0.427  0.427 
+2  ~PORT*~GRID*~OFFTAKE*LOCAL*SUPPORT  0.833  0.562  0.116  0.116 
 ----------------------------------------------------------------- 
-                                   M1  0.809  0.754  0.544 
+                                   M1  0.789  0.719  0.543 
 
                                        cases 
 -------------------------------------------- 
-1     PORT*GRID*OFFTAKE*LOCAL*SUPPORT  9,10,12,13,15,16,17,18,19,20,21,22
+1     PORT*GRID*OFFTAKE*LOCAL*SUPPORT  9,10,12,13,15,16,17,18,19,20
 2  ~PORT*~GRID*~OFFTAKE*LOCAL*SUPPORT  1,4,11
 -------------------------------------------- 
 
@@ -1164,17 +1137,17 @@ M2: OFFTAKE*SUPPORT + (~GRID*SUPPORT) -> OUT
                                          ------------------- 
                     inclS   PRI   covS   covU   (M1)   (M2)  
 ------------------------------------------------------------ 
-1 OFFTAKE*SUPPORT  0.783  0.750  0.563  0.544  0.563  0.544 
+1 OFFTAKE*SUPPORT  0.762  0.721  0.565  0.543  0.565  0.543 
 ------------------------------------------------------------ 
-2    ~PORT*SUPPORT  0.565  0.250  0.102  0.000  0.102        
-3    ~GRID*SUPPORT  0.694  0.321  0.126  0.004         0.106 
+2    ~PORT*SUPPORT  0.565  0.250  0.116  0.000  0.116        
+3    ~GRID*SUPPORT  0.694  0.321  0.142  0.005         0.121 
 ------------------------------------------------------------ 
-                M1  0.755  0.696  0.665 
-                M2  0.760  0.700  0.670 
+                M1  0.736  0.666  0.681 
+                M2  0.741  0.670  0.685 
 
                     cases 
 ------------------------- 
-1  OFFTAKE*SUPPORT  9,10,12,13,15,16,17,18,19,20,21,22
+1  OFFTAKE*SUPPORT  9,10,12,13,15,16,17,18,19,20
 ------------------------- 
 2    ~PORT*SUPPORT  1,4,11
 3    ~GRID*SUPPORT  1,4,11
@@ -1189,15 +1162,15 @@ M1:    ~PORT*LOCAL*SUPPORT + GRID*OFFTAKE*LOCAL*SUPPORT -> OUT
 
                                inclS   PRI   covS   covU  
 --------------------------------------------------------- 
-1         ~PORT*LOCAL*SUPPORT  0.660  0.333  0.102  0.102 
-2  GRID*OFFTAKE*LOCAL*SUPPORT  0.777  0.742  0.442  0.442 
+1         ~PORT*LOCAL*SUPPORT  0.660  0.333  0.116  0.116 
+2  GRID*OFFTAKE*LOCAL*SUPPORT  0.748  0.704  0.427  0.427 
 --------------------------------------------------------- 
-                           M1  0.772  0.710  0.544 
+                           M1  0.750  0.671  0.543 
 
                                cases 
 ------------------------------------ 
 1         ~PORT*LOCAL*SUPPORT  1,4,11
-2  GRID*OFFTAKE*LOCAL*SUPPORT  9,10,12,13,15,16,17,18,19,20,21,22
+2  GRID*OFFTAKE*LOCAL*SUPPORT  9,10,12,13,15,16,17,18,19,20
 ------------------------------------ 
 
 
@@ -1207,15 +1180,15 @@ M1:    ~GRID*LOCAL*SUPPORT + PORT*OFFTAKE*LOCAL*SUPPORT -> OUT
 
                                inclS   PRI   covS   covU  
 --------------------------------------------------------- 
-1         ~GRID*LOCAL*SUPPORT  0.811  0.474  0.126  0.106 
-2  PORT*OFFTAKE*LOCAL*SUPPORT  0.811  0.773  0.461  0.442 
+1         ~GRID*LOCAL*SUPPORT  0.811  0.474  0.142  0.121 
+2  PORT*OFFTAKE*LOCAL*SUPPORT  0.787  0.737  0.449  0.427 
 --------------------------------------------------------- 
-                           M1  0.806  0.741  0.567 
+                           M1  0.786  0.705  0.570 
 
                                cases 
 ------------------------------------ 
 1         ~GRID*LOCAL*SUPPORT  1,4,11
-2  PORT*OFFTAKE*LOCAL*SUPPORT  9,10,12,13,15,16,17,18,19,20,21,22
+2  PORT*OFFTAKE*LOCAL*SUPPORT  9,10,12,13,15,16,17,18,19,20
 ------------------------------------ 
 
 
@@ -1227,7 +1200,7 @@ M1:    ~GRID*LOCAL*SUPPORT + PORT*OFFTAKE*LOCAL*SUPPORT -> OUT
   PRI: proportional reduction in inconsistency
 
      PORT GRID OFFTAKE LOCAL SMALL   OUT    n   incl  PRI  
-32    1    1      1      1     1      1     12  0.769 0.742
+32    1    1      1      1     1      0     10  0.725 0.687
  3    0    0      0      1     0      0     7   0.416 0.000
  4    0    0      0      1     1      0     4   0.617 0.305
 31    1    1      1      1     0      0     4   0.565 0.409
@@ -1235,61 +1208,65 @@ M1:    ~GRID*LOCAL*SUPPORT + PORT*OFFTAKE*LOCAL*SUPPORT -> OUT
 28    1    1      0      1     1      0     3   0.112 0.000
 17    1    0      0      0     0      0     2   0.359 0.000
 25    1    1      0      0     0      0     2   0.180 0.000
-     cases                             
-32   9,10,12,13,16,18,19,20,21,22,32,36
- 3   26,27,33,37,39,46,47              
- 4   1,4,11,35                         
-31   15,17,34,43                       
-27   23,25,40                          
-28   24,29,44                          
-17   42,45                             
-25   38,41                             
+     cases                       
+32   9,10,12,13,16,18,19,20,32,36
+ 3   26,27,33,37,39,46,47        
+ 4   1,4,11,35                   
+31   15,17,34,43                 
+27   23,25,40                    
+28   24,29,44                    
+17   42,45                       
+25   38,41                       
+
+It seems that all output values have been coded to zero.
+Suggestion: lower the inclusion score for the presence of the outcome,
+the relevant argument is "incl.cut" which now has a value of 0.75.
 
 
 --- (c) drop SUPPORT | conservative ---
 
-M1: PORT*GRID*OFFTAKE*LOCAL*SMALL -> OUT
+Error : None of the values in OUT is explained. Please check the truth
+       table.
 
-                                  inclS   PRI   covS   covU  
------------------------------------------------------------- 
-1  PORT*GRID*OFFTAKE*LOCAL*SMALL  0.769  0.742  0.568    -   
------------------------------------------------------------- 
-                              M1  0.769  0.742  0.568 
 
-                                  cases 
---------------------------------------- 
-1  PORT*GRID*OFFTAKE*LOCAL*SMALL  9,10,12,13,16,18,19,20,21,22,32,36
---------------------------------------- 
+[1] "Error : None of the values in OUT is explained. Please check the truth\n       table.\n\n\n"
+attr(,"class")
+[1] "try-error"
+attr(,"condition")
+<simpleError: None of the values in OUT is explained. Please check the truth
+       table.
 
+>
 
 --- (c) drop SUPPORT | parsimonious ---
 
-M1: OFFTAKE*SMALL -> OUT
+Error : None of the values in OUT is explained. Please check the truth
+       table.
 
-                  inclS   PRI   covS   covU   cases 
--------------------------------------------------------------------------------- 
-1  OFFTAKE*SMALL  0.714  0.672  0.626    -    9,10,12,13,16,18,19,20,21,22,32,36 
--------------------------------------------------------------------------------- 
-              M1  0.714  0.672  0.626 
 
+[1] "Error : None of the values in OUT is explained. Please check the truth\n       table.\n\n\n"
+attr(,"class")
+[1] "try-error"
+attr(,"condition")
+<simpleError: None of the values in OUT is explained. Please check the truth
+       table.
+
+>
 
 --- (c) drop SUPPORT | intermediate (dir.exp = 1) ---
 
-From C1P1: 
+Error : None of the values in OUT is explained. Please check the truth
+       table.
 
-M1:    PORT*GRID*OFFTAKE*LOCAL*SMALL -> OUT 
 
-                                  inclS   PRI   covS   covU  
------------------------------------------------------------- 
-1  PORT*GRID*OFFTAKE*LOCAL*SMALL  0.769  0.742  0.568    -   
------------------------------------------------------------- 
-                              M1  0.769  0.742  0.568 
+[1] "Error : None of the values in OUT is explained. Please check the truth\n       table.\n\n\n"
+attr(,"class")
+[1] "try-error"
+attr(,"condition")
+<simpleError: None of the values in OUT is explained. Please check the truth
+       table.
 
-                                  cases 
---------------------------------------- 
-1  PORT*GRID*OFFTAKE*LOCAL*SMALL  9,10,12,13,16,18,19,20,21,22,32,36
---------------------------------------- 
-
+>
 
 === (d) incl.cut 0.8 | OUT truth table (incl.cut 0.8, n.cut 2) ===
 
@@ -1298,114 +1275,84 @@ M1:    PORT*GRID*OFFTAKE*LOCAL*SMALL -> OUT
  incl: sufficiency inclusion score
   PRI: proportional reduction in inconsistency
 
-     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n   incl  PRI  
-64    1    1      1      1     1      1       1     10  0.805 0.772
- 8    0    0      0      1     1      1       1     3   0.848 0.600
- 5    0    0      0      1     0      0       0     7   0.416 0.000
-33    1    0      0      0     0      0       0     2   0.359 0.000
-49    1    1      0      0     0      0       0     2   0.180 0.000
-53    1    1      0      1     0      0       0     2   0.142 0.000
-56    1    1      0      1     1      1       0     2   0.210 0.000
-61    1    1      1      1     0      0       0     2   0.292 0.000
-62    1    1      1      1     0      1       0     2   0.619 0.520
-63    1    1      1      1     1      0       0     2   0.571 0.512
-     cases                       
-64   9,10,12,13,16,18,19,20,21,22
- 8   1,4,11                      
- 5   26,27,33,37,39,46,47        
-33   42,45                       
-49   38,41                       
-53   23,40                       
-56   24,44                       
-61   34,43                       
-62   15,17                       
-63   32,36                       
+     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n  incl  PRI  
+ 8    0    0      0      1     1      1       1     3  0.848 0.600
+64    1    1      1      1     1      1       0     8  0.777 0.733
+ 5    0    0      0      1     0      0       0     7  0.416 0.000
+33    1    0      0      0     0      0       0     2  0.359 0.000
+49    1    1      0      0     0      0       0     2  0.180 0.000
+53    1    1      0      1     0      0       0     2  0.142 0.000
+56    1    1      0      1     1      1       0     2  0.210 0.000
+61    1    1      1      1     0      0       0     2  0.292 0.000
+62    1    1      1      1     0      1       0     2  0.619 0.520
+63    1    1      1      1     1      0       0     2  0.492 0.407
+     cases                 
+ 8   1,4,11                
+64   9,10,12,13,16,18,19,20
+ 5   26,27,33,37,39,46,47  
+33   42,45                 
+49   38,41                 
+53   23,40                 
+56   24,44                 
+61   34,43                 
+62   15,17                 
+63   32,36                 
 
 
 --- (d) incl.cut 0.8 | conservative ---
 
-M1: PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT +
-    ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
+M1: ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
 
-                                             inclS   PRI   covS   covU  
------------------------------------------------------------------------ 
-1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.805  0.772  0.416  0.416 
-2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  0.848  0.600  0.098  0.098 
------------------------------------------------------------------------ 
-                                         M1  0.813  0.756  0.514 
-
-                                             cases 
--------------------------------------------------- 
-1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
-2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  1,4,11
--------------------------------------------------- 
+                                             inclS   PRI   covS   covU   cases 
+------------------------------------------------------------------------------- 
+1  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  0.848  0.600  0.111    -    1,4,11 
+------------------------------------------------------------------------------- 
+                                         M1  0.848  0.600  0.111 
 
 
 --- (d) incl.cut 0.8 | parsimonious ---
 
-M1: OFFTAKE*SMALL*SUPPORT + (~PORT*SMALL) -> OUT 
-M2: OFFTAKE*SMALL*SUPPORT + (~PORT*SUPPORT) -> OUT 
-M3: OFFTAKE*SMALL*SUPPORT + (~GRID*SMALL) -> OUT 
-M4: OFFTAKE*SMALL*SUPPORT + (~GRID*SUPPORT) -> OUT 
+M1: ~PORT*SMALL -> OUT 
+M2: ~PORT*SUPPORT -> OUT 
+M3: ~GRID*SMALL -> OUT 
+M4: ~GRID*SUPPORT -> OUT 
 
+                                       --------------------------------- 
+                  inclS   PRI   covS   covU   (M1)   (M2)   (M3)   (M4)   cases 
 -------------------------------------------------------------------------------- 
-                          inclS   PRI   covS   covU   (M1)   (M2)   (M3)   (M4)  
+1    ~PORT*SMALL  0.383  0.145  0.194  0.000    -                         1,4,11 
+2  ~PORT*SUPPORT  0.565  0.250  0.116  0.000           -                  1,4,11 
+3    ~GRID*SMALL  0.435  0.156  0.221  0.000                  -           1,4,11 
+4  ~GRID*SUPPORT  0.694  0.321  0.142  0.000                         -    1,4,11 
 -------------------------------------------------------------------------------- 
-1  OFFTAKE*SMALL*SUPPORT  0.792  0.751  0.456  0.437  0.456  0.456  0.437  0.437 
--------------------------------------------------------------------------------- 
-2            ~PORT*SMALL  0.383  0.145  0.171  0.000  0.171                      
-3          ~PORT*SUPPORT  0.565  0.250  0.102  0.000         0.102               
-4            ~GRID*SMALL  0.435  0.156  0.195  0.000                0.175        
-5          ~GRID*SUPPORT  0.694  0.321  0.126  0.000                       0.106 
--------------------------------------------------------------------------------- 
-
-                          cases 
-------------------------------- 
-1  OFFTAKE*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
-------------------------------- 
-2            ~PORT*SMALL  1,4,11
-3          ~PORT*SUPPORT  1,4,11
-4            ~GRID*SMALL  1,4,11
-5          ~GRID*SUPPORT  1,4,11
-------------------------------- 
+              M1  0.383  0.145  0.194 
+              M2  0.565  0.250  0.116 
+              M3  0.435  0.156  0.221 
+              M4  0.694  0.321  0.142 
 
 
 --- (d) incl.cut 0.8 | intermediate (dir.exp = 1) ---
 
 From C1P1, C1P2: 
 
-M1:    ~PORT*LOCAL*SMALL*SUPPORT + GRID*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT 
+M1:    ~PORT*LOCAL*SMALL*SUPPORT -> OUT 
 
-                                     inclS   PRI   covS   covU  
---------------------------------------------------------------- 
-1         ~PORT*LOCAL*SMALL*SUPPORT  0.664  0.346  0.098  0.098 
-2  GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.776  0.739  0.416  0.416 
---------------------------------------------------------------- 
-                                 M1  0.774  0.709  0.514 
-
-                                     cases 
------------------------------------------- 
-1         ~PORT*LOCAL*SMALL*SUPPORT  1,4,11
-2  GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
------------------------------------------- 
+                              inclS   PRI   covS   covU   cases 
+---------------------------------------------------------------- 
+1  ~PORT*LOCAL*SMALL*SUPPORT  0.664  0.346  0.111    -    1,4,11 
+---------------------------------------------------------------- 
+                          M1  0.664  0.346  0.111 
 
 
 From C1P3, C1P4: 
 
-M1:    ~GRID*LOCAL*SMALL*SUPPORT + PORT*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT 
+M1:    ~GRID*LOCAL*SMALL*SUPPORT -> OUT 
 
-                                     inclS   PRI   covS   covU  
---------------------------------------------------------------- 
-1         ~GRID*LOCAL*SMALL*SUPPORT  0.822  0.500  0.122  0.102 
-2  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  0.812  0.772  0.435  0.416 
---------------------------------------------------------------- 
-                                 M1  0.809  0.743  0.537 
-
-                                     cases 
------------------------------------------- 
-1         ~GRID*LOCAL*SMALL*SUPPORT  1,4,11
-2  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
------------------------------------------- 
+                              inclS   PRI   covS   covU   cases 
+---------------------------------------------------------------- 
+1  ~GRID*LOCAL*SMALL*SUPPORT  0.822  0.500  0.138    -    1,4,11 
+---------------------------------------------------------------- 
+                          M1  0.822  0.500  0.138 
 
 
 === (d) incl.cut 0.85 | OUT truth table (incl.cut 0.85, n.cut 2) ===
@@ -1415,28 +1362,28 @@ M1:    ~GRID*LOCAL*SMALL*SUPPORT + PORT*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
  incl: sufficiency inclusion score
   PRI: proportional reduction in inconsistency
 
-     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n   incl  PRI  
-64    1    1      1      1     1      1       0     10  0.805 0.772
- 5    0    0      0      1     0      0       0     7   0.416 0.000
- 8    0    0      0      1     1      1       0     3   0.848 0.600
-33    1    0      0      0     0      0       0     2   0.359 0.000
-49    1    1      0      0     0      0       0     2   0.180 0.000
-53    1    1      0      1     0      0       0     2   0.142 0.000
-56    1    1      0      1     1      1       0     2   0.210 0.000
-61    1    1      1      1     0      0       0     2   0.292 0.000
-62    1    1      1      1     0      1       0     2   0.619 0.520
-63    1    1      1      1     1      0       0     2   0.571 0.512
-     cases                       
-64   9,10,12,13,16,18,19,20,21,22
- 5   26,27,33,37,39,46,47        
- 8   1,4,11                      
-33   42,45                       
-49   38,41                       
-53   23,40                       
-56   24,44                       
-61   34,43                       
-62   15,17                       
-63   32,36                       
+     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n  incl  PRI  
+64    1    1      1      1     1      1       0     8  0.777 0.733
+ 5    0    0      0      1     0      0       0     7  0.416 0.000
+ 8    0    0      0      1     1      1       0     3  0.848 0.600
+33    1    0      0      0     0      0       0     2  0.359 0.000
+49    1    1      0      0     0      0       0     2  0.180 0.000
+53    1    1      0      1     0      0       0     2  0.142 0.000
+56    1    1      0      1     1      1       0     2  0.210 0.000
+61    1    1      1      1     0      0       0     2  0.292 0.000
+62    1    1      1      1     0      1       0     2  0.619 0.520
+63    1    1      1      1     1      0       0     2  0.492 0.407
+     cases                 
+64   9,10,12,13,16,18,19,20
+ 5   26,27,33,37,39,46,47  
+ 8   1,4,11                
+33   42,45                 
+49   38,41                 
+53   23,40                 
+56   24,44                 
+61   34,43                 
+62   15,17                 
+63   32,36                 
 
 It seems that all output values have been coded to zero.
 Suggestion: lower the inclusion score for the presence of the outcome,
@@ -1444,6 +1391,10 @@ the relevant argument is "incl.cut" which now has a value of 0.85.
 
 
 --- (d) incl.cut 0.85 | conservative ---
+
+Error : None of the values in OUT is explained. Please check the truth
+       table.
+
 
 [1] "Error : None of the values in OUT is explained. Please check the truth\n       table.\n\n\n"
 attr(,"class")
@@ -1456,6 +1407,10 @@ attr(,"condition")
 
 --- (d) incl.cut 0.85 | parsimonious ---
 
+Error : None of the values in OUT is explained. Please check the truth
+       table.
+
+
 [1] "Error : None of the values in OUT is explained. Please check the truth\n       table.\n\n\n"
 attr(,"class")
 [1] "try-error"
@@ -1466,6 +1421,10 @@ attr(,"condition")
 >
 
 --- (d) incl.cut 0.85 | intermediate (dir.exp = 1) ---
+
+Error : None of the values in OUT is explained. Please check the truth
+       table.
+
 
 [1] "Error : None of the values in OUT is explained. Please check the truth\n       table.\n\n\n"
 attr(,"class")
@@ -1483,40 +1442,40 @@ attr(,"condition")
  incl: sufficiency inclusion score
   PRI: proportional reduction in inconsistency
 
-     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n   incl  PRI  
-64    1    1      1      1     1      1       1     10  0.805 0.772
- 8    0    0      0      1     1      1       1     3   0.848 0.600
- 5    0    0      0      1     0      0       0     7   0.416 0.000
-33    1    0      0      0     0      0       0     2   0.359 0.000
-49    1    1      0      0     0      0       0     2   0.180 0.000
-53    1    1      0      1     0      0       0     2   0.142 0.000
-56    1    1      0      1     1      1       0     2   0.210 0.000
-61    1    1      1      1     0      0       0     2   0.292 0.000
-62    1    1      1      1     0      1       0     2   0.619 0.520
-63    1    1      1      1     1      0       0     2   0.571 0.512
- 7    0    0      0      1     1      0       0     1   0.671 0.255
-15    0    0      1      1     1      0       0     1   0.000 0.000
-24    0    1      0      1     1      1       0     1   0.000 0.000
-40    1    0      0      1     1      1       0     1   0.727 0.000
-54    1    1      0      1     0      1       0     1   0.000 0.000
-55    1    1      0      1     1      0       0     1   0.135 0.000
-     cases                       
-64   9,10,12,13,16,18,19,20,21,22
- 8   1,4,11                      
- 5   26,27,33,37,39,46,47        
-33   42,45                       
-49   38,41                       
-53   23,40                       
-56   24,44                       
-61   34,43                       
-62   15,17                       
-63   32,36                       
- 7   35                          
-15   30                          
-24   31                          
-40   5                           
-54   25                          
-55   29                          
+     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n  incl  PRI  
+64    1    1      1      1     1      1       1     8  0.777 0.733
+ 8    0    0      0      1     1      1       1     3  0.848 0.600
+ 5    0    0      0      1     0      0       0     7  0.416 0.000
+33    1    0      0      0     0      0       0     2  0.359 0.000
+49    1    1      0      0     0      0       0     2  0.180 0.000
+53    1    1      0      1     0      0       0     2  0.142 0.000
+56    1    1      0      1     1      1       0     2  0.210 0.000
+61    1    1      1      1     0      0       0     2  0.292 0.000
+62    1    1      1      1     0      1       0     2  0.619 0.520
+63    1    1      1      1     1      0       0     2  0.492 0.407
+ 7    0    0      0      1     1      0       0     1  0.671 0.255
+15    0    0      1      1     1      0       0     1  0.000 0.000
+24    0    1      0      1     1      1       0     1  0.000 0.000
+40    1    0      0      1     1      1       0     1  0.727 0.000
+54    1    1      0      1     0      1       0     1  0.000 0.000
+55    1    1      0      1     1      0       0     1  0.135 0.000
+     cases                 
+64   9,10,12,13,16,18,19,20
+ 8   1,4,11                
+ 5   26,27,33,37,39,46,47  
+33   42,45                 
+49   38,41                 
+53   23,40                 
+56   24,44                 
+61   34,43                 
+62   15,17                 
+63   32,36                 
+ 7   35                    
+15   30                    
+24   31                    
+40   5                     
+54   25                    
+55   29                    
 
 
 --- (e) n.cut 1 | conservative ---
@@ -1526,14 +1485,14 @@ M1: PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT +
 
                                              inclS   PRI   covS   covU  
 ----------------------------------------------------------------------- 
-1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.805  0.772  0.416  0.416 
-2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  0.848  0.600  0.098  0.098 
+1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.777  0.733  0.398  0.398 
+2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  0.848  0.600  0.111  0.111 
 ----------------------------------------------------------------------- 
-                                         M1  0.813  0.756  0.514 
+                                         M1  0.792  0.719  0.509 
 
                                              cases 
 -------------------------------------------------- 
-1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20
 2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  1,4,11
 -------------------------------------------------- 
 
@@ -1543,11 +1502,11 @@ M1: PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT +
 M1: ~PORT*~GRID*SUPPORT + OFFTAKE*SMALL*SUPPORT -> OUT
 
                           inclS   PRI   covS   covU   cases 
----------------------------------------------------------------------------------- 
-1    ~PORT*~GRID*SUPPORT  0.686  0.360  0.102  0.102  1,4,11 
-2  OFFTAKE*SMALL*SUPPORT  0.792  0.751  0.456  0.456  9,10,12,13,16,18,19,20,21,22 
----------------------------------------------------------------------------------- 
-                      M1  0.770  0.699  0.558 
+---------------------------------------------------------------------------- 
+1    ~PORT*~GRID*SUPPORT  0.686  0.360  0.116  0.116  1,4,11 
+2  OFFTAKE*SMALL*SUPPORT  0.766  0.712  0.444  0.444  9,10,12,13,16,18,19,20 
+---------------------------------------------------------------------------- 
+                      M1  0.748  0.659  0.560 
 
 
 --- (e) n.cut 1 | intermediate (dir.exp = 1) ---
@@ -1559,160 +1518,155 @@ M1:    ~PORT*~GRID*LOCAL*SMALL*SUPPORT + PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT
 
                                           inclS   PRI   covS   covU  
 -------------------------------------------------------------------- 
-1        ~PORT*~GRID*LOCAL*SMALL*SUPPORT  0.848  0.600  0.098  0.098 
-2  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.805  0.772  0.416  0.416 
+1        ~PORT*~GRID*LOCAL*SMALL*SUPPORT  0.848  0.600  0.111  0.111 
+2  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.777  0.733  0.398  0.398 
 -------------------------------------------------------------------- 
-                                      M1  0.813  0.756  0.514 
+                                      M1  0.792  0.719  0.509 
 
                                           cases 
 ----------------------------------------------- 
 1        ~PORT*~GRID*LOCAL*SMALL*SUPPORT  1,4,11
-2  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+2  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20
 ----------------------------------------------- 
 
 
-(f) strict N = 28 
+(f) strict N = 26 
 
-=== (f) strict 28, n.cut 2 | OUT truth table (incl.cut 0.75, n.cut 2) ===
+=== (f) dormant/on hold excluded, n.cut 2 | OUT truth table (incl.cut 0.75, n.cut 2) ===
 
   OUT: output value
     n: number of cases in configuration
  incl: sufficiency inclusion score
   PRI: proportional reduction in inconsistency
 
-     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n   incl  PRI  
-64    1    1      1      1     1      1       1     10  0.809 0.790
- 8    0    0      0      1     1      1       1     3   0.818 0.600
- 5    0    0      0      1     0      0       0     2   0.000 0.000
-62    1    1      1      1     0      1       0     2   0.592 0.525
-     cases                       
-64   9,10,12,13,16,18,19,20,21,22
- 8   1,4,11                      
- 5   27,33                       
-62   15,17                       
+     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n  incl  PRI  
+64    1    1      1      1     1      1       1     8  0.778 0.754
+ 8    0    0      0      1     1      1       1     3  0.818 0.600
+ 5    0    0      0      1     0      0       0     2  0.000 0.000
+62    1    1      1      1     0      1       0     2  0.592 0.525
+     cases                 
+64   9,10,12,13,16,18,19,20
+ 8   1,4,11                
+ 5   27,33                 
+62   15,17                 
 
 
---- (f) strict 28, n.cut 2 | conservative ---
+--- (f) dormant/on hold excluded, n.cut 2 | conservative ---
 
 M1: PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT +
     ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
 
                                              inclS   PRI   covS   covU  
 ----------------------------------------------------------------------- 
-1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.809  0.790  0.486  0.486 
-2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  0.818  0.600  0.101  0.101 
+1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.778  0.754  0.475  0.475 
+2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  0.818  0.600  0.118  0.118 
 ----------------------------------------------------------------------- 
-                                         M1  0.810  0.773  0.587 
+                                         M1  0.786  0.737  0.593 
 
                                              cases 
 -------------------------------------------------- 
-1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20
 2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  1,4,11
 -------------------------------------------------- 
 
 
---- (f) strict 28, n.cut 2 | parsimonious ---
+--- (f) dormant/on hold excluded, n.cut 2 | parsimonious ---
 
 M1: SMALL -> OUT
 
           inclS   PRI   covS   covU   cases 
--------------------------------------------------------------------------- 
-1  SMALL  0.569  0.522  0.863    -    1,4,11; 9,10,12,13,16,18,19,20,21,22 
--------------------------------------------------------------------------- 
-      M1  0.569  0.522  0.863 
+-------------------------------------------------------------------- 
+1  SMALL  0.522  0.464  0.839    -    1,4,11; 9,10,12,13,16,18,19,20 
+-------------------------------------------------------------------- 
+      M1  0.522  0.464  0.839 
 
 
---- (f) strict 28, n.cut 2 | intermediate (dir.exp = 1) ---
+--- (f) dormant/on hold excluded, n.cut 2 | intermediate (dir.exp = 1) ---
 
 From C1P1: 
 
 M1:    LOCAL*SMALL*SUPPORT -> OUT 
 
-                        inclS   PRI   covS   covU  
--------------------------------------------------- 
-1  LOCAL*SMALL*SUPPORT  0.750  0.694  0.616    -   
--------------------------------------------------- 
-                    M1  0.750  0.694  0.616 
-
-                        cases 
------------------------------ 
-1  LOCAL*SMALL*SUPPORT  1,4,11; 9,10,12,13,16,18,19,20,21,22
------------------------------ 
+                        inclS   PRI   covS   covU   cases 
+---------------------------------------------------------------------------------- 
+1  LOCAL*SMALL*SUPPORT  0.722  0.652  0.628    -    1,4,11; 9,10,12,13,16,18,19,20 
+---------------------------------------------------------------------------------- 
+                    M1  0.722  0.652  0.628 
 
 
-=== (f) strict 28, n.cut 1 | OUT truth table (incl.cut 0.75, n.cut 1) ===
+=== (f) dormant/on hold excluded, n.cut 1 | OUT truth table (incl.cut 0.75, n.cut 1) ===
 
   OUT: output value
     n: number of cases in configuration
  incl: sufficiency inclusion score
   PRI: proportional reduction in inconsistency
 
-     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n   incl  PRI  
-64    1    1      1      1     1      1       1     10  0.809 0.790
- 8    0    0      0      1     1      1       1     3   0.818 0.600
- 5    0    0      0      1     0      0       0     2   0.000 0.000
-62    1    1      1      1     0      1       0     2   0.592 0.525
- 7    0    0      0      1     1      0       0     1   0.478 0.273
-15    0    0      1      1     1      0       0     1   0.000 0.000
-24    0    1      0      1     1      1       0     1   0.000 0.000
-40    1    0      0      1     1      1       0     1   0.727 0.000
-49    1    1      0      0     0      0       0     1   0.000 0.000
-53    1    1      0      1     0      0       0     1   0.000 0.000
-54    1    1      0      1     0      1       0     1   0.000 0.000
-55    1    1      0      1     1      0       0     1   0.000 0.000
-56    1    1      0      1     1      1       0     1   0.000 0.000
-61    1    1      1      1     0      0       0     1   0.000 0.000
-63    1    1      1      1     1      0       0     1   0.551 0.542
-     cases                       
-64   9,10,12,13,16,18,19,20,21,22
- 8   1,4,11                      
- 5   27,33                       
-62   15,17                       
- 7   35                          
-15   30                          
-24   31                          
-40   5                           
-49   38                          
-53   23                          
-54   25                          
-55   29                          
-56   24                          
-61   34                          
-63   32                          
+     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n  incl  PRI  
+64    1    1      1      1     1      1       1     8  0.778 0.754
+ 8    0    0      0      1     1      1       1     3  0.818 0.600
+ 5    0    0      0      1     0      0       0     2  0.000 0.000
+62    1    1      1      1     0      1       0     2  0.592 0.525
+ 7    0    0      0      1     1      0       0     1  0.478 0.273
+15    0    0      1      1     1      0       0     1  0.000 0.000
+24    0    1      0      1     1      1       0     1  0.000 0.000
+40    1    0      0      1     1      1       0     1  0.727 0.000
+49    1    1      0      0     0      0       0     1  0.000 0.000
+53    1    1      0      1     0      0       0     1  0.000 0.000
+54    1    1      0      1     0      1       0     1  0.000 0.000
+55    1    1      0      1     1      0       0     1  0.000 0.000
+56    1    1      0      1     1      1       0     1  0.000 0.000
+61    1    1      1      1     0      0       0     1  0.000 0.000
+63    1    1      1      1     1      0       0     1  0.450 0.436
+     cases                 
+64   9,10,12,13,16,18,19,20
+ 8   1,4,11                
+ 5   27,33                 
+62   15,17                 
+ 7   35                    
+15   30                    
+24   31                    
+40   5                     
+49   38                    
+53   23                    
+54   25                    
+55   29                    
+56   24                    
+61   34                    
+63   32                    
 
 
---- (f) strict 28, n.cut 1 | conservative ---
+--- (f) dormant/on hold excluded, n.cut 1 | conservative ---
 
 M1: PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT +
     ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
 
                                              inclS   PRI   covS   covU  
 ----------------------------------------------------------------------- 
-1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.809  0.790  0.486  0.486 
-2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  0.818  0.600  0.101  0.101 
+1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.778  0.754  0.475  0.475 
+2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  0.818  0.600  0.118  0.118 
 ----------------------------------------------------------------------- 
-                                         M1  0.810  0.773  0.587 
+                                         M1  0.786  0.737  0.593 
 
                                              cases 
 -------------------------------------------------- 
-1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20
 2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  1,4,11
 -------------------------------------------------- 
 
 
---- (f) strict 28, n.cut 1 | parsimonious ---
+--- (f) dormant/on hold excluded, n.cut 1 | parsimonious ---
 
 M1: ~PORT*~GRID*SUPPORT + OFFTAKE*SMALL*SUPPORT -> OUT
 
                           inclS   PRI   covS   covU   cases 
----------------------------------------------------------------------------------- 
-1    ~PORT*~GRID*SUPPORT  0.643  0.375  0.101  0.101  1,4,11 
-2  OFFTAKE*SMALL*SUPPORT  0.794  0.767  0.537  0.537  9,10,12,13,16,18,19,20,21,22 
----------------------------------------------------------------------------------- 
-                      M1  0.765  0.716  0.638 
+---------------------------------------------------------------------------- 
+1    ~PORT*~GRID*SUPPORT  0.643  0.375  0.118  0.118  1,4,11 
+2  OFFTAKE*SMALL*SUPPORT  0.765  0.731  0.535  0.535  9,10,12,13,16,18,19,20 
+---------------------------------------------------------------------------- 
+                      M1  0.740  0.678  0.654 
 
 
---- (f) strict 28, n.cut 1 | intermediate (dir.exp = 1) ---
+--- (f) dormant/on hold excluded, n.cut 1 | intermediate (dir.exp = 1) ---
 
 From C1P1: 
 
@@ -1721,15 +1675,15 @@ M1:    ~PORT*~GRID*LOCAL*SMALL*SUPPORT + PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT
 
                                           inclS   PRI   covS   covU  
 -------------------------------------------------------------------- 
-1        ~PORT*~GRID*LOCAL*SMALL*SUPPORT  0.818  0.600  0.101  0.101 
-2  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.809  0.790  0.486  0.486 
+1        ~PORT*~GRID*LOCAL*SMALL*SUPPORT  0.818  0.600  0.118  0.118 
+2  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.778  0.754  0.475  0.475 
 -------------------------------------------------------------------- 
-                                      M1  0.810  0.773  0.587 
+                                      M1  0.786  0.737  0.593 
 
                                           cases 
 ----------------------------------------------- 
 1        ~PORT*~GRID*LOCAL*SMALL*SUPPORT  1,4,11
-2  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+2  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20
 ----------------------------------------------- 
 
 
@@ -1820,28 +1774,28 @@ M1:    PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
  incl: sufficiency inclusion score
   PRI: proportional reduction in inconsistency
 
-     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n   incl  PRI  
-64    1    1      1      1     1      1       1     10  0.820 0.792
- 8    0    0      0      1     1      1       1     3   0.811 0.576
- 5    0    0      0      1     0      0       0     7   0.416 0.000
-33    1    0      0      0     0      0       0     2   0.359 0.000
-49    1    1      0      0     0      0       0     2   0.180 0.000
-53    1    1      0      1     0      0       0     2   0.150 0.000
-56    1    1      0      1     1      1       0     2   0.180 0.000
-61    1    1      1      1     0      0       0     2   0.292 0.000
-62    1    1      1      1     0      1       0     2   0.619 0.520
-63    1    1      1      1     1      0       0     2   0.510 0.431
-     cases                       
-64   9,10,12,13,16,18,19,20,21,22
- 8   1,4,11                      
- 5   26,27,33,37,39,46,47        
-33   42,45                       
-49   38,41                       
-53   23,40                       
-56   24,44                       
-61   34,43                       
-62   15,17                       
-63   32,36                       
+     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n  incl  PRI  
+64    1    1      1      1     1      1       1     8  0.790 0.751
+ 8    0    0      0      1     1      1       1     3  0.811 0.576
+ 5    0    0      0      1     0      0       0     7  0.416 0.000
+33    1    0      0      0     0      0       0     2  0.359 0.000
+49    1    1      0      0     0      0       0     2  0.180 0.000
+53    1    1      0      1     0      0       0     2  0.150 0.000
+56    1    1      0      1     1      1       0     2  0.180 0.000
+61    1    1      1      1     0      0       0     2  0.292 0.000
+62    1    1      1      1     0      1       0     2  0.619 0.520
+63    1    1      1      1     1      0       0     2  0.436 0.330
+     cases                 
+64   9,10,12,13,16,18,19,20
+ 8   1,4,11                
+ 5   26,27,33,37,39,46,47  
+33   42,45                 
+49   38,41                 
+53   23,40                 
+56   24,44                 
+61   34,43                 
+62   15,17                 
+63   32,36                 
 
 
 --- (h) SUPPORT 0.55 -> 0.67 | conservative ---
@@ -1851,14 +1805,14 @@ M1: PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT +
 
                                              inclS   PRI   covS   covU  
 ----------------------------------------------------------------------- 
-1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.820  0.792  0.458  0.458 
-2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  0.811  0.576  0.105  0.105 
+1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.790  0.751  0.430  0.430 
+2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  0.811  0.576  0.119  0.119 
 ----------------------------------------------------------------------- 
-                                         M1  0.818  0.768  0.563 
+                                         M1  0.795  0.729  0.549 
 
                                              cases 
 -------------------------------------------------- 
-1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20
 2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  1,4,11
 -------------------------------------------------- 
 
@@ -1873,17 +1827,17 @@ M4: OFFTAKE*SMALL*SUPPORT + (~GRID*SUPPORT) -> OUT
 -------------------------------------------------------------------------------- 
                           inclS   PRI   covS   covU   (M1)   (M2)   (M3)   (M4)  
 -------------------------------------------------------------------------------- 
-1  OFFTAKE*SMALL*SUPPORT  0.806  0.771  0.498  0.479  0.498  0.498  0.479  0.479 
+1  OFFTAKE*SMALL*SUPPORT  0.778  0.730  0.475  0.454  0.475  0.475  0.454  0.454 
 -------------------------------------------------------------------------------- 
-2            ~PORT*SMALL  0.383  0.145  0.171  0.000  0.171                      
-3          ~PORT*SUPPORT  0.540  0.264  0.109  0.000         0.109               
-4            ~GRID*SMALL  0.435  0.156  0.195  0.000                0.175        
-5          ~GRID*SUPPORT  0.656  0.324  0.133  0.000                       0.113 
+2            ~PORT*SMALL  0.383  0.145  0.194  0.000  0.194                      
+3          ~PORT*SUPPORT  0.540  0.264  0.124  0.000         0.124               
+4            ~GRID*SMALL  0.435  0.156  0.221  0.000                0.199        
+5          ~GRID*SUPPORT  0.656  0.324  0.150  0.000                       0.128 
 -------------------------------------------------------------------------------- 
 
                           cases 
 ------------------------------- 
-1  OFFTAKE*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+1  OFFTAKE*SMALL*SUPPORT  9,10,12,13,16,18,19,20
 ------------------------------- 
 2            ~PORT*SMALL  1,4,11
 3          ~PORT*SUPPORT  1,4,11
@@ -1900,15 +1854,15 @@ M1:    ~PORT*LOCAL*SMALL*SUPPORT + GRID*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
 
                                      inclS   PRI   covS   covU  
 --------------------------------------------------------------- 
-1         ~PORT*LOCAL*SMALL*SUPPORT  0.623  0.343  0.105  0.105 
-2  GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.793  0.761  0.458  0.458 
+1         ~PORT*LOCAL*SMALL*SUPPORT  0.623  0.343  0.119  0.119 
+2  GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.760  0.717  0.430  0.430 
 --------------------------------------------------------------- 
-                                 M1  0.774  0.716  0.563 
+                                 M1  0.747  0.672  0.549 
 
                                      cases 
 ------------------------------------------ 
 1         ~PORT*LOCAL*SMALL*SUPPORT  1,4,11
-2  GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+2  GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20
 ------------------------------------------ 
 
 
@@ -1918,15 +1872,15 @@ M1:    ~GRID*LOCAL*SMALL*SUPPORT + PORT*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
 
                                      inclS   PRI   covS   covU  
 --------------------------------------------------------------- 
-1         ~GRID*LOCAL*SMALL*SUPPORT  0.761  0.452  0.129  0.109 
-2  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  0.826  0.792  0.477  0.458 
+1         ~GRID*LOCAL*SMALL*SUPPORT  0.761  0.452  0.146  0.124 
+2  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  0.799  0.751  0.452  0.430 
 --------------------------------------------------------------- 
-                                 M1  0.806  0.747  0.587 
+                                 M1  0.783  0.705  0.575 
 
                                      cases 
 ------------------------------------------ 
 1         ~GRID*LOCAL*SMALL*SUPPORT  1,4,11
-2  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+2  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20
 ------------------------------------------ 
 
 
@@ -1937,28 +1891,28 @@ M1:    ~GRID*LOCAL*SMALL*SUPPORT + PORT*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
  incl: sufficiency inclusion score
   PRI: proportional reduction in inconsistency
 
-     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n   incl  PRI  
- 5    0    0      0      1     0      0       1     7   1.000 1.000
-33    1    0      0      0     0      0       1     2   0.820 0.720
-49    1    1      0      0     0      0       1     2   1.000 1.000
-53    1    1      0      1     0      0       1     2   1.000 1.000
-56    1    1      0      1     1      1       1     2   1.000 1.000
-61    1    1      1      1     0      0       1     2   1.000 1.000
-64    1    1      1      1     1      1       0     10  0.306 0.196
- 8    0    0      0      1     1      1       0     3   0.712 0.354
-62    1    1      1      1     0      1       0     2   0.588 0.480
-63    1    1      1      1     1      0       0     2   0.628 0.569
-     cases                       
- 5   26,27,33,37,39,46,47        
-33   42,45                       
-49   38,41                       
-53   23,40                       
-56   24,44                       
-61   34,43                       
-64   9,10,12,13,16,18,19,20,21,22
- 8   1,4,11                      
-62   15,17                       
-63   32,36                       
+     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n  incl  PRI  
+ 5    0    0      0      1     0      0       1     7  1.000 1.000
+33    1    0      0      0     0      0       1     2  0.820 0.720
+49    1    1      0      0     0      0       1     2  1.000 1.000
+53    1    1      0      1     0      0       1     2  1.000 1.000
+56    1    1      0      1     1      1       1     2  1.000 1.000
+61    1    1      1      1     0      0       1     2  1.000 1.000
+64    1    1      1      1     1      1       0     8  0.356 0.234
+ 8    0    0      0      1     1      1       0     3  0.712 0.354
+62    1    1      1      1     0      1       0     2  0.588 0.480
+63    1    1      1      1     1      0       0     2  0.723 0.670
+     cases                 
+ 5   26,27,33,37,39,46,47  
+33   42,45                 
+49   38,41                 
+53   23,40                 
+56   24,44                 
+61   34,43                 
+64   9,10,12,13,16,18,19,20
+ 8   1,4,11                
+62   15,17                 
+63   32,36                 
 
 
 --- (h) SUPPORT 0.55 -> 0.67 | NOUT parsimonious ---
@@ -2031,28 +1985,28 @@ M1:    GRID*~OFFTAKE + ~SMALL*~SUPPORT -> NOUT
  incl: sufficiency inclusion score
   PRI: proportional reduction in inconsistency
 
-     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n   incl  PRI  
-64    1    1      1      1     1      1       1     10  0.842 0.822
- 5    0    0      0      1     0      0       0     7   0.416 0.000
- 8    0    0      0      1     1      1       0     3   0.705 0.485
-33    1    0      0      0     0      0       0     2   0.359 0.000
-49    1    1      0      0     0      0       0     2   0.180 0.000
-53    1    1      0      1     0      0       0     2   0.224 0.000
-56    1    1      0      1     1      1       0     2   0.180 0.000
-61    1    1      1      1     0      0       0     2   0.372 0.000
-62    1    1      1      1     0      1       0     2   0.619 0.520
-63    1    1      1      1     1      0       0     2   0.144 0.000
-     cases                       
-64   9,10,12,13,16,18,19,20,21,22
- 5   26,27,33,37,39,46,47        
- 8   1,4,11                      
-33   42,45                       
-49   38,41                       
-53   23,40                       
-56   24,44                       
-61   34,43                       
-62   15,17                       
-63   32,36                       
+     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n  incl  PRI  
+64    1    1      1      1     1      1       1     8  0.809 0.779
+ 5    0    0      0      1     0      0       0     7  0.416 0.000
+ 8    0    0      0      1     1      1       0     3  0.705 0.485
+33    1    0      0      0     0      0       0     2  0.359 0.000
+49    1    1      0      0     0      0       0     2  0.180 0.000
+53    1    1      0      1     0      0       0     2  0.224 0.000
+56    1    1      0      1     1      1       0     2  0.180 0.000
+61    1    1      1      1     0      0       0     2  0.372 0.000
+62    1    1      1      1     0      1       0     2  0.619 0.520
+63    1    1      1      1     1      0       0     2  0.144 0.000
+     cases                 
+64   9,10,12,13,16,18,19,20
+ 5   26,27,33,37,39,46,47  
+ 8   1,4,11                
+33   42,45                 
+49   38,41                 
+53   23,40                 
+56   24,44                 
+61   34,43                 
+62   15,17                 
+63   32,36                 
 
 
 --- (h) SUPPORT 0.55 -> 1 | conservative ---
@@ -2061,13 +2015,13 @@ M1: PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
 
                                           inclS   PRI   covS   covU  
 -------------------------------------------------------------------- 
-1  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.842  0.822  0.568    -   
+1  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.809  0.779  0.511    -   
 -------------------------------------------------------------------- 
-                                      M1  0.842  0.822  0.568 
+                                      M1  0.809  0.779  0.511 
 
                                           cases 
 ----------------------------------------------- 
-1  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+1  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20
 ----------------------------------------------- 
 
 
@@ -2076,10 +2030,10 @@ M1: PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
 M1: OFFTAKE*SMALL*SUPPORT -> OUT
 
                           inclS   PRI   covS   covU   cases 
----------------------------------------------------------------------------------- 
-1  OFFTAKE*SMALL*SUPPORT  0.829  0.803  0.608    -    9,10,12,13,16,18,19,20,21,22 
----------------------------------------------------------------------------------- 
-                      M1  0.829  0.803  0.608 
+---------------------------------------------------------------------------- 
+1  OFFTAKE*SMALL*SUPPORT  0.796  0.759  0.556    -    9,10,12,13,16,18,19,20 
+---------------------------------------------------------------------------- 
+                      M1  0.796  0.759  0.556 
 
 
 --- (h) SUPPORT 0.55 -> 1 | intermediate (dir.exp = 1) ---
@@ -2090,13 +2044,13 @@ M1:    PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
 
                                           inclS   PRI   covS   covU  
 -------------------------------------------------------------------- 
-1  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.842  0.822  0.568    -   
+1  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.809  0.779  0.511    -   
 -------------------------------------------------------------------- 
-                                      M1  0.842  0.822  0.568 
+                                      M1  0.809  0.779  0.511 
 
                                           cases 
 ----------------------------------------------- 
-1  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+1  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20
 ----------------------------------------------- 
 
 
@@ -2107,28 +2061,28 @@ M1:    PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
  incl: sufficiency inclusion score
   PRI: proportional reduction in inconsistency
 
-     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n   incl  PRI  
- 5    0    0      0      1     0      0       1     7   1.000 1.000
-33    1    0      0      0     0      0       1     2   0.820 0.720
-49    1    1      0      0     0      0       1     2   1.000 1.000
-53    1    1      0      1     0      0       1     2   1.000 1.000
-56    1    1      0      1     1      1       1     2   1.000 1.000
-61    1    1      1      1     0      0       1     2   1.000 1.000
-63    1    1      1      1     1      0       1     2   1.000 1.000
-64    1    1      1      1     1      1       0     10  0.253 0.158
- 8    0    0      0      1     1      1       0     3   0.549 0.212
-62    1    1      1      1     0      1       0     2   0.588 0.480
-     cases                       
- 5   26,27,33,37,39,46,47        
-33   42,45                       
-49   38,41                       
-53   23,40                       
-56   24,44                       
-61   34,43                       
-63   32,36                       
-64   9,10,12,13,16,18,19,20,21,22
- 8   1,4,11                      
-62   15,17                       
+     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n  incl  PRI  
+ 5    0    0      0      1     0      0       1     7  1.000 1.000
+33    1    0      0      0     0      0       1     2  0.820 0.720
+49    1    1      0      0     0      0       1     2  1.000 1.000
+53    1    1      0      1     0      0       1     2  1.000 1.000
+56    1    1      0      1     1      1       1     2  1.000 1.000
+61    1    1      1      1     0      0       1     2  1.000 1.000
+63    1    1      1      1     1      0       1     2  1.000 1.000
+64    1    1      1      1     1      1       0     8  0.306 0.197
+ 8    0    0      0      1     1      1       0     3  0.549 0.212
+62    1    1      1      1     0      1       0     2  0.588 0.480
+     cases                 
+ 5   26,27,33,37,39,46,47  
+33   42,45                 
+49   38,41                 
+53   23,40                 
+56   24,44                 
+61   34,43                 
+63   32,36                 
+64   9,10,12,13,16,18,19,20
+ 8   1,4,11                
+62   15,17                 
 
 
 --- (h) SUPPORT 0.55 -> 1 | NOUT parsimonious ---
@@ -2202,23 +2156,23 @@ M1:    ~SUPPORT + GRID*~OFFTAKE -> NOUT
   PRI: proportional reduction in inconsistency
 
      PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n   incl  PRI  
-64    1    1      1      1     1      1       1     12  0.804 0.773
+64    1    1      1      1     1      1       1     10  0.778 0.737
  8    0    0      0      1     1      1       1     3   0.833 0.562
  7    0    0      0      1     1      0       0     6   0.512 0.146
 56    1    1      0      1     1      1       0     3   0.182 0.000
-63    1    1      1      1     1      0       0     3   0.550 0.491
+63    1    1      1      1     1      0       0     3   0.471 0.386
  5    0    0      0      1     0      0       0     2   0.556 0.000
 33    1    0      0      0     0      0       0     2   0.359 0.000
 55    1    1      0      1     1      0       0     2   0.112 0.000
-     cases                             
-64   9,10,12,13,15,16,17,18,19,20,21,22
- 8   1,4,11                            
- 7   26,27,35,39,46,47                 
-56   24,25,44                          
-63   32,34,36                          
- 5   33,37                             
-33   42,45                             
-55   23,29                             
+     cases                       
+64   9,10,12,13,15,16,17,18,19,20
+ 8   1,4,11                      
+ 7   26,27,35,39,46,47           
+56   24,25,44                    
+63   32,34,36                    
+ 5   33,37                       
+33   42,45                       
+55   23,29                       
 
 
 --- (i) SMALL boundary 1GW | conservative ---
@@ -2228,14 +2182,14 @@ M1: PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT +
 
                                              inclS   PRI   covS   covU  
 ----------------------------------------------------------------------- 
-1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.804  0.773  0.442  0.442 
-2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  0.833  0.562  0.102  0.102 
+1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.778  0.737  0.427  0.427 
+2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  0.833  0.562  0.116  0.116 
 ----------------------------------------------------------------------- 
-                                         M1  0.809  0.754  0.544 
+                                         M1  0.789  0.719  0.543 
 
                                              cases 
 -------------------------------------------------- 
-1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,15,16,17,18,19,20,21,22
+1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,15,16,17,18,19,20
 2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  1,4,11
 -------------------------------------------------- 
 
@@ -2248,17 +2202,17 @@ M2: OFFTAKE*SUPPORT + (~GRID*SUPPORT) -> OUT
                                          ------------------- 
                     inclS   PRI   covS   covU   (M1)   (M2)  
 ------------------------------------------------------------ 
-1 OFFTAKE*SUPPORT  0.783  0.750  0.563  0.544  0.563  0.544 
+1 OFFTAKE*SUPPORT  0.762  0.721  0.565  0.543  0.565  0.543 
 ------------------------------------------------------------ 
-2    ~PORT*SUPPORT  0.565  0.250  0.102  0.000  0.102        
-3    ~GRID*SUPPORT  0.694  0.321  0.126  0.004         0.106 
+2    ~PORT*SUPPORT  0.565  0.250  0.116  0.000  0.116        
+3    ~GRID*SUPPORT  0.694  0.321  0.142  0.005         0.121 
 ------------------------------------------------------------ 
-                M1  0.755  0.696  0.665 
-                M2  0.760  0.700  0.670 
+                M1  0.736  0.666  0.681 
+                M2  0.741  0.670  0.685 
 
                     cases 
 ------------------------- 
-1  OFFTAKE*SUPPORT  9,10,12,13,15,16,17,18,19,20,21,22
+1  OFFTAKE*SUPPORT  9,10,12,13,15,16,17,18,19,20
 ------------------------- 
 2    ~PORT*SUPPORT  1,4,11
 3    ~GRID*SUPPORT  1,4,11
@@ -2273,15 +2227,15 @@ M1:    ~PORT*LOCAL*SMALL*SUPPORT + GRID*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
 
                                      inclS   PRI   covS   covU  
 --------------------------------------------------------------- 
-1         ~PORT*LOCAL*SMALL*SUPPORT  0.660  0.333  0.102  0.102 
-2  GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.777  0.742  0.442  0.442 
+1         ~PORT*LOCAL*SMALL*SUPPORT  0.660  0.333  0.116  0.116 
+2  GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.748  0.704  0.427  0.427 
 --------------------------------------------------------------- 
-                                 M1  0.772  0.710  0.544 
+                                 M1  0.750  0.671  0.543 
 
                                      cases 
 ------------------------------------------ 
 1         ~PORT*LOCAL*SMALL*SUPPORT  1,4,11
-2  GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,15,16,17,18,19,20,21,22
+2  GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,15,16,17,18,19,20
 ------------------------------------------ 
 
 
@@ -2291,77 +2245,77 @@ M1:    ~GRID*LOCAL*SMALL*SUPPORT + PORT*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
 
                                      inclS   PRI   covS   covU  
 --------------------------------------------------------------- 
-1         ~GRID*LOCAL*SMALL*SUPPORT  0.811  0.474  0.126  0.106 
-2  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  0.811  0.773  0.461  0.442 
+1         ~GRID*LOCAL*SMALL*SUPPORT  0.811  0.474  0.142  0.121 
+2  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  0.787  0.737  0.449  0.427 
 --------------------------------------------------------------- 
-                                 M1  0.806  0.741  0.567 
+                                 M1  0.786  0.705  0.570 
 
                                      cases 
 ------------------------------------------ 
 1         ~GRID*LOCAL*SMALL*SUPPORT  1,4,11
-2  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,15,16,17,18,19,20,21,22
+2  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,15,16,17,18,19,20
 ------------------------------------------ 
 
 
-(j) no-DEMO N = 37 
+(j) no-DEMO N = 35 
 
-=== (j) DEMO excluded, 37 cases | OUT truth table (incl.cut 0.75, n.cut 2) ===
+=== (j) DEMO excluded | OUT truth table (incl.cut 0.75, n.cut 2) ===
 
   OUT: output value
     n: number of cases in configuration
  incl: sufficiency inclusion score
   PRI: proportional reduction in inconsistency
 
-     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n   incl  PRI  
-64    1    1      1      1     1      1       1     10  0.805 0.772
- 5    0    0      0      1     0      0       0     7   0.416 0.000
-33    1    0      0      0     0      0       0     2   0.359 0.000
-49    1    1      0      0     0      0       0     2   0.180 0.000
-53    1    1      0      1     0      0       0     2   0.142 0.000
-56    1    1      0      1     1      1       0     2   0.210 0.000
-61    1    1      1      1     0      0       0     2   0.292 0.000
-62    1    1      1      1     0      1       0     2   0.619 0.520
-63    1    1      1      1     1      0       0     2   0.571 0.512
-     cases                       
-64   9,10,12,13,16,18,19,20,21,22
- 5   26,27,33,37,39,46,47        
-33   42,45                       
-49   38,41                       
-53   23,40                       
-56   24,44                       
-61   34,43                       
-62   15,17                       
-63   32,36                       
+     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n  incl  PRI  
+64    1    1      1      1     1      1       1     8  0.777 0.733
+ 5    0    0      0      1     0      0       0     7  0.416 0.000
+33    1    0      0      0     0      0       0     2  0.359 0.000
+49    1    1      0      0     0      0       0     2  0.180 0.000
+53    1    1      0      1     0      0       0     2  0.142 0.000
+56    1    1      0      1     1      1       0     2  0.210 0.000
+61    1    1      1      1     0      0       0     2  0.292 0.000
+62    1    1      1      1     0      1       0     2  0.619 0.520
+63    1    1      1      1     1      0       0     2  0.492 0.407
+     cases                 
+64   9,10,12,13,16,18,19,20
+ 5   26,27,33,37,39,46,47  
+33   42,45                 
+49   38,41                 
+53   23,40                 
+56   24,44                 
+61   34,43                 
+62   15,17                 
+63   32,36                 
 
 
---- (j) DEMO excluded, 37 cases | conservative ---
+--- (j) DEMO excluded | conservative ---
 
 M1: PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
 
                                           inclS   PRI   covS   covU  
 -------------------------------------------------------------------- 
-1  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.805  0.772  0.447    -   
+1  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.777  0.733  0.432    -   
 -------------------------------------------------------------------- 
-                                      M1  0.805  0.772  0.447 
+                                      M1  0.777  0.733  0.432 
 
                                           cases 
 ----------------------------------------------- 
-1  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+1  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20
 ----------------------------------------------- 
 
 
---- (j) DEMO excluded, 37 cases | parsimonious ---
+--- (j) DEMO excluded | parsimonious ---
 
 M1: OFFTAKE*SMALL*SUPPORT -> OUT
 
                           inclS   PRI   covS   covU   cases 
----------------------------------------------------------------------------------- 
-1  OFFTAKE*SMALL*SUPPORT  0.785  0.751  0.470    -    9,10,12,13,16,18,19,20,21,22 
----------------------------------------------------------------------------------- 
-                      M1  0.785  0.751  0.470 
+---------------------------------------------------------------------------- 
+1  OFFTAKE*SMALL*SUPPORT  0.757  0.712  0.458    -    9,10,12,13,16,18,19,20 
+---------------------------------------------------------------------------- 
+                      M1  0.757  0.712  0.458 
 
 
---- (j) DEMO excluded, 37 cases | intermediate (dir.exp = 1) ---
+--- (j) DEMO excluded | intermediate (dir.exp = 1) ---
 
 From C1P1: 
 
@@ -2369,46 +2323,46 @@ M1:    PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
 
                                           inclS   PRI   covS   covU  
 -------------------------------------------------------------------- 
-1  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.805  0.772  0.447    -   
+1  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.777  0.733  0.432    -   
 -------------------------------------------------------------------- 
-                                      M1  0.805  0.772  0.447 
+                                      M1  0.777  0.733  0.432 
 
                                           cases 
 ----------------------------------------------- 
-1  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+1  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20
 ----------------------------------------------- 
 
 
-=== (j) DEMO excluded, 37 cases | NOUT truth table ===
+=== (j) DEMO excluded | NOUT truth table ===
 
   OUT: output value
     n: number of cases in configuration
  incl: sufficiency inclusion score
   PRI: proportional reduction in inconsistency
 
-     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n   incl  PRI  
- 5    0    0      0      1     0      0       1     7   1.000 1.000
-33    1    0      0      0     0      0       1     2   0.820 0.720
-49    1    1      0      0     0      0       1     2   1.000 1.000
-53    1    1      0      1     0      0       1     2   1.000 1.000
-56    1    1      0      1     1      1       1     2   1.000 1.000
-61    1    1      1      1     0      0       1     2   1.000 1.000
-64    1    1      1      1     1      1       0     10  0.331 0.215
-62    1    1      1      1     0      1       0     2   0.588 0.480
-63    1    1      1      1     1      0       0     2   0.550 0.488
-     cases                       
- 5   26,27,33,37,39,46,47        
-33   42,45                       
-49   38,41                       
-53   23,40                       
-56   24,44                       
-61   34,43                       
-64   9,10,12,13,16,18,19,20,21,22
-62   15,17                       
-63   32,36                       
+     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n  incl  PRI  
+ 5    0    0      0      1     0      0       1     7  1.000 1.000
+33    1    0      0      0     0      0       1     2  0.820 0.720
+49    1    1      0      0     0      0       1     2  1.000 1.000
+53    1    1      0      1     0      0       1     2  1.000 1.000
+56    1    1      0      1     1      1       1     2  1.000 1.000
+61    1    1      1      1     0      0       1     2  1.000 1.000
+64    1    1      1      1     1      1       0     8  0.378 0.252
+62    1    1      1      1     0      1       0     2  0.588 0.480
+63    1    1      1      1     1      0       0     2  0.652 0.593
+     cases                 
+ 5   26,27,33,37,39,46,47  
+33   42,45                 
+49   38,41                 
+53   23,40                 
+56   24,44                 
+61   34,43                 
+64   9,10,12,13,16,18,19,20
+62   15,17                 
+63   32,36                 
 
 
---- (j) DEMO excluded, 37 cases | NOUT parsimonious ---
+--- (j) DEMO excluded | NOUT parsimonious ---
 
 M1: ~OFFTAKE + ~SMALL*~SUPPORT -> NOUT
 
@@ -2426,7 +2380,7 @@ M1: ~OFFTAKE + ~SMALL*~SUPPORT -> NOUT
 ------------------------- 
 
 
---- (j) DEMO excluded, 37 cases | NOUT intermediate (dir.exp = 0) ---
+--- (j) DEMO excluded | NOUT intermediate (dir.exp = 0) ---
 
 From C1P1: 
 
@@ -2453,28 +2407,28 @@ M1:    ~OFFTAKE + ~SMALL*~SUPPORT -> NOUT
  incl: sufficiency inclusion score
   PRI: proportional reduction in inconsistency
 
-      PORT GRID OFFTAKE LOCAL SMALL SUPPORT ONSHORE   OUT    n   incl  PRI  
-128    1    1      1      1     1      1       1       1     10  0.805 0.772
- 15    0    0      0      1     1      1       0       1     3   0.848 0.600
-  9    0    0      0      1     0      0       0       0     7   0.416 0.000
- 66    1    0      0      0     0      0       1       0     2   0.359 0.000
- 98    1    1      0      0     0      0       1       0     2   0.180 0.000
-106    1    1      0      1     0      0       1       0     2   0.142 0.000
-112    1    1      0      1     1      1       1       0     2   0.210 0.000
-122    1    1      1      1     0      0       1       0     2   0.292 0.000
-124    1    1      1      1     0      1       1       0     2   0.619 0.520
-126    1    1      1      1     1      0       1       0     2   0.571 0.512
-      cases                       
-128   9,10,12,13,16,18,19,20,21,22
- 15   1,4,11                      
-  9   26,27,33,37,39,46,47        
- 66   42,45                       
- 98   38,41                       
-106   23,40                       
-112   24,44                       
-122   34,43                       
-124   15,17                       
-126   32,36                       
+      PORT GRID OFFTAKE LOCAL SMALL SUPPORT ONSHORE   OUT    n  incl  PRI  
+128    1    1      1      1     1      1       1       1     8  0.777 0.733
+ 15    0    0      0      1     1      1       0       1     3  0.848 0.600
+  9    0    0      0      1     0      0       0       0     7  0.416 0.000
+ 66    1    0      0      0     0      0       1       0     2  0.359 0.000
+ 98    1    1      0      0     0      0       1       0     2  0.180 0.000
+106    1    1      0      1     0      0       1       0     2  0.142 0.000
+112    1    1      0      1     1      1       1       0     2  0.210 0.000
+122    1    1      1      1     0      0       1       0     2  0.292 0.000
+124    1    1      1      1     0      1       1       0     2  0.619 0.520
+126    1    1      1      1     1      0       1       0     2  0.492 0.407
+      cases                 
+128   9,10,12,13,16,18,19,20
+ 15   1,4,11                
+  9   26,27,33,37,39,46,47  
+ 66   42,45                 
+ 98   38,41                 
+106   23,40                 
+112   24,44                 
+122   34,43                 
+124   15,17                 
+126   32,36                 
 
 
 --- (k) 7 conditions incl. ONSHORE | conservative ---
@@ -2484,14 +2438,14 @@ M1: PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT*ONSHORE +
 
                                                       inclS   PRI   covS   covU  
 -------------------------------------------------------------------------------- 
-1      PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT*ONSHORE  0.805  0.772  0.416  0.416 
-2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT*~ONSHORE  0.848  0.600  0.098  0.098 
+1      PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT*ONSHORE  0.777  0.733  0.398  0.398 
+2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT*~ONSHORE  0.848  0.600  0.111  0.111 
 -------------------------------------------------------------------------------- 
-                                                  M1  0.813  0.756  0.514 
+                                                  M1  0.792  0.719  0.509 
 
                                                       cases 
 ----------------------------------------------------------- 
-1      PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT*ONSHORE  9,10,12,13,16,18,19,20,21,22
+1      PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT*ONSHORE  9,10,12,13,16,18,19,20
 2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT*~ONSHORE  1,4,11
 ----------------------------------------------------------- 
 
@@ -2509,34 +2463,34 @@ M6: OFFTAKE*SMALL*SUPPORT + (SUPPORT*~ONSHORE) -> OUT
                                         ----------------------------------------
                           inclS   PRI   covS   covU   (M1)   (M2)   (M3)   (M4)  
 -------------------------------------------------------------------------------- 
-1  OFFTAKE*SMALL*SUPPORT  0.792  0.751  0.456  0.437  0.456  0.456  0.437  0.437 
+1  OFFTAKE*SMALL*SUPPORT  0.766  0.712  0.444  0.422  0.444  0.444  0.422  0.422 
 -------------------------------------------------------------------------------- 
-2            ~PORT*SMALL  0.383  0.145  0.171  0.000  0.171                      
-3          ~PORT*SUPPORT  0.565  0.250  0.102  0.000         0.102               
-4            ~GRID*SMALL  0.435  0.156  0.195  0.000                0.175        
-5          ~GRID*SUPPORT  0.694  0.321  0.126  0.000                       0.106 
-6         SMALL*~ONSHORE  0.519  0.227  0.171  0.000                             
-7       SUPPORT*~ONSHORE  0.686  0.360  0.102  0.000                             
+2            ~PORT*SMALL  0.383  0.145  0.194  0.000  0.194                      
+3          ~PORT*SUPPORT  0.565  0.250  0.116  0.000         0.116               
+4            ~GRID*SMALL  0.435  0.156  0.221  0.000                0.199        
+5          ~GRID*SUPPORT  0.694  0.321  0.142  0.000                       0.121 
+6         SMALL*~ONSHORE  0.519  0.227  0.194  0.000                             
+7       SUPPORT*~ONSHORE  0.686  0.360  0.116  0.000                             
 -------------------------------------------------------------------------------- 
-                      M1  0.625  0.520  0.627 
-                      M2  0.757  0.683  0.558 
-                      M3  0.629  0.522  0.632 
-                      M4  0.762  0.688  0.563 
-                      M5  0.692  0.594  0.627 
-                      M6  0.770  0.699  0.558 
+                      M1  0.599  0.477  0.638 
+                      M2  0.734  0.643  0.560 
+                      M3  0.604  0.480  0.642 
+                      M4  0.740  0.648  0.564 
+                      M5  0.669  0.552  0.638 
+                      M6  0.748  0.659  0.560 
 
 -------------------------------------- 
                           (M5)   (M6)   cases 
--------------------------------------------------------------------- 
-1  OFFTAKE*SMALL*SUPPORT  0.456  0.456  9,10,12,13,16,18,19,20,21,22 
--------------------------------------------------------------------- 
+-------------------------------------------------------------- 
+1  OFFTAKE*SMALL*SUPPORT  0.444  0.444  9,10,12,13,16,18,19,20 
+-------------------------------------------------------------- 
 2            ~PORT*SMALL                1,4,11 
 3          ~PORT*SUPPORT                1,4,11 
 4            ~GRID*SMALL                1,4,11 
 5          ~GRID*SUPPORT                1,4,11 
-6         SMALL*~ONSHORE  0.171         1,4,11 
-7       SUPPORT*~ONSHORE         0.102  1,4,11 
--------------------------------------------------------------------- 
+6         SMALL*~ONSHORE  0.194         1,4,11 
+7       SUPPORT*~ONSHORE         0.116  1,4,11 
+-------------------------------------------------------------- 
 
 
 --- (k) 7 conditions incl. ONSHORE | intermediate (dir.exp = 1) ---
@@ -2548,15 +2502,15 @@ M1:    ~PORT*LOCAL*SMALL*SUPPORT + GRID*OFFTAKE*LOCAL*SMALL*SUPPORT*ONSHORE
 
                                              inclS   PRI   covS   covU  
 ----------------------------------------------------------------------- 
-1                 ~PORT*LOCAL*SMALL*SUPPORT  0.664  0.346  0.098  0.098 
-2  GRID*OFFTAKE*LOCAL*SMALL*SUPPORT*ONSHORE  0.776  0.739  0.416  0.416 
+1                 ~PORT*LOCAL*SMALL*SUPPORT  0.664  0.346  0.111  0.111 
+2  GRID*OFFTAKE*LOCAL*SMALL*SUPPORT*ONSHORE  0.746  0.697  0.398  0.398 
 ----------------------------------------------------------------------- 
-                                         M1  0.774  0.709  0.514 
+                                         M1  0.750  0.668  0.509 
 
                                              cases 
 -------------------------------------------------- 
 1                 ~PORT*LOCAL*SMALL*SUPPORT  1,4,11
-2  GRID*OFFTAKE*LOCAL*SMALL*SUPPORT*ONSHORE  9,10,12,13,16,18,19,20,21,22
+2  GRID*OFFTAKE*LOCAL*SMALL*SUPPORT*ONSHORE  9,10,12,13,16,18,19,20
 -------------------------------------------------- 
 
 
@@ -2567,15 +2521,15 @@ M1:    ~GRID*LOCAL*SMALL*SUPPORT + PORT*OFFTAKE*LOCAL*SMALL*SUPPORT*ONSHORE
 
                                              inclS   PRI   covS   covU  
 ----------------------------------------------------------------------- 
-1                 ~GRID*LOCAL*SMALL*SUPPORT  0.822  0.500  0.122  0.102 
-2  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT*ONSHORE  0.812  0.772  0.435  0.416 
+1                 ~GRID*LOCAL*SMALL*SUPPORT  0.822  0.500  0.138  0.116 
+2  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT*ONSHORE  0.787  0.733  0.420  0.398 
 ----------------------------------------------------------------------- 
-                                         M1  0.809  0.743  0.537 
+                                         M1  0.788  0.704  0.536 
 
                                              cases 
 -------------------------------------------------- 
 1                 ~GRID*LOCAL*SMALL*SUPPORT  1,4,11
-2  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT*ONSHORE  9,10,12,13,16,18,19,20,21,22
+2  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT*ONSHORE  9,10,12,13,16,18,19,20
 -------------------------------------------------- 
 
 
@@ -2586,15 +2540,15 @@ M1:    LOCAL*SMALL*SUPPORT*~ONSHORE + PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT
 
                                           inclS   PRI   covS   covU  
 -------------------------------------------------------------------- 
-1           LOCAL*SMALL*SUPPORT*~ONSHORE  0.848  0.600  0.098  0.098 
-2  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.805  0.772  0.416  0.416 
+1           LOCAL*SMALL*SUPPORT*~ONSHORE  0.848  0.600  0.111  0.111 
+2  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.777  0.733  0.398  0.398 
 -------------------------------------------------------------------- 
-                                      M1  0.813  0.756  0.514 
+                                      M1  0.792  0.719  0.509 
 
                                           cases 
 ----------------------------------------------- 
 1           LOCAL*SMALL*SUPPORT*~ONSHORE  1,4,11
-2  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+2  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20
 ----------------------------------------------- 
 
 
@@ -2605,28 +2559,28 @@ M1:    LOCAL*SMALL*SUPPORT*~ONSHORE + PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT
  incl: sufficiency inclusion score
   PRI: proportional reduction in inconsistency
 
-      PORT GRID OFFTAKE LOCAL SMALL SUPPORT ONSHORE   OUT    n   incl  PRI  
-  9    0    0      0      1     0      0       0       1     7   1.000 1.000
- 66    1    0      0      0     0      0       1       1     2   0.820 0.720
- 98    1    1      0      0     0      0       1       1     2   1.000 1.000
-106    1    1      0      1     0      0       1       1     2   1.000 1.000
-112    1    1      0      1     1      1       1       1     2   1.000 1.000
-122    1    1      1      1     0      0       1       1     2   1.000 1.000
-128    1    1      1      1     1      1       1       0     10  0.331 0.215
- 15    0    0      0      1     1      1       0       0     3   0.773 0.400
-124    1    1      1      1     0      1       1       0     2   0.588 0.480
-126    1    1      1      1     1      0       1       0     2   0.550 0.488
-      cases                       
-  9   26,27,33,37,39,46,47        
- 66   42,45                       
- 98   38,41                       
-106   23,40                       
-112   24,44                       
-122   34,43                       
-128   9,10,12,13,16,18,19,20,21,22
- 15   1,4,11                      
-124   15,17                       
-126   32,36                       
+      PORT GRID OFFTAKE LOCAL SMALL SUPPORT ONSHORE   OUT    n  incl  PRI  
+  9    0    0      0      1     0      0       0       1     7  1.000 1.000
+ 66    1    0      0      0     0      0       1       1     2  0.820 0.720
+ 98    1    1      0      0     0      0       1       1     2  1.000 1.000
+106    1    1      0      1     0      0       1       1     2  1.000 1.000
+112    1    1      0      1     1      1       1       1     2  1.000 1.000
+122    1    1      1      1     0      0       1       1     2  1.000 1.000
+128    1    1      1      1     1      1       1       0     8  0.378 0.252
+ 15    0    0      0      1     1      1       0       0     3  0.773 0.400
+124    1    1      1      1     0      1       1       0     2  0.588 0.480
+126    1    1      1      1     1      0       1       0     2  0.652 0.593
+      cases                 
+  9   26,27,33,37,39,46,47  
+ 66   42,45                 
+ 98   38,41                 
+106   23,40                 
+112   24,44                 
+122   34,43                 
+128   9,10,12,13,16,18,19,20
+ 15   1,4,11                
+124   15,17                 
+126   32,36                 
 
 
 --- (k) 7 conditions incl. ONSHORE | NOUT parsimonious ---
@@ -2723,28 +2677,28 @@ M1:    ~OFFTAKE*ONSHORE + ~SMALL*~SUPPORT -> NOUT
  incl: sufficiency inclusion score
   PRI: proportional reduction in inconsistency
 
-     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n   incl  PRI  
-64    1    1      1      1     1      1       1     10  0.805 0.772
- 8    0    0      0      1     1      1       1     3   0.848 0.600
- 5    0    0      0      1     0      0       0     7   0.383 0.000
-33    1    0      0      0     0      0       0     2   0.359 0.000
-49    1    1      0      0     0      0       0     2   0.180 0.000
-53    1    1      0      1     0      0       0     2   0.122 0.000
-56    1    1      0      1     1      1       0     2   0.210 0.000
-61    1    1      1      1     0      0       0     2   0.264 0.000
-62    1    1      1      1     0      1       0     2   0.619 0.520
-63    1    1      1      1     1      0       0     2   0.571 0.512
-     cases                       
-64   9,10,12,13,16,18,19,20,21,22
- 8   1,4,11                      
- 5   26,27,33,37,39,46,47        
-33   42,45                       
-49   38,41                       
-53   23,40                       
-56   24,44                       
-61   34,43                       
-62   15,17                       
-63   32,36                       
+     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n  incl  PRI  
+64    1    1      1      1     1      1       1     8  0.777 0.733
+ 8    0    0      0      1     1      1       1     3  0.848 0.600
+ 5    0    0      0      1     0      0       0     7  0.383 0.000
+33    1    0      0      0     0      0       0     2  0.359 0.000
+49    1    1      0      0     0      0       0     2  0.180 0.000
+53    1    1      0      1     0      0       0     2  0.122 0.000
+56    1    1      0      1     1      1       0     2  0.210 0.000
+61    1    1      1      1     0      0       0     2  0.264 0.000
+62    1    1      1      1     0      1       0     2  0.619 0.520
+63    1    1      1      1     1      0       0     2  0.492 0.407
+     cases                 
+64   9,10,12,13,16,18,19,20
+ 8   1,4,11                
+ 5   26,27,33,37,39,46,47  
+33   42,45                 
+49   38,41                 
+53   23,40                 
+56   24,44                 
+61   34,43                 
+62   15,17                 
+63   32,36                 
 
 
 --- (l) unknown-capacity SMALL 0.67 | conservative ---
@@ -2754,14 +2708,14 @@ M1: PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT +
 
                                              inclS   PRI   covS   covU  
 ----------------------------------------------------------------------- 
-1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.805  0.772  0.416  0.416 
-2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  0.848  0.600  0.098  0.098 
+1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.777  0.733  0.398  0.398 
+2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  0.848  0.600  0.111  0.111 
 ----------------------------------------------------------------------- 
-                                         M1  0.813  0.756  0.514 
+                                         M1  0.792  0.719  0.509 
 
                                              cases 
 -------------------------------------------------- 
-1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20
 2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  1,4,11
 -------------------------------------------------- 
 
@@ -2776,17 +2730,17 @@ M4: OFFTAKE*SMALL*SUPPORT + (~GRID*SUPPORT) -> OUT
 -------------------------------------------------------------------------------- 
                           inclS   PRI   covS   covU   (M1)   (M2)   (M3)   (M4)  
 -------------------------------------------------------------------------------- 
-1  OFFTAKE*SMALL*SUPPORT  0.792  0.751  0.456  0.437  0.456  0.456  0.437  0.437 
+1  OFFTAKE*SMALL*SUPPORT  0.766  0.712  0.444  0.422  0.444  0.444  0.422  0.422 
 -------------------------------------------------------------------------------- 
-2            ~PORT*SMALL  0.419  0.165  0.171  0.000  0.171                      
-3          ~PORT*SUPPORT  0.565  0.250  0.102  0.000         0.102               
-4            ~GRID*SMALL  0.476  0.179  0.195  0.000                0.175        
-5          ~GRID*SUPPORT  0.694  0.321  0.126  0.000                       0.106 
+2            ~PORT*SMALL  0.419  0.165  0.194  0.000  0.194                      
+3          ~PORT*SUPPORT  0.565  0.250  0.116  0.000         0.116               
+4            ~GRID*SMALL  0.476  0.179  0.221  0.000                0.199        
+5          ~GRID*SUPPORT  0.694  0.321  0.142  0.000                       0.121 
 -------------------------------------------------------------------------------- 
 
                           cases 
 ------------------------------- 
-1  OFFTAKE*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+1  OFFTAKE*SMALL*SUPPORT  9,10,12,13,16,18,19,20
 ------------------------------- 
 2            ~PORT*SMALL  1,4,11
 3          ~PORT*SUPPORT  1,4,11
@@ -2803,15 +2757,15 @@ M1:    ~PORT*LOCAL*SMALL*SUPPORT + GRID*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
 
                                      inclS   PRI   covS   covU  
 --------------------------------------------------------------- 
-1         ~PORT*LOCAL*SMALL*SUPPORT  0.664  0.346  0.098  0.098 
-2  GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.776  0.739  0.416  0.416 
+1         ~PORT*LOCAL*SMALL*SUPPORT  0.664  0.346  0.111  0.111 
+2  GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.746  0.697  0.398  0.398 
 --------------------------------------------------------------- 
-                                 M1  0.774  0.709  0.514 
+                                 M1  0.750  0.668  0.509 
 
                                      cases 
 ------------------------------------------ 
 1         ~PORT*LOCAL*SMALL*SUPPORT  1,4,11
-2  GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+2  GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20
 ------------------------------------------ 
 
 
@@ -2821,15 +2775,15 @@ M1:    ~GRID*LOCAL*SMALL*SUPPORT + PORT*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
 
                                      inclS   PRI   covS   covU  
 --------------------------------------------------------------- 
-1         ~GRID*LOCAL*SMALL*SUPPORT  0.822  0.500  0.122  0.102 
-2  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  0.812  0.772  0.435  0.416 
+1         ~GRID*LOCAL*SMALL*SUPPORT  0.822  0.500  0.138  0.116 
+2  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  0.787  0.733  0.420  0.398 
 --------------------------------------------------------------- 
-                                 M1  0.809  0.743  0.537 
+                                 M1  0.788  0.704  0.536 
 
                                      cases 
 ------------------------------------------ 
 1         ~GRID*LOCAL*SMALL*SUPPORT  1,4,11
-2  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+2  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20
 ------------------------------------------ 
 
 
@@ -2840,28 +2794,28 @@ M1:    ~GRID*LOCAL*SMALL*SUPPORT + PORT*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
  incl: sufficiency inclusion score
   PRI: proportional reduction in inconsistency
 
-     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n   incl  PRI  
- 5    0    0      0      1     0      0       1     7   1.000 1.000
-33    1    0      0      0     0      0       1     2   0.820 0.720
-49    1    1      0      0     0      0       1     2   1.000 1.000
-53    1    1      0      1     0      0       1     2   1.000 1.000
-56    1    1      0      1     1      1       1     2   1.000 1.000
-61    1    1      1      1     0      0       1     2   1.000 1.000
-64    1    1      1      1     1      1       0     10  0.331 0.215
- 8    0    0      0      1     1      1       0     3   0.773 0.400
-62    1    1      1      1     0      1       0     2   0.588 0.480
-63    1    1      1      1     1      0       0     2   0.550 0.488
-     cases                       
- 5   26,27,33,37,39,46,47        
-33   42,45                       
-49   38,41                       
-53   23,40                       
-56   24,44                       
-61   34,43                       
-64   9,10,12,13,16,18,19,20,21,22
- 8   1,4,11                      
-62   15,17                       
-63   32,36                       
+     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n  incl  PRI  
+ 5    0    0      0      1     0      0       1     7  1.000 1.000
+33    1    0      0      0     0      0       1     2  0.820 0.720
+49    1    1      0      0     0      0       1     2  1.000 1.000
+53    1    1      0      1     0      0       1     2  1.000 1.000
+56    1    1      0      1     1      1       1     2  1.000 1.000
+61    1    1      1      1     0      0       1     2  1.000 1.000
+64    1    1      1      1     1      1       0     8  0.378 0.252
+ 8    0    0      0      1     1      1       0     3  0.773 0.400
+62    1    1      1      1     0      1       0     2  0.588 0.480
+63    1    1      1      1     1      0       0     2  0.652 0.593
+     cases                 
+ 5   26,27,33,37,39,46,47  
+33   42,45                 
+49   38,41                 
+53   23,40                 
+56   24,44                 
+61   34,43                 
+64   9,10,12,13,16,18,19,20
+ 8   1,4,11                
+62   15,17                 
+63   32,36                 
 
 
 --- (l) unknown-capacity SMALL 0.67 | NOUT parsimonious ---
@@ -2926,7 +2880,888 @@ M1:    GRID*~OFFTAKE + ~SMALL*~SUPPORT -> NOUT
 2  ~SMALL*~SUPPORT  26,27,33,37,39,46,47; 42,45; 38,41; 23,40; 34,43
 ------------------------- 
 
+
+(m) Made included N = 40 
+
+=== (m) Made included, 40 cases | OUT truth table (incl.cut 0.75, n.cut 2) ===
+
+  OUT: output value
+    n: number of cases in configuration
+ incl: sufficiency inclusion score
+  PRI: proportional reduction in inconsistency
+
+     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n   incl  PRI  
+64    1    1      1      1     1      1       1     10  0.805 0.772
+ 8    0    0      0      1     1      1       1     3   0.848 0.600
+ 5    0    0      0      1     0      0       0     7   0.416 0.000
+33    1    0      0      0     0      0       0     2   0.359 0.000
+49    1    1      0      0     0      0       0     2   0.180 0.000
+53    1    1      0      1     0      0       0     2   0.142 0.000
+56    1    1      0      1     1      1       0     2   0.210 0.000
+61    1    1      1      1     0      0       0     2   0.292 0.000
+62    1    1      1      1     0      1       0     2   0.619 0.520
+63    1    1      1      1     1      0       0     2   0.571 0.512
+     cases                       
+64   9,10,12,13,16,18,19,20,21,22
+ 8   1,4,11                      
+ 5   26,27,33,37,39,46,47        
+33   42,45                       
+49   38,41                       
+53   23,40                       
+56   24,44                       
+61   34,43                       
+62   15,17                       
+63   32,36                       
+
+
+--- (m) Made included, 40 cases | conservative ---
+
+M1: PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT +
+    ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
+
+                                             inclS   PRI   covS   covU  
+----------------------------------------------------------------------- 
+1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.805  0.772  0.416  0.416 
+2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  0.848  0.600  0.098  0.098 
+----------------------------------------------------------------------- 
+                                         M1  0.813  0.756  0.514 
+
+                                             cases 
+-------------------------------------------------- 
+1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  1,4,11
+-------------------------------------------------- 
+
+
+--- (m) Made included, 40 cases | parsimonious ---
+
+M1: OFFTAKE*SMALL*SUPPORT + (~PORT*SMALL) -> OUT 
+M2: OFFTAKE*SMALL*SUPPORT + (~PORT*SUPPORT) -> OUT 
+M3: OFFTAKE*SMALL*SUPPORT + (~GRID*SMALL) -> OUT 
+M4: OFFTAKE*SMALL*SUPPORT + (~GRID*SUPPORT) -> OUT 
+
+-------------------------------------------------------------------------------- 
+                          inclS   PRI   covS   covU   (M1)   (M2)   (M3)   (M4)  
+-------------------------------------------------------------------------------- 
+1  OFFTAKE*SMALL*SUPPORT  0.792  0.751  0.456  0.437  0.456  0.456  0.437  0.437 
+-------------------------------------------------------------------------------- 
+2            ~PORT*SMALL  0.383  0.145  0.171  0.000  0.171                      
+3          ~PORT*SUPPORT  0.565  0.250  0.102  0.000         0.102               
+4            ~GRID*SMALL  0.435  0.156  0.195  0.000                0.175        
+5          ~GRID*SUPPORT  0.694  0.321  0.126  0.000                       0.106 
+-------------------------------------------------------------------------------- 
+
+                          cases 
+------------------------------- 
+1  OFFTAKE*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+------------------------------- 
+2            ~PORT*SMALL  1,4,11
+3          ~PORT*SUPPORT  1,4,11
+4            ~GRID*SMALL  1,4,11
+5          ~GRID*SUPPORT  1,4,11
+------------------------------- 
+
+
+--- (m) Made included, 40 cases | intermediate (dir.exp = 1) ---
+
+From C1P1, C1P2: 
+
+M1:    ~PORT*LOCAL*SMALL*SUPPORT + GRID*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT 
+
+                                     inclS   PRI   covS   covU  
+--------------------------------------------------------------- 
+1         ~PORT*LOCAL*SMALL*SUPPORT  0.664  0.346  0.098  0.098 
+2  GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.776  0.739  0.416  0.416 
+--------------------------------------------------------------- 
+                                 M1  0.774  0.709  0.514 
+
+                                     cases 
+------------------------------------------ 
+1         ~PORT*LOCAL*SMALL*SUPPORT  1,4,11
+2  GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+------------------------------------------ 
+
+
+From C1P3, C1P4: 
+
+M1:    ~GRID*LOCAL*SMALL*SUPPORT + PORT*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT 
+
+                                     inclS   PRI   covS   covU  
+--------------------------------------------------------------- 
+1         ~GRID*LOCAL*SMALL*SUPPORT  0.822  0.500  0.122  0.102 
+2  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  0.812  0.772  0.435  0.416 
+--------------------------------------------------------------- 
+                                 M1  0.809  0.743  0.537 
+
+                                     cases 
+------------------------------------------ 
+1         ~GRID*LOCAL*SMALL*SUPPORT  1,4,11
+2  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20,21,22
+------------------------------------------ 
+
+
+=== (m) Made included, 40 cases | NOUT truth table ===
+
+  OUT: output value
+    n: number of cases in configuration
+ incl: sufficiency inclusion score
+  PRI: proportional reduction in inconsistency
+
+     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n   incl  PRI  
+ 5    0    0      0      1     0      0       1     7   1.000 1.000
+33    1    0      0      0     0      0       1     2   0.820 0.720
+49    1    1      0      0     0      0       1     2   1.000 1.000
+53    1    1      0      1     0      0       1     2   1.000 1.000
+56    1    1      0      1     1      1       1     2   1.000 1.000
+61    1    1      1      1     0      0       1     2   1.000 1.000
+64    1    1      1      1     1      1       0     10  0.331 0.215
+ 8    0    0      0      1     1      1       0     3   0.773 0.400
+62    1    1      1      1     0      1       0     2   0.588 0.480
+63    1    1      1      1     1      0       0     2   0.550 0.488
+     cases                       
+ 5   26,27,33,37,39,46,47        
+33   42,45                       
+49   38,41                       
+53   23,40                       
+56   24,44                       
+61   34,43                       
+64   9,10,12,13,16,18,19,20,21,22
+ 8   1,4,11                      
+62   15,17                       
+63   32,36                       
+
+
+--- (m) Made included, 40 cases | NOUT parsimonious ---
+
+M1: ~SMALL*~SUPPORT + (PORT*~OFFTAKE) -> NOUT 
+M2: ~SMALL*~SUPPORT + (GRID*~OFFTAKE) -> NOUT 
+
+                                         ------------------- 
+                    inclS   PRI   covS   covU   (M1)   (M2)  
+------------------------------------------------------------ 
+1 ~SMALL*~SUPPORT  0.889  0.852  0.527  0.301  0.301  0.361 
+------------------------------------------------------------ 
+2    PORT*~OFFTAKE  0.954  0.940  0.334  0.026  0.109        
+3    GRID*~OFFTAKE  1.000  1.000  0.278  0.029         0.112 
+------------------------------------------------------------ 
+                M1  0.903  0.869  0.636 
+                M2  0.907  0.879  0.639 
+
+                    cases 
+------------------------- 
+1  ~SMALL*~SUPPORT  26,27,33,37,39,46,47; 42,45; 38,41; 23,40; 34,43
+------------------------- 
+2    PORT*~OFFTAKE  42,45; 38,41; 23,40; 24,44
+3    GRID*~OFFTAKE  38,41; 23,40; 24,44
+------------------------- 
+
+
+--- (m) Made included, 40 cases | NOUT intermediate (dir.exp = 0) ---
+
+From C1P1: 
+
+M1:    PORT*~OFFTAKE + ~SMALL*~SUPPORT -> NOUT 
+
+                    inclS   PRI   covS   covU  
+---------------------------------------------- 
+1    PORT*~OFFTAKE  0.954  0.940  0.334  0.109 
+2  ~SMALL*~SUPPORT  0.889  0.852  0.527  0.301 
+---------------------------------------------- 
+                M1  0.903  0.869  0.636 
+
+                    cases 
+------------------------- 
+1    PORT*~OFFTAKE  42,45; 38,41; 23,40; 24,44
+2  ~SMALL*~SUPPORT  26,27,33,37,39,46,47; 42,45; 38,41; 23,40; 34,43
+------------------------- 
+
+
+From C1P2: 
+
+M1:    GRID*~OFFTAKE + ~SMALL*~SUPPORT -> NOUT 
+
+                    inclS   PRI   covS   covU  
+---------------------------------------------- 
+1    GRID*~OFFTAKE  1.000  1.000  0.278  0.112 
+2  ~SMALL*~SUPPORT  0.889  0.852  0.527  0.361 
+---------------------------------------------- 
+                M1  0.907  0.879  0.639 
+
+                    cases 
+------------------------- 
+1    GRID*~OFFTAKE  38,41; 23,40; 24,44
+2  ~SMALL*~SUPPORT  26,27,33,37,39,46,47; 42,45; 38,41; 23,40; 34,43
+------------------------- 
+
+
+=== (n) H2Mare scored 0.4 | OUT truth table (incl.cut 0.75, n.cut 2) ===
+
+  OUT: output value
+    n: number of cases in configuration
+ incl: sufficiency inclusion score
+  PRI: proportional reduction in inconsistency
+
+     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n  incl  PRI  
+64    1    1      1      1     1      1       1     8  0.777 0.733
+ 5    0    0      0      1     0      0       0     7  0.416 0.000
+ 8    0    0      0      1     1      1       0     3  0.773 0.000
+33    1    0      0      0     0      0       0     2  0.359 0.000
+49    1    1      0      0     0      0       0     2  0.180 0.000
+53    1    1      0      1     0      0       0     2  0.142 0.000
+56    1    1      0      1     1      1       0     2  0.210 0.000
+61    1    1      1      1     0      0       0     2  0.292 0.000
+62    1    1      1      1     0      1       0     2  0.619 0.520
+63    1    1      1      1     1      0       0     2  0.492 0.407
+     cases                 
+64   9,10,12,13,16,18,19,20
+ 5   26,27,33,37,39,46,47  
+ 8   1,4,11                
+33   42,45                 
+49   38,41                 
+53   23,40                 
+56   24,44                 
+61   34,43                 
+62   15,17                 
+63   32,36                 
+
+
+--- (n) H2Mare scored 0.4 | conservative ---
+
+M1: PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
+
+                                          inclS   PRI   covS   covU  
+-------------------------------------------------------------------- 
+1  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.777  0.733  0.412    -   
+-------------------------------------------------------------------- 
+                                      M1  0.777  0.733  0.412 
+
+                                          cases 
+----------------------------------------------- 
+1  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20
+----------------------------------------------- 
+
+
+--- (n) H2Mare scored 0.4 | parsimonious ---
+
+M1: OFFTAKE*SMALL*SUPPORT -> OUT
+
+                          inclS   PRI   covS   covU   cases 
+---------------------------------------------------------------------------- 
+1  OFFTAKE*SMALL*SUPPORT  0.766  0.712  0.459    -    9,10,12,13,16,18,19,20 
+---------------------------------------------------------------------------- 
+                      M1  0.766  0.712  0.459 
+
+
+--- (n) H2Mare scored 0.4 | intermediate (dir.exp = 1) ---
+
+From C1P1: 
+
+M1:    PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT 
+
+                                          inclS   PRI   covS   covU  
+-------------------------------------------------------------------- 
+1  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.777  0.733  0.412    -   
+-------------------------------------------------------------------- 
+                                      M1  0.777  0.733  0.412 
+
+                                          cases 
+----------------------------------------------- 
+1  PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  9,10,12,13,16,18,19,20
+----------------------------------------------- 
+
+
+=== (n) H2Mare scored 0.4 | NOUT truth table ===
+
+  OUT: output value
+    n: number of cases in configuration
+ incl: sufficiency inclusion score
+  PRI: proportional reduction in inconsistency
+
+     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n  incl  PRI  
+ 5    0    0      0      1     0      0       1     7  1.000 1.000
+ 8    0    0      0      1     1      1       1     3  1.000 1.000
+33    1    0      0      0     0      0       1     2  0.820 0.720
+49    1    1      0      0     0      0       1     2  1.000 1.000
+53    1    1      0      1     0      0       1     2  1.000 1.000
+56    1    1      0      1     1      1       1     2  1.000 1.000
+61    1    1      1      1     0      0       1     2  1.000 1.000
+64    1    1      1      1     1      1       0     8  0.378 0.252
+62    1    1      1      1     0      1       0     2  0.588 0.480
+63    1    1      1      1     1      0       0     2  0.652 0.593
+     cases                 
+ 5   26,27,33,37,39,46,47  
+ 8   1,4,11                
+33   42,45                 
+49   38,41                 
+53   23,40                 
+56   24,44                 
+61   34,43                 
+64   9,10,12,13,16,18,19,20
+62   15,17                 
+63   32,36                 
+
+
+--- (n) H2Mare scored 0.4 | NOUT parsimonious ---
+
+M1: ~OFFTAKE + ~SMALL*~SUPPORT -> NOUT
+
+                    inclS   PRI   covS   covU  
+---------------------------------------------- 
+1         ~OFFTAKE  0.839  0.789  0.706  0.275 
+2  ~SMALL*~SUPPORT  0.889  0.852  0.515  0.084 
+---------------------------------------------- 
+                M1  0.820  0.764  0.791 
+
+                    cases 
+------------------------- 
+1         ~OFFTAKE  26,27,33,37,39,46,47; 1,4,11; 42,45; 38,41; 23,40; 24,44
+2  ~SMALL*~SUPPORT  26,27,33,37,39,46,47; 42,45; 38,41; 23,40; 34,43
+------------------------- 
+
+
+--- (n) H2Mare scored 0.4 | NOUT intermediate (dir.exp = 0) ---
+
+From C1P1: 
+
+M1:    ~OFFTAKE + ~SMALL*~SUPPORT -> NOUT 
+
+                    inclS   PRI   covS   covU  
+---------------------------------------------- 
+1         ~OFFTAKE  0.839  0.789  0.706  0.275 
+2  ~SMALL*~SUPPORT  0.889  0.852  0.515  0.084 
+---------------------------------------------- 
+                M1  0.820  0.764  0.791 
+
+                    cases 
+------------------------- 
+1         ~OFFTAKE  26,27,33,37,39,46,47; 1,4,11; 42,45; 38,41; 23,40; 24,44
+2  ~SMALL*~SUPPORT  26,27,33,37,39,46,47; 42,45; 38,41; 23,40; 34,43
+------------------------- 
+
+
+=== (o) Lingen pilot 1-2 scored 0.4 | OUT truth table (incl.cut 0.75, n.cut 2) ===
+
+  OUT: output value
+    n: number of cases in configuration
+ incl: sufficiency inclusion score
+  PRI: proportional reduction in inconsistency
+
+     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n  incl  PRI  
+ 8    0    0      0      1     1      1       1     3  0.848 0.600
+64    1    1      1      1     1      1       0     8  0.739 0.641
+ 5    0    0      0      1     0      0       0     7  0.416 0.000
+33    1    0      0      0     0      0       0     2  0.359 0.000
+49    1    1      0      0     0      0       0     2  0.180 0.000
+53    1    1      0      1     0      0       0     2  0.142 0.000
+56    1    1      0      1     1      1       0     2  0.210 0.000
+61    1    1      1      1     0      0       0     2  0.292 0.000
+62    1    1      1      1     0      1       0     2  0.619 0.520
+63    1    1      1      1     1      0       0     2  0.471 0.237
+     cases                 
+ 8   1,4,11                
+64   9,10,12,13,16,18,19,20
+ 5   26,27,33,37,39,46,47  
+33   42,45                 
+49   38,41                 
+53   23,40                 
+56   24,44                 
+61   34,43                 
+62   15,17                 
+63   32,36                 
+
+
+--- (o) Lingen pilot 1-2 scored 0.4 | conservative ---
+
+M1: ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
+
+                                             inclS   PRI   covS   covU   cases 
+------------------------------------------------------------------------------- 
+1  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  0.848  0.600  0.121    -    1,4,11 
+------------------------------------------------------------------------------- 
+                                         M1  0.848  0.600  0.121 
+
+
+--- (o) Lingen pilot 1-2 scored 0.4 | parsimonious ---
+
+M1: ~PORT*SMALL -> OUT 
+M2: ~PORT*SUPPORT -> OUT 
+M3: ~GRID*SMALL -> OUT 
+M4: ~GRID*SUPPORT -> OUT 
+
+                                       --------------------------------- 
+                  inclS   PRI   covS   covU   (M1)   (M2)   (M3)   (M4)   cases 
+-------------------------------------------------------------------------------- 
+1    ~PORT*SMALL  0.383  0.145  0.211  0.000    -                         1,4,11 
+2  ~PORT*SUPPORT  0.565  0.250  0.126  0.000           -                  1,4,11 
+3    ~GRID*SMALL  0.435  0.156  0.240  0.000                  -           1,4,11 
+4  ~GRID*SUPPORT  0.694  0.321  0.155  0.000                         -    1,4,11 
+-------------------------------------------------------------------------------- 
+              M1  0.383  0.145  0.211 
+              M2  0.565  0.250  0.126 
+              M3  0.435  0.156  0.240 
+              M4  0.694  0.321  0.155 
+
+
+--- (o) Lingen pilot 1-2 scored 0.4 | intermediate (dir.exp = 1) ---
+
+From C1P1, C1P2: 
+
+M1:    ~PORT*LOCAL*SMALL*SUPPORT -> OUT 
+
+                              inclS   PRI   covS   covU   cases 
+---------------------------------------------------------------- 
+1  ~PORT*LOCAL*SMALL*SUPPORT  0.664  0.346  0.121    -    1,4,11 
+---------------------------------------------------------------- 
+                          M1  0.664  0.346  0.121 
+
+
+From C1P3, C1P4: 
+
+M1:    ~GRID*LOCAL*SMALL*SUPPORT -> OUT 
+
+                              inclS   PRI   covS   covU   cases 
+---------------------------------------------------------------- 
+1  ~GRID*LOCAL*SMALL*SUPPORT  0.822  0.500  0.150    -    1,4,11 
+---------------------------------------------------------------- 
+                          M1  0.822  0.500  0.150 
+
+
+=== (o) Lingen pilot 1-2 scored 0.4 | NOUT truth table ===
+
+  OUT: output value
+    n: number of cases in configuration
+ incl: sufficiency inclusion score
+  PRI: proportional reduction in inconsistency
+
+     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n  incl  PRI  
+ 5    0    0      0      1     0      0       1     7  1.000 1.000
+33    1    0      0      0     0      0       1     2  0.820 0.720
+49    1    1      0      0     0      0       1     2  1.000 1.000
+53    1    1      0      1     0      0       1     2  1.000 1.000
+56    1    1      0      1     1      1       1     2  1.000 1.000
+61    1    1      1      1     0      0       1     2  1.000 1.000
+63    1    1      1      1     1      0       1     2  0.836 0.763
+64    1    1      1      1     1      1       0     8  0.520 0.341
+ 8    0    0      0      1     1      1       0     3  0.773 0.400
+62    1    1      1      1     0      1       0     2  0.588 0.480
+     cases                 
+ 5   26,27,33,37,39,46,47  
+33   42,45                 
+49   38,41                 
+53   23,40                 
+56   24,44                 
+61   34,43                 
+63   32,36                 
+64   9,10,12,13,16,18,19,20
+ 8   1,4,11                
+62   15,17                 
+
+
+--- (o) Lingen pilot 1-2 scored 0.4 | NOUT parsimonious ---
+
+M1: ~SUPPORT + (PORT*~OFFTAKE) -> NOUT 
+M2: ~SUPPORT + (GRID*~OFFTAKE) -> NOUT 
+
+                                       ------------------- 
+                  inclS   PRI   covS   covU   (M1)   (M2)  
+---------------------------------------------------------- 
+1      ~SUPPORT  0.834  0.782  0.801  0.498  0.517  0.573 
+---------------------------------------------------------- 
+2  PORT*~OFFTAKE  0.954  0.940  0.318  0.006  0.034        
+3  GRID*~OFFTAKE  1.000  1.000  0.264  0.009         0.037 
+---------------------------------------------------------- 
+              M1  0.837  0.788  0.834 
+              M2  0.840  0.792  0.837 
+
+                  cases 
+----------------------- 
+1       ~SUPPORT  26,27,33,37,39,46,47; 42,45; 38,41; 23,40; 34,43; 32,36
+----------------------- 
+2  PORT*~OFFTAKE  42,45; 38,41; 23,40; 24,44
+3  GRID*~OFFTAKE  38,41; 23,40; 24,44
+----------------------- 
+
+
+--- (o) Lingen pilot 1-2 scored 0.4 | NOUT intermediate (dir.exp = 0) ---
+
+From C1P1, C2P1: 
+
+M1:    ~SUPPORT + PORT*~OFFTAKE -> NOUT 
+
+                  inclS   PRI   covS   covU  
+-------------------------------------------- 
+1       ~SUPPORT  0.834  0.782  0.801  0.517 
+2  PORT*~OFFTAKE  0.954  0.940  0.318  0.034 
+-------------------------------------------- 
+              M1  0.837  0.788  0.834 
+
+                  cases 
+----------------------- 
+1       ~SUPPORT  26,27,33,37,39,46,47; 42,45; 38,41; 23,40; 34,43; 32,36
+2  PORT*~OFFTAKE  42,45; 38,41; 23,40; 24,44
+----------------------- 
+
+
+From C1P2, C2P2: 
+
+M1:    ~SUPPORT + GRID*~OFFTAKE -> NOUT 
+
+                  inclS   PRI   covS   covU  
+-------------------------------------------- 
+1       ~SUPPORT  0.834  0.782  0.801  0.573 
+2  GRID*~OFFTAKE  1.000  1.000  0.264  0.037 
+-------------------------------------------- 
+              M1  0.840  0.792  0.837 
+
+                  cases 
+----------------------- 
+1       ~SUPPORT  26,27,33,37,39,46,47; 42,45; 38,41; 23,40; 34,43; 32,36
+2  GRID*~OFFTAKE  38,41; 23,40; 24,44
+----------------------- 
+
+
+=== (p) H2Mare and Lingen pilot scored 0.4 | OUT truth table (incl.cut 0.75, n.cut 2) ===
+
+  OUT: output value
+    n: number of cases in configuration
+ incl: sufficiency inclusion score
+  PRI: proportional reduction in inconsistency
+
+     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n  incl  PRI  
+64    1    1      1      1     1      1       0     8  0.739 0.641
+ 5    0    0      0      1     0      0       0     7  0.416 0.000
+ 8    0    0      0      1     1      1       0     3  0.773 0.000
+33    1    0      0      0     0      0       0     2  0.359 0.000
+49    1    1      0      0     0      0       0     2  0.180 0.000
+53    1    1      0      1     0      0       0     2  0.142 0.000
+56    1    1      0      1     1      1       0     2  0.210 0.000
+61    1    1      1      1     0      0       0     2  0.292 0.000
+62    1    1      1      1     0      1       0     2  0.619 0.520
+63    1    1      1      1     1      0       0     2  0.471 0.237
+     cases                 
+64   9,10,12,13,16,18,19,20
+ 5   26,27,33,37,39,46,47  
+ 8   1,4,11                
+33   42,45                 
+49   38,41                 
+53   23,40                 
+56   24,44                 
+61   34,43                 
+62   15,17                 
+63   32,36                 
+
+It seems that all output values have been coded to zero.
+Suggestion: lower the inclusion score for the presence of the outcome,
+the relevant argument is "incl.cut" which now has a value of 0.75.
+
+
+--- (p) H2Mare and Lingen pilot scored 0.4 | conservative ---
+
+Error : None of the values in OUT is explained. Please check the truth
+       table.
+
+
+[1] "Error : None of the values in OUT is explained. Please check the truth\n       table.\n\n\n"
+attr(,"class")
+[1] "try-error"
+attr(,"condition")
+<simpleError: None of the values in OUT is explained. Please check the truth
+       table.
+
+>
+
+--- (p) H2Mare and Lingen pilot scored 0.4 | parsimonious ---
+
+Error : None of the values in OUT is explained. Please check the truth
+       table.
+
+
+[1] "Error : None of the values in OUT is explained. Please check the truth\n       table.\n\n\n"
+attr(,"class")
+[1] "try-error"
+attr(,"condition")
+<simpleError: None of the values in OUT is explained. Please check the truth
+       table.
+
+>
+
+--- (p) H2Mare and Lingen pilot scored 0.4 | intermediate (dir.exp = 1) ---
+
+Error : None of the values in OUT is explained. Please check the truth
+       table.
+
+
+[1] "Error : None of the values in OUT is explained. Please check the truth\n       table.\n\n\n"
+attr(,"class")
+[1] "try-error"
+attr(,"condition")
+<simpleError: None of the values in OUT is explained. Please check the truth
+       table.
+
+>
+
+=== (p) H2Mare and Lingen pilot scored 0.4 | NOUT truth table ===
+
+  OUT: output value
+    n: number of cases in configuration
+ incl: sufficiency inclusion score
+  PRI: proportional reduction in inconsistency
+
+     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n  incl  PRI  
+ 5    0    0      0      1     0      0       1     7  1.000 1.000
+ 8    0    0      0      1     1      1       1     3  1.000 1.000
+33    1    0      0      0     0      0       1     2  0.820 0.720
+49    1    1      0      0     0      0       1     2  1.000 1.000
+53    1    1      0      1     0      0       1     2  1.000 1.000
+56    1    1      0      1     1      1       1     2  1.000 1.000
+61    1    1      1      1     0      0       1     2  1.000 1.000
+63    1    1      1      1     1      0       1     2  0.836 0.763
+64    1    1      1      1     1      1       0     8  0.520 0.341
+62    1    1      1      1     0      1       0     2  0.588 0.480
+     cases                 
+ 5   26,27,33,37,39,46,47  
+ 8   1,4,11                
+33   42,45                 
+49   38,41                 
+53   23,40                 
+56   24,44                 
+61   34,43                 
+63   32,36                 
+64   9,10,12,13,16,18,19,20
+62   15,17                 
+
+
+--- (p) H2Mare and Lingen pilot scored 0.4 | NOUT parsimonious ---
+
+M1: ~OFFTAKE + ~SUPPORT -> NOUT
+
+             inclS   PRI   covS   covU  
+--------------------------------------- 
+1  ~OFFTAKE  0.839  0.789  0.672  0.080 
+2  ~SUPPORT  0.849  0.798  0.799  0.207 
+--------------------------------------- 
+         M1  0.807  0.749  0.879 
+
+             cases 
+------------------ 
+1  ~OFFTAKE  26,27,33,37,39,46,47; 1,4,11; 42,45; 38,41; 23,40; 24,44
+2  ~SUPPORT  26,27,33,37,39,46,47; 42,45; 38,41; 23,40; 34,43; 32,36
+------------------ 
+
+
+--- (p) H2Mare and Lingen pilot scored 0.4 | NOUT intermediate (dir.exp = 0) ---
+
+From C1P1, C2P1: 
+
+M1:    ~OFFTAKE + ~SUPPORT -> NOUT 
+
+             inclS   PRI   covS   covU  
+--------------------------------------- 
+1  ~OFFTAKE  0.839  0.789  0.672  0.080 
+2  ~SUPPORT  0.849  0.798  0.799  0.207 
+--------------------------------------- 
+         M1  0.807  0.749  0.879 
+
+             cases 
+------------------ 
+1  ~OFFTAKE  26,27,33,37,39,46,47; 1,4,11; 42,45; 38,41; 23,40; 24,44
+2  ~SUPPORT  26,27,33,37,39,46,47; 42,45; 38,41; 23,40; 34,43; 32,36
+------------------ 
+
+
+(q) project-level merge N = 33 
+
+=== (q) project-level merge, summed capacity | OUT truth table (incl.cut 0.75, n.cut 2) ===
+
+  OUT: output value
+    n: number of cases in configuration
+ incl: sufficiency inclusion score
+  PRI: proportional reduction in inconsistency
+
+     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n  incl  PRI  
+64    1    1      1      1     1      1       1     4  0.815 0.764
+ 8    0    0      0      1     1      1       1     3  0.848 0.600
+ 5    0    0      0      1     0      0       0     7  0.416 0.000
+62    1    1      1      1     0      1       0     3  0.631 0.542
+33    1    0      0      0     0      0       0     2  0.359 0.000
+53    1    1      0      1     0      0       0     2  0.142 0.000
+56    1    1      0      1     1      1       0     2  0.210 0.000
+61    1    1      1      1     0      0       0     2  0.327 0.000
+     cases               
+64   9,16,18,20          
+ 8   1,4,11              
+ 5   26,27,33,37,39,46,47
+62   13,15,17            
+33   42,45               
+53   23,40               
+56   24,44               
+61   32,43               
+
+
+--- (q) project-level merge, summed capacity | conservative ---
+
+M1: PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT +
+    ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT
+
+                                             inclS   PRI   covS   covU   cases 
+----------------------------------------------------------------------------------- 
+1     PORT*GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.815  0.764  0.345  0.345  9,16,18,20 
+2  ~PORT*~GRID*~OFFTAKE*LOCAL*SMALL*SUPPORT  0.848  0.600  0.140  0.140  1,4,11 
+----------------------------------------------------------------------------------- 
+                                         M1  0.824  0.738  0.485 
+
+
+--- (q) project-level merge, summed capacity | parsimonious ---
+
+M1: OFFTAKE*SMALL + (~PORT*SMALL) -> OUT 
+M2: OFFTAKE*SMALL + (~PORT*SUPPORT) -> OUT 
+M3: OFFTAKE*SMALL + (~GRID*SMALL) -> OUT 
+M4: OFFTAKE*SMALL + (~GRID*SUPPORT) -> OUT 
+
+                                       --------------------------------- 
+                  inclS   PRI   covS   covU   (M1)   (M2)   (M3)   (M4)  
+------------------------------------------------------------------------ 
+1 OFFTAKE*SMALL  0.638  0.569  0.477  0.449  0.477  0.477  0.449  0.449 
+------------------------------------------------------------------------ 
+2    ~PORT*SMALL  0.383  0.145  0.244  0.000  0.244                      
+3  ~PORT*SUPPORT  0.565  0.250  0.146  0.000         0.146               
+4    ~GRID*SMALL  0.435  0.156  0.277  0.000                0.250        
+5  ~GRID*SUPPORT  0.694  0.321  0.179  0.000                       0.152 
+------------------------------------------------------------------------ 
+              M1  0.566  0.434  0.721 
+              M2  0.636  0.526  0.622 
+              M3  0.570  0.437  0.727 
+              M4  0.642  0.530  0.628 
+
+                  cases 
+----------------------- 
+1  OFFTAKE*SMALL  9,16,18,20
+----------------------- 
+2    ~PORT*SMALL  1,4,11
+3  ~PORT*SUPPORT  1,4,11
+4    ~GRID*SMALL  1,4,11
+5  ~GRID*SUPPORT  1,4,11
+----------------------- 
+
+
+--- (q) project-level merge, summed capacity | intermediate (dir.exp = 1) ---
+
+From C1P1, C1P2: 
+
+M1:    ~PORT*LOCAL*SMALL*SUPPORT + GRID*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT 
+
+                                     inclS   PRI   covS   covU   cases 
+--------------------------------------------------------------------------- 
+1         ~PORT*LOCAL*SMALL*SUPPORT  0.664  0.346  0.140  0.140  1,4,11 
+2  GRID*OFFTAKE*LOCAL*SMALL*SUPPORT  0.765  0.705  0.345  0.345  9,16,18,20 
+--------------------------------------------------------------------------- 
+                                 M1  0.765  0.661  0.485 
+
+
+From C1P3, C1P4: 
+
+M1:    ~GRID*LOCAL*SMALL*SUPPORT + PORT*OFFTAKE*LOCAL*SMALL*SUPPORT -> OUT 
+
+                                     inclS   PRI   covS   covU   cases 
+--------------------------------------------------------------------------- 
+1         ~GRID*LOCAL*SMALL*SUPPORT  0.822  0.500  0.173  0.146  1,4,11 
+2  PORT*OFFTAKE*LOCAL*SMALL*SUPPORT  0.826  0.764  0.372  0.345  9,16,18,20 
+--------------------------------------------------------------------------- 
+                                 M1  0.817  0.715  0.518 
+
+
+=== (q) project-level merge, summed capacity | NOUT truth table ===
+
+  OUT: output value
+    n: number of cases in configuration
+ incl: sufficiency inclusion score
+  PRI: proportional reduction in inconsistency
+
+     PORT GRID OFFTAKE LOCAL SMALL SUPPORT   OUT    n  incl  PRI  
+ 5    0    0      0      1     0      0       1     7  1.000 1.000
+33    1    0      0      0     0      0       1     2  0.820 0.720
+53    1    1      0      1     0      0       1     2  1.000 1.000
+56    1    1      0      1     1      1       1     2  1.000 1.000
+61    1    1      1      1     0      0       1     2  1.000 1.000
+64    1    1      1      1     1      1       0     4  0.382 0.211
+ 8    0    0      0      1     1      1       0     3  0.773 0.400
+62    1    1      1      1     0      1       0     3  0.563 0.458
+     cases               
+ 5   26,27,33,37,39,46,47
+33   42,45               
+53   23,40               
+56   24,44               
+61   32,43               
+64   9,16,18,20          
+ 8   1,4,11              
+62   13,15,17            
+
+
+--- (q) project-level merge, summed capacity | NOUT parsimonious ---
+
+M1: ~SUPPORT + (PORT*~OFFTAKE) -> NOUT 
+M2: ~SUPPORT + (GRID*~OFFTAKE) -> NOUT 
+
+                                       ------------------- 
+                  inclS   PRI   covS   covU   (M1)   (M2)  
+---------------------------------------------------------- 
+1      ~SUPPORT  0.811  0.761  0.817  0.501  0.522  0.588 
+---------------------------------------------------------- 
+2  PORT*~OFFTAKE  0.950  0.936  0.333  0.007  0.039        
+3  GRID*~OFFTAKE  1.000  1.000  0.271  0.010         0.042 
+---------------------------------------------------------- 
+              M1  0.815  0.769  0.855 
+              M2  0.818  0.773  0.859 
+
+                  cases 
+----------------------- 
+1       ~SUPPORT  26,27,33,37,39,46,47; 42,45; 23,40; 32,43
+----------------------- 
+2  PORT*~OFFTAKE  42,45; 23,40; 24,44
+3  GRID*~OFFTAKE  23,40; 24,44
+----------------------- 
+
+
+--- (q) project-level merge, summed capacity | NOUT intermediate (dir.exp = 0) ---
+
+From C1P1: 
+
+M1:    PORT*~OFFTAKE + ~SMALL*~SUPPORT -> NOUT 
+
+                    inclS   PRI   covS   covU  
+---------------------------------------------- 
+1    PORT*~OFFTAKE  0.950  0.936  0.333  0.119 
+2  ~SMALL*~SUPPORT  0.881  0.841  0.527  0.313 
+---------------------------------------------- 
+                M1  0.896  0.861  0.646 
+
+                    cases 
+------------------------- 
+1    PORT*~OFFTAKE  42,45; 23,40; 24,44
+2  ~SMALL*~SUPPORT  26,27,33,37,39,46,47; 42,45; 23,40; 32,43
+------------------------- 
+
+
+From C1P2: 
+
+M1:    GRID*~OFFTAKE + ~SMALL*~SUPPORT -> NOUT 
+
+                    inclS   PRI   covS   covU  
+---------------------------------------------- 
+1    GRID*~OFFTAKE  1.000  1.000  0.271  0.122 
+2  ~SMALL*~SUPPORT  0.881  0.841  0.527  0.378 
+---------------------------------------------- 
+                M1  0.901  0.872  0.649 
+
+                    cases 
+------------------------- 
+1    GRID*~OFFTAKE  23,40; 24,44
+2  ~SMALL*~SUPPORT  26,27,33,37,39,46,47; 42,45; 23,40; 32,43
+------------------------- 
+
 null device 
           1 
 null device 
           1 
+
+완료: result_v7.txt, xyplot_core_v7.pdf/png, xyplot_core_v7_data.csv 확인

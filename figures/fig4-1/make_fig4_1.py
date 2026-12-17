@@ -12,7 +12,7 @@ Method
    Dormant / On hold, Cancelled.
 3. Cases sharing one coordinate are drawn as one marker whose size grows with the count (count printed
    beside it); the two groups that share (0, 0.4) are offset sideways by 0.03.
-4. Consistency = sum(min(x, y)) / sum(x); coverage = sum(min(x, y)) / sum(y), over the same 40 rows.
+4. Consistency = sum(min(x, y)) / sum(x); coverage = sum(min(x, y)) / sum(y), over the same 38 rows.
 """
 import argparse, os, sys
 import numpy as np

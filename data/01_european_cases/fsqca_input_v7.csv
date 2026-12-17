@@ -19,8 +19,8 @@
 18,"H2 Pilotanlage Lingen, phase 1",DEU,Operational,1,1,1,1.0,1.0,1.0,0.55,1.0,1.0,LINGEN,1,A,0,
 19,"H2 Pilotanlage Lingen, phase 2",DEU,Operational,1,1,1,1.0,1.0,1.0,0.55,1.0,1.0,LINGEN,0,A,0,
 20,H2RES - Orsted offshore wind,DNK,Operational,1,1,1,1.0,1.0,1.0,0.55,1.0,1.0,20,1,A,0,
-21,"European Energy, phase I",DNK,Operational,1,1,1,1.0,1.0,1.0,0.55,1.0,1.0,EE,1,A,0,
-22,"European Energy, phase II",DNK,Operational,1,1,1,1.0,1.0,1.0,0.55,1.0,1.0,EE,0,A,0,
+21,"European Energy, phase I",DNK,Operational,1,1,1,1.0,1.0,1.0,0.55,1.0,1.0,EE,1,A,1,"제외: 육상 시험 터빈(Måde 풍력시험센터) 전력, 해상풍력 연계 아님(사업자 자료 2023.5.12, 2026.6.30)"
+22,"European Energy, phase II",DNK,Operational,1,1,1,1.0,1.0,1.0,0.55,1.0,1.0,EE,0,A,1,"제외: 육상 시험 터빈(Måde 풍력시험센터) 전력, 해상풍력 연계 아님(사업자 자료 2023.5.12, 2026.6.30)"
 23,"North CCU HUB, phase 3 (Deltaurus 4)",BEL,Cancelled,1,1,1,0.33,1.0,0.33,0.0,0.0,0.0,23,1,C,0,무발표
 24,"Power-to-Methanol, Antwerp, phase 2",BEL,Cancelled,1,1,1,0.33,1.0,0.67,0.55,0.0,0.0,24,1,A,0,3
 25,"Hyport, phase 2",BEL,Cancelled,1,1,1,0.33,1.0,0.33,0.55,0.0,0.0,25,1,B,0,무발표
