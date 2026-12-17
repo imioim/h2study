@@ -1,18 +1,19 @@
 #!/usr/bin/env python3
-"""Figure 4-1: XY plot of the core combination (OFFTAKE*SMALL*SUPPORT) against the outcome.
+"""Figure 4-1: XY plot of the non-realization solution against non-realization (v8).
 
-Input : ../../data/01_european_cases/xyplot_core_v7_data.csv (written by fsqca_run_v7.R)
+Input : ../../data/01_european_cases/xyplot_nout_v8_data.csv (written by fsqca_run_v8.R)
 Output: fig4-1_xyplot.png / .pdf (Korean) and fig4-1_xyplot_en.png / .pdf (English)
 
 usage: python make_fig4_1.py [--lang ko|en|both]
 
 Method
-1. x = min(OFFTAKE, SMALL, SUPPORT) membership, y = OUT membership; the diagonal is the sufficiency line.
+1. x = membership in the solution GRID*~OFFTAKE + ~PORT*~OFFTAKE*~INTEGRATION*~SUPPORT (fuzzy max of the two
+   path minima), y = membership in non-realization (NOUT = 1 - OUT); the diagonal is the sufficiency line.
 2. Cases are grouped by status: Operational / FID-Construction (operational or committed), DEMO,
    Dormant / On hold, Cancelled.
 3. Cases sharing one coordinate are drawn as one marker whose size grows with the count (count printed
-   beside it); the two groups that share (0, 0.4) are offset sideways by 0.03.
-4. Consistency = sum(min(x, y)) / sum(x); coverage = sum(min(x, y)) / sum(y), over the same 38 rows.
+   beside it); groups sharing one coordinate are offset sideways by 0.03.
+4. Consistency = sum(min(x, y)) / sum(x); coverage = sum(min(x, y)) / sum(y), over the same 45 rows.
 """
 import argparse, os, sys
 import numpy as np
@@ -24,7 +25,7 @@ from matplotlib import font_manager as fm
 from matplotlib.lines import Line2D
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SRC = os.path.join(HERE, "..", "..", "data", "01_european_cases", "xyplot_core_v7_data.csv")
+SRC = os.path.join(HERE, "..", "..", "data", "01_european_cases", "xyplot_nout_v8_data.csv")
 
 GRP = {"Operational": "commercial", "FID/Construction": "commercial", "DEMO": "demo",
        "Cancelled": "cancelled", "Dormant": "dormant", "On hold": "dormant"}
@@ -33,11 +34,11 @@ STY = {"commercial": dict(marker="o", color="#257de0", mfc="#257de0", z=4),
        "dormant":    dict(marker="D", color="#8a8a8a", mfc="#c9c9c9", z=2),
        "cancelled":  dict(marker="^", color="#f47230", mfc="#f47230", z=3)}
 ORDER = ["commercial", "demo", "dormant", "cancelled"]
-TXT = {"ko": dict(xl="핵심 조합(수요처 확보·소규모·공적 지원) 소속값", yl="성립(OUT) 소속값",
+TXT = {"ko": dict(xl="중단 해 소속값\n(GRID·~OFFTAKE + ~PORT·~OFFTAKE·~INTEGRATION·~SUPPORT)", yl="중단(~OUT) 소속값",
                   st="일관성 {:.3f}, 피복도 {:.3f}",
                   lab={"commercial": "가동·투자 결정 ({})", "demo": "실증 ({})",
                        "dormant": "휴면·보류 ({})", "cancelled": "철회 ({})"}),
-       "en": dict(xl="Membership in OFFTAKE·SMALL·SUPPORT", yl="Membership in outcome (OUT)",
+       "en": dict(xl="Membership in the solution for non-realization\n(GRID·~OFFTAKE + ~PORT·~OFFTAKE·~INTEGRATION·~SUPPORT)", yl="Membership in non-realization (~OUT)",
                   st="consistency {:.3f}\ncoverage {:.3f}",
                   lab={"commercial": "Operational or committed ({})", "demo": "Demonstration ({})",
                        "dormant": "Dormant/on hold ({})", "cancelled": "Cancelled ({})"})}
@@ -63,14 +64,16 @@ def load():
     d["grp"] = d["status"].map(GRP)
     if d["grp"].isna().any():
         sys.exit("unknown status: " + ", ".join(sorted(d.loc[d.grp.isna(), "status"].unique())))
-    mn = d[["CORE", "OUT"]].min(axis=1).sum()
-    incl, cov = mn / d["CORE"].sum(), mn / d["OUT"].sum()
-    t = d.groupby(["CORE", "OUT", "grp"]).size().reset_index(name="n")
-    t["x"] = t["CORE"]
-    # one coordinate (0, 0.4) is shared by DEMO and dormant cases: offset sideways
-    m = (t.CORE == 0) & (t.OUT == 0.4)
-    t.loc[m & (t.grp == "demo"), "x"] = -0.03
-    t.loc[m & (t.grp == "dormant"), "x"] = 0.03
+    d["X"] = d["SOL_NOUT"]; d["Y"] = d["NOUT"]
+    mn = d[["X", "Y"]].min(axis=1).sum()
+    incl, cov = mn / d["X"].sum(), mn / d["Y"].sum()
+    t = d.groupby(["X", "Y", "grp"]).size().reset_index(name="n")
+    t["x"] = t["X"]
+    # groups sharing one coordinate are offset sideways
+    for (x0, y0), g in t.groupby(["X", "Y"]):
+        if len(g) > 1:
+            k = len(g); offs = np.linspace(-0.03 * (k - 1) / 2, 0.03 * (k - 1) / 2, k)
+            for o, idx in zip(offs, g.sort_values("grp").index): t.loc[idx, "x"] = x0 + o
     counts = d["grp"].value_counts().to_dict()
     return d, t, incl, cov, counts
 
@@ -84,24 +87,22 @@ def draw(lang, t, incl, cov, counts, stem):
     for _, r in t.iterrows():
         s = STY[r.grp]
         ms = 5 + 2.2 * np.sqrt(r.n - 1)
-        ax.plot(r.x, r.OUT, marker=s["marker"], ms=ms, mfc=s["mfc"], mec=s["color"], mew=0.9, ls="none", zorder=s["z"])
+        ax.plot(r.x, r.Y, marker=s["marker"], ms=ms, mfc=s["mfc"], mec=s["color"], mew=0.9, ls="none", zorder=s["z"])
         if r.n >= 2:
             if r.grp == "demo":
                 off, ha, va = (0, ms * 0.55 + 2), "center", "bottom"
             else:
                 off, ha, va = (ms * 0.55 + 3, 0), "left", "center"
-            ax.annotate(str(r.n), (r.x, r.OUT), xytext=off, textcoords="offset points",
+            ax.annotate(str(r.n), (r.x, r.Y), xytext=off, textcoords="offset points",
                         ha=ha, va=va, fontsize=7, color="#6B6B6B")
-    ax.annotate("H2Mare", (0, 0.9), xytext=(0.12, 0.78), fontsize=8, color="#6B6B6B",
-                arrowprops=dict(arrowstyle="-", color="#9a9a9a", lw=0.6, shrinkA=0, shrinkB=4))
-    ax.text(0.02, 0.98, L["st"].format(incl, cov), transform=ax.transAxes, ha="left", va="top",
+    ax.text(0.98, 0.01, L["st"].format(incl, cov), transform=ax.transAxes, ha="right", va="bottom",
             fontsize=8, color="#6B6B6B")
     ax.set_xlim(-0.06, 1.06); ax.set_ylim(-0.06, 1.06)
     ax.set_xticks(np.arange(0, 1.01, 0.2)); ax.set_yticks(np.arange(0, 1.01, 0.2))
     ax.set_xlabel(L["xl"]); ax.set_ylabel(L["yl"])
     h = [Line2D([], [], marker=STY[g]["marker"], ms=5, mfc=STY[g]["mfc"], mec=STY[g]["color"], mew=0.9,
                 ls="none", label=L["lab"][g].format(counts.get(g, 0))) for g in ORDER]
-    ax.legend(handles=h, loc="lower right", bbox_to_anchor=(1.0, 0.06), handletextpad=0.4,
+    ax.legend(handles=h, loc="lower right", bbox_to_anchor=(1.0, 0.13), handletextpad=0.4,
               borderaxespad=0, labelspacing=0.35)
     ax.set_aspect("equal")
     fig.savefig(os.path.join(HERE, stem + ".png"))

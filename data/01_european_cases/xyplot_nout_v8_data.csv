@@ -1,0 +1,46 @@
+"id","case","status","PORT","GRID","OFFTAKE","INTEGRATION","SMALL","SUPPORT","OUT","NOUT","SOL_NOUT","CORE_OUT"
+1,"Hydrogen Offshore Production Europe (HOPE)","DEMO",0,0,0,0.33,1,1,0.4,0.6,0,0
+4,"Sealhyfe","DEMO",0,0,0,1,1,0.55,0.4,0.6,0,0
+5,"AMpHytrite demonstrator, Port of Rotterdam, phase 1","DEMO",1,0,0.33,1,1,0.55,0.4,0.6,0,0
+9,"Hyoffwind Zeebrugge","FID/Construction",1,1,1,1,1,0.55,0.9,0.1,0,0.55
+10,"GET H2 Nukleus, phase 2","FID/Construction",1,1,1,0.67,0.67,1,0.9,0.1,0,0.67
+11,"H2Mare","FID/Construction",0,0,0,1,1,0.55,0.9,0.1,0,0
+12,"GET H2 Nukleus, phase 3","FID/Construction",1,1,1,0.67,0.67,1,0.9,0.1,0,0.67
+13,"GET H2 Nukleus, phase 1","FID/Construction",1,1,1,0.67,0.67,1,0.9,0.1,0,0.67
+15,"Holland Hydrogen - phase 1","FID/Construction",1,1,1,1,0.33,1,0.9,0.1,0,0.33
+16,"DJEWELS Chemiepark - Delfzijl, Phase 1","FID/Construction",1,1,1,1,1,1,0.9,0.1,0,1
+17,"ELYgator","FID/Construction",1,1,1,1,0.33,1,0.9,0.1,0,0.33
+18,"H2 Pilotanlage Lingen, phase 1","Operational",1,1,1,1,1,0.55,1,0,0,0.55
+19,"H2 Pilotanlage Lingen, phase 2","Operational",1,1,1,1,1,0.55,1,0,0,0.55
+20,"H2RES - Orsted offshore wind","Operational",1,1,1,0.33,1,0.55,1,0,0,0.33
+23,"North CCU HUB, phase 3 (Deltaurus 4)","Cancelled",1,1,0.33,1,0.33,0,0,1,0.67,0
+24,"Power-to-Methanol, Antwerp, phase 2","Cancelled",1,1,0.33,1,0.67,0.55,0,1,0.67,0.33
+25,"Hyport, phase 2","Cancelled",1,1,0.33,1,0.33,0.55,0,1,0.67,0.33
+26,"Offshore-to-X","Dormant",0,0,0,0.33,0.33,0,0.3,0.7,0.67,0
+27,"AquaSector","Cancelled",0,0,0,0.33,0.33,0,0,1,0.67,0
+29,"Green Fuels hamburg","Cancelled",1,1,0.33,1,1,0,0,1,0.67,0
+30,"MoU RWE-Arcelor Mittal North Sea plant","Cancelled",0,0,1,0.33,1,0,0,1,0,0
+31,"Vallée Hydrogène Grand Ouest (VHyGO) - Saint-Nazaire","Cancelled",0,1,0.33,0.33,1,0.55,0,1,0.67,0
+32,"Gigastack-Hornsea 2, phase I","Cancelled",1,1,1,1,0.67,0.45,0,1,0,0.45
+33,"Cerulean Winds - North Sea","Cancelled",0,0,0,0.33,0,0,0,1,0.67,0
+34,"Gigastack-Hornsea 2, phase II","Cancelled",1,1,1,1,0.33,0.45,0,1,0,0.33
+35,"Dogger Bank Green Hydrogen","Cancelled",0,0,0,0.33,1,0,0,1,0.67,0
+36,"Yara Sluiskil (Deltaurus 2) - Haddock","Cancelled",1,1,1,1,0.67,1,0,1,0,0.67
+37,"North Sea Wind Power Hub","Cancelled",0,0,0,0.33,0,0,0,1,0.67,0
+38,"Solar PV Plant port of Sines","Cancelled",1,1,0,0,0,0,0,1,1,0
+39,"Dylan, phase 2","Dormant",0,0,0,0.33,0.33,0,0.3,0.7,0.67,0
+40,"EI-H2 - Aghada (phase 2)","Dormant",1,1,0.33,1,0,0,0.3,0.7,0.67,0
+41,"EI-H2 - Aghada (phase 3)","Dormant",1,1,0.33,0,0.33,0,0.3,0.7,0.67,0
+42,"Green Marlin","Dormant",1,0,0,0,0,0,0.3,0.7,0,0
+43,"NortH2, phase 1","Dormant",1,1,1,0.33,0,0,0.3,0.7,0,0
+44,"DJEWELS Chemiepark - Delfzijl, Phase 2","Dormant",1,1,0.33,1,1,0.55,0.3,0.7,0.67,0.33
+45,"MoU Shell - Mitsubishi, phase1","Dormant",1,0,0.33,0,0,0,0.3,0.7,0,0
+46,"NeptHyne, phase 2","Dormant",0,0,0,0.33,0.33,0,0.3,0.7,0.67,0
+47,"H2opZee","On hold",0,0,0,0.33,0.33,0.45,0.4,0.6,0.55,0
+48,"HyNetherlands, 1st phase","Cancelled",1,1,1,0.33,0.67,1,0,1,0,0.33
+49,"H2ermes","Cancelled",1,1,1,1,0.67,1,0,1,0,0.67
+50,"Herne Bay, Kent","Cancelled",0,1,1,0.33,1,0.55,0,1,0,0
+51,"Flotta Hydrogen Hub","On hold",1,0,0,0,0,0,0.4,0.6,0,0
+52,"Salamander","Cancelled",0,0,0.33,0.33,1,0,0,1,0.67,0
+53,"OX2 Neptunus Hub","Cancelled",0,0,0,0.33,0,0,0,1,0.67,0
+54,"Power2X Parnu facility","On hold",1,1,0,1,0,0,0.4,0.6,1,0

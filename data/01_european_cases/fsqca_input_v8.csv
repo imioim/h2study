@@ -1,0 +1,58 @@
+﻿id,case,country,status,ONSHORE,PORT,GRID,OFFTAKE,LOCAL,INTEGRATION,SMALL,SUPPORT,SUPPORT_opex,OUT,OUT_v6,project_group,phase_keep,confidence,exclude_candidate,reason,ev_OFFTAKE,ev_SUPPORT,ev_INTEGRATION
+1,Hydrogen Offshore Production Europe (HOPE),BEL,DEMO,0,0,0,0.0,0.55,0.33,1.0,1.0,0.67,0.4,0.6,1,1,B,0,,B,B,C
+2,Brande Hydrogen project,DNK,DEMO,1,0,0,1.0,0.55,0.33,1.0,0.55,0.67,0.4,0.6,2,1,B,1,육상풍력 직결,B,B,B
+3,OceanH2,ESP,DEMO,0,0,0,0.0,0.55,0.33,1.0,0.55,0.67,0.4,0.6,3,1,B,1,실험실 규모 연구,B,B,B
+4,Sealhyfe,FRA,DEMO,0,0,0,0.0,1.0,1.0,1.0,0.55,0.67,0.4,0.6,4,1,A,0,,A,A,A
+5,"AMpHytrite demonstrator, Port of Rotterdam, phase 1",NLD,DEMO,1,1,0,0.33,1.0,1.0,1.0,0.55,0.67,0.4,0.6,5,1,B,0,,B,B,B
+6,Deep Purple,NOR,DEMO,0,0,0,0.0,1.0,1.0,1.0,0.55,0.67,0.4,0.6,6,1,B,1,육상 파일럿,B,B,B
+7,HyPilot project ,NOR,DEMO,1,1,1,0.33,1.0,1.0,1.0,0.55,0.67,0.4,0.6,7,1,B,1,계통 전력 시험 설비,B,B,B
+8,HEAL - Hydrogen-based Energy Systems for Arctic Logistics,SWE,DEMO,1,0,1,0.33,1.0,1.0,1.0,1.0,0.67,0.4,0.6,8,1,C,1,,C,C,C
+9,Hyoffwind Zeebrugge,BEL,FID/Construction,1,1,1,1.0,1.0,1.0,1.0,0.55,0.67,0.9,0.9,9,1,A,0,,A,A,A
+10,"GET H2 Nukleus, phase 2",DEU,FID/Construction,1,1,1,1.0,0.55,0.67,0.67,1.0,0.67,0.9,0.9,GETH2,0,A,0,,A,A,A
+11,H2Mare,DEU,FID/Construction,0,0,0,0.0,1.0,1.0,1.0,0.55,0.67,0.9,0.9,11,1,B,0,,B,B,C
+12,"GET H2 Nukleus, phase 3",DEU,FID/Construction,1,1,1,1.0,0.55,0.67,0.67,1.0,0.67,0.9,0.9,GETH2,0,A,0,,A,A,A
+13,"GET H2 Nukleus, phase 1",DEU,FID/Construction,1,1,1,1.0,0.55,0.67,0.67,1.0,0.67,0.9,0.9,GETH2,1,A,0,,A,A,A
+14,Lowestoft PowerPark hydrogen,GBR,FID/Construction,1,1,1,0.0,1.0,1.0,1.0,0.55,0.67,0.9,0.9,14,1,B,1,,B,B,B
+15,Holland Hydrogen - phase 1,NLD,FID/Construction,1,1,1,1.0,0.55,1.0,0.33,1.0,0.67,0.9,0.9,15,1,A,0,,A,A,A
+16,"DJEWELS Chemiepark - Delfzijl, Phase 1",NLD,FID/Construction,1,1,1,1.0,1.0,1.0,1.0,1.0,0.67,0.9,0.9,16,1,A,0,,A,A,A
+17,ELYgator,NLD,FID/Construction,1,1,1,1.0,0.55,1.0,0.33,1.0,1.0,0.9,0.9,17,1,A,0,,A,A,A
+18,"H2 Pilotanlage Lingen, phase 1",DEU,Operational,1,1,1,1.0,1.0,1.0,1.0,0.55,0.67,1.0,1.0,LINGEN,1,A,0,,A,A,A
+19,"H2 Pilotanlage Lingen, phase 2",DEU,Operational,1,1,1,1.0,1.0,1.0,1.0,0.55,0.67,1.0,1.0,LINGEN,0,A,0,,A,A,A
+20,H2RES - Orsted offshore wind,DNK,Operational,1,1,1,1.0,1.0,0.33,1.0,0.55,0.67,1.0,1.0,20,1,A,0,,A,A,A
+21,"European Energy, phase I",DNK,Operational,1,1,1,1.0,1.0,1.0,1.0,0.55,0.67,1.0,1.0,EE,1,A,1,"제외: 육상 시험 터빈(Måde 풍력시험센터) 전력, 해상풍력 연계 아님(사업자 자료 2023.5.12, 2026.6.30)",A,A,A
+22,"European Energy, phase II",DNK,Operational,1,1,1,1.0,1.0,1.0,1.0,0.55,0.67,1.0,1.0,EE,0,A,1,"제외: 육상 시험 터빈(Måde 풍력시험센터) 전력, 해상풍력 연계 아님(사업자 자료 2023.5.12, 2026.6.30)",A,A,A
+23,"North CCU HUB, phase 3 (Deltaurus 4)",BEL,Cancelled,1,1,1,0.33,1.0,1.0,0.33,0.0,0.0,0.0,0.0,23,1,C,0,무발표,B,C,A
+24,"Power-to-Methanol, Antwerp, phase 2",BEL,Cancelled,1,1,1,0.33,1.0,1.0,0.67,0.55,0.67,0.0,0.0,24,1,A,0,3,A,A,A
+25,"Hyport, phase 2",BEL,Cancelled,1,1,1,0.33,1.0,1.0,0.33,0.55,0.67,0.0,0.0,25,1,B,0,무발표,B,B,B
+26,Offshore-to-X,DEU,Dormant,0,0,0,0.0,0.55,0.33,0.33,0.0,0.0,0.3,0.3,26,1,C,0,무발표(휴면),C,C,B
+27,AquaSector,DEU,Cancelled,0,0,0,0.0,0.55,0.33,0.33,0.0,0.0,0.0,0.0,27,1,B,0,5,C,C,B
+28,Port of Mukran,DEU,Cancelled,1,1,1,0.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,28,1,C,1,무발표,C,C,C
+29,Green Fuels hamburg,DEU,Cancelled,1,1,1,0.33,1.0,1.0,1.0,0.0,0.0,0.0,0.0,29,1,A,0,무발표,A,A,A
+30,MoU RWE-Arcelor Mittal North Sea plant,DEU,Cancelled,0,0,0,1.0,0.55,0.33,1.0,0.0,0.0,0.0,0.0,30,1,A,0,2,A,A,A
+31,Vallée Hydrogène Grand Ouest (VHyGO) - Saint-Nazaire,FRA,Cancelled,1,0,1,0.33,1.0,0.33,1.0,0.55,0.67,0.0,0.0,31,1,C,0,무발표,B,B,B
+32,"Gigastack-Hornsea 2, phase I",GBR,Cancelled,1,1,1,1.0,1.0,1.0,0.67,0.45,0.33,0.0,0.0,GIGASTACK,1,A,0,"3,6",A,A,A
+33,Cerulean Winds - North Sea,GBR,Cancelled,0,0,0,0.0,0.55,0.33,0.0,0.0,0.0,0.0,0.0,33,1,C,0,전력공급 전환,C,C,B
+34,"Gigastack-Hornsea 2, phase II",GBR,Cancelled,1,1,1,1.0,1.0,1.0,0.33,0.45,0.33,0.0,0.0,GIGASTACK,0,A,0,"3,6",A,A,A
+35,Dogger Bank Green Hydrogen,GBR,Cancelled,1,0,0,0.0,0.55,0.33,1.0,0.0,0.0,0.0,0.0,35,1,C,0,전력공급 전환,C,C,B
+36,Yara Sluiskil (Deltaurus 2) - Haddock,NLD,Cancelled,1,1,1,1.0,1.0,1.0,0.67,1.0,0.67,0.0,0.0,36,1,A,0,"네덜란드 IPCEI 수소 평가보고서(2026-04-30 기준) Gestopt; IPCEI 1억 1,080만 유로 승인(RVO 54080) 후 최종 0",A,A,A
+37,North Sea Wind Power Hub,NLD,Cancelled,0,0,0,0.0,0.55,0.33,0.0,0.0,0.0,0.0,0.0,37,1,C,0,파트너 취소 보고(IEA 비고),C,C,B
+38,Solar PV Plant port of Sines,PRT,Cancelled,1,1,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,38,1,A,0,2,A,A,A
+39,"Dylan, phase 2",GBR,Dormant,0,0,0,0.0,0.55,0.33,0.33,0.0,0.0,0.3,0.3,39,1,C,0,무발표(휴면),C,C,B
+40,EI-H2 - Aghada (phase 2),IRL,Dormant,1,1,1,0.33,1.0,1.0,0.0,0.0,0.0,0.3,0.3,AGHADA,1,C,0,무발표,B,C,A
+41,EI-H2 - Aghada (phase 3),IRL,Dormant,1,1,1,0.33,0.0,0.0,0.33,0.0,0.0,0.3,0.3,AGHADA,0,C,0,무발표,B,C,A
+42,Green Marlin,IRL,Dormant,1,1,0,0.0,0.0,0.0,0.0,0.0,0.0,0.3,0.3,42,1,C,0,무발표,C,C,A
+43,"NortH2, phase 1",NLD,Dormant,1,1,1,1.0,0.55,0.33,0.0,0.0,0.0,0.3,0.3,43,1,B,0,무발표,B,B,B
+44,"DJEWELS Chemiepark - Delfzijl, Phase 2",NLD,Dormant,1,1,1,0.33,1.0,1.0,1.0,0.55,0.67,0.3,0.3,44,1,C,0,무발표(휴면),B,B,A
+45,"MoU Shell - Mitsubishi, phase1",NLD,Dormant,1,1,0,0.33,0.0,0.0,0.0,0.0,0.0,0.3,0.3,45,1,C,0,무발표,B,C,A
+46,"NeptHyne, phase 2",POL,Dormant,0,0,0,0.0,0.55,0.33,0.33,0.0,0.0,0.3,0.3,46,1,C,0,무발표,C,C,B
+47,H2opZee,NLD,On hold,0,0,0,0.0,0.55,0.33,0.33,0.45,0.33,0.4,0.4,47,1,A,0,6,C,A,B
+48,"HyNetherlands, 1st phase",NLD,Cancelled,1,1,1,1.0,0.55,0.33,0.67,1.0,0.67,0.0,0.0,48,1,A,0,"IPCEI 평가보고서(2026-04) Gestopt; IPCEI 1억 1,309만 유로 승인 후 최종 약 189만 유로",A,A,A
+49,H2ermes,NLD,Cancelled,1,1,1,1.0,1.0,1.0,0.67,1.0,0.67,0.0,0.0,49,1,A,0,IPCEI 평가보고서(2026-04) Gestopt; IEA 전력원 미상이나 Clean Hydrogen Observatory NL30: 인근 해상풍력 연계,A,A,A
+50,"Herne Bay, Kent",GBR,Cancelled,1,0,1,1.0,1.0,0.33,1.0,0.55,0.67,0.0,0.0,50,1,A,0,켄트주의회 GPF 대출 보고(2024): 재생전력 공급 문제로 추진 불가,B,A,B
+51,Flotta Hydrogen Hub,GBR,On hold,1,1,0,0.0,0.0,0.0,0.0,0.0,0.0,0.4,0.4,51,1,B,0,"오크니 의회 해상에너지 개발전략(2025-06): 2024 보류, 수요처 불확실",B,B,B
+52,Salamander,GBR,Cancelled,0,0,0,0.33,0.55,0.33,1.0,0.0,0.0,0.0,0.0,52,1,A,0,해상 EIA(2024-04): 수소 생산 옵션 철회(수요 불확실·기술 위험) → 전력공급 전환,B,B,B
+53,OX2 Neptunus Hub,SWE,Cancelled,0,0,0,0.0,0.55,0.33,0.0,0.0,0.0,0.0,0.0,53,1,A,0,스웨덴 정부 2024-11-04 허가 거부(국방 사유),C,B,B
+54,Power2X Parnu facility,EST,On hold,1,1,1,0.0,1.0,1.0,0.0,0.0,0.0,0.4,0.4,54,1,B,0,사업자 2025-07 중단 통보(ERR 보도),B,C,B
+55,RVO offshore hydrogen demo 1,NLD,On hold,0,0,0,0.0,0.55,0.33,1.0,1.0,1.0,0.4,0.4,55,1,C,2,"강건성 검정 전용: 정부 입찰 구상(사업자 미정), 2025-09 준비 중단",C,A,B
+56,RVO offshore hydrogen demo 2,NLD,On hold,0,0,0,0.0,0.55,0.33,0.33,1.0,1.0,0.4,0.4,56,1,C,2,강건성 검정 전용: 위와 같음,C,A,B
+57,Nordsee Two electrolyser,DEU,Cancelled,0,0,0,0.0,0.55,0.33,1.0,1.0,0.67,0.0,0.0,57,1,B,3,검토자 인용 문서(CINEA 워크숍 2025-05-07) 확인 전 보류: 혁신기금은 풍력단지 전체 지원,C,B,B
