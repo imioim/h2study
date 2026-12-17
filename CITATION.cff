@@ -6,7 +6,7 @@ authors:
   - family-names: "Im"
     given-names: "Junghyuk"
     affiliation: "Department of Science and Technology Policy, Graduate School, Ajou University"
-version: "1.1.0"
+version: "1.2.0"
 date-released: "2026-12-17"
 url: "https://imioim.github.io/h2study/"
 repository-code: "https://github.com/imioim/h2study"
@@ -23,8 +23,8 @@ abstract: >-
   Fuzzy-set qualitative comparative analysis of 38 European projects in the IEA
   Hydrogen Production Projects Database (June 2026) that couple electrolysis to dedicated
   offshore wind. The parsimonious solution for commercial-scale realization is the
-  conjunction of secured offtake, small scale and public support (consistency 0.766,
-  coverage 0.444); non-realization is explained by large scale without public support and
+  conjunction of secured offtake, small scale and public support (consistency 0.777,
+  coverage 0.456); non-realization is explained by large scale without public support and
   by grid connection without offtake. None of Korea's 16 renewable-powered electrolysis
   projects follows the European commercial path. The repository holds the Korean preprint
   (v4.1), the supplement S1-S5, coding tables, fsQCA input, R script, full output and

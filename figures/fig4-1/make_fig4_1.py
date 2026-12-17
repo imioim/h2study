@@ -8,7 +8,7 @@ usage: python make_fig4_1.py [--lang ko|en|both]
 
 Method
 1. x = min(OFFTAKE, SMALL, SUPPORT) membership, y = OUT membership; the diagonal is the sufficiency line.
-2. Cases are grouped by status: Operational / FID-Construction (commercial-scale realised), DEMO,
+2. Cases are grouped by status: Operational / FID-Construction (operational or committed), DEMO,
    Dormant / On hold, Cancelled.
 3. Cases sharing one coordinate are drawn as one marker whose size grows with the count (count printed
    beside it); the two groups that share (0, 0.4) are offset sideways by 0.03.
@@ -35,11 +35,11 @@ STY = {"commercial": dict(marker="o", color="#257de0", mfc="#257de0", z=4),
 ORDER = ["commercial", "demo", "dormant", "cancelled"]
 TXT = {"ko": dict(xl="핵심 조합(수요처 확보·소규모·공적 지원) 소속값", yl="성립(OUT) 소속값",
                   st="일관성 {:.3f}, 피복도 {:.3f}",
-                  lab={"commercial": "상업 규모 성립 ({})", "demo": "실증 ({})",
+                  lab={"commercial": "가동·투자 결정 ({})", "demo": "실증 ({})",
                        "dormant": "휴면·보류 ({})", "cancelled": "철회 ({})"}),
        "en": dict(xl="Membership in OFFTAKE·SMALL·SUPPORT", yl="Membership in outcome (OUT)",
                   st="consistency {:.3f}\ncoverage {:.3f}",
-                  lab={"commercial": "Commercial scale ({})", "demo": "Demonstration ({})",
+                  lab={"commercial": "Operational or committed ({})", "demo": "Demonstration ({})",
                        "dormant": "Dormant/on hold ({})", "cancelled": "Cancelled ({})"})}
 
 

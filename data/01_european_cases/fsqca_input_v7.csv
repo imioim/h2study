@@ -34,8 +34,8 @@
 33,Cerulean Winds - North Sea,GBR,Cancelled,0,0,0,0.0,0.55,0.0,0.0,0.0,0.0,33,1,C,0,전력공급 전환
 34,"Gigastack-Hornsea 2, phase II",GBR,Cancelled,1,1,1,1.0,1.0,0.33,0.45,0.0,0.0,GIGASTACK,0,A,0,"3,6"
 35,Dogger Bank Green Hydrogen,GBR,Cancelled,1,0,0,0.0,0.55,1.0,0.0,0.0,0.0,35,1,C,0,전력공급 전환
-36,Yara Sluiskil (Deltaurus 2) - Haddock,NLD,Dormant,1,1,1,1.0,1.0,0.67,0.45,0.3,0.3,36,1,C,0,무발표(휴면)
-37,North Sea Wind Power Hub,NLD,Dormant,0,0,0,0.0,0.55,0.0,0.0,0.3,0.3,37,1,C,0,무발표(휴면)
+36,Yara Sluiskil (Deltaurus 2) - Haddock,NLD,On hold,1,1,1,1.0,1.0,0.67,0.45,0.4,0.4,36,1,C,0,사업자 보류 발표(포트폴리오 조정)
+37,North Sea Wind Power Hub,NLD,Cancelled,0,0,0,0.0,0.55,0.0,0.0,0.0,0.0,37,1,C,0,파트너 취소 보고(IEA 비고)
 38,Solar PV Plant port of Sines,PRT,Cancelled,1,1,1,0.0,0.0,0.0,0.0,0.0,0.0,38,1,A,0,2
 39,"Dylan, phase 2",GBR,Dormant,0,0,0,0.0,0.55,0.33,0.0,0.3,0.3,39,1,C,0,무발표(휴면)
 40,EI-H2 - Aghada (phase 2),IRL,Dormant,1,1,1,0.33,1.0,0.0,0.0,0.3,0.3,AGHADA,1,C,0,무발표

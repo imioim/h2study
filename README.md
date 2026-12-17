@@ -20,8 +20,8 @@ companion papers (site/cost analysis, EU–Korea legal comparison) remain there.
 | `data/00_source/IEA_Hydrogen_Production_Projects_Database_2026-06.xlsx` | IEA Hydrogen Production Projects Database, June 2026 edition (CC BY 4.0, unchanged) | §1.1, §2.3, §3.1 |
 | `data/00_source/summarize_electrolysis.py`, `electrolysis_summary_2026-06.csv` | Global electrolysis counts cited in §1.1 (projects, operational capacity, ≥100 MW, offshore-wind-dedicated) and the list of operational projects ≥100 MW; technology filter = all electrolysis labels, confidential-source aggregate rows excluded | §1.1 (footnote 2) |
 | `data/01_european_cases/european_cases_coding_v6.xlsx` | Coding table of the 47 candidate cases (38 analysed + 9 excluded; the two Måde phases are excluded because the electrolyser draws on onshore test turbines) with the evidence for every membership score; sheet 코딩표 | §3.1–3.2, Supplement S3 |
-| `data/01_european_cases/fsqca_input_v7.csv` | fsQCA input (38 main cases + 9 robustness cases; `exclude_candidate` = 1 marks the excluded). `OUT` follows IEA status (operational 1, FID/construction 0.9, DEMO or on hold 0.4, dormant 0.3, cancelled 0); `OUT_v6` = earlier coding (demo = 0.6); `project_group`/`phase_keep` for the phase-collapsed robustness run | §3.2, §4 |
-| `data/01_european_cases/fsqca_run_v7.R` | R script: necessity tests, truth table, conservative/parsimonious/intermediate solutions, negated outcome, all robustness runs (a)–(q), XY-plot data | §4, Supplement S4 |
+| `data/01_european_cases/fsqca_input_v7.csv` | fsQCA input (38 main cases + 9 robustness cases; `exclude_candidate` = 1 marks the excluded). `OUT` follows IEA status checked against developer announcements (operational 1, FID/construction 0.9, DEMO or on hold 0.4, dormant 0.3, cancelled 0); `OUT_v6` = the same with DEMO 0.6; `OUT_v6` = earlier coding (demo = 0.6); `project_group`/`phase_keep` for the phase-collapsed robustness run | §3.2, §4 |
+| `data/01_european_cases/fsqca_run_v7.R` | R script: necessity tests, truth table, conservative/parsimonious/intermediate solutions, negated outcome, all robustness runs (a)–(s), XY-plot data | §4, Supplement S4 |
 | `data/01_european_cases/result_v7.txt` | Full R output (added after the run) | §4, Supplement S4 |
 | `data/02_population_78/europe78_features_v2.xlsx` | 89 European electrolysis projects ≥ 50 MW (22 realized, 67 not realized; file name kept from the 78-project version, rows 79–89 added 2026-12-16): features per project with sources; sheet 표2-1 집계 = Table 2 | §2.3, Supplement S2 |
 | `data/03_korea/korea_coding_tables_v4.xlsx` | 16 Korean renewable-electrolysis projects coded on the European scale (not used in fsQCA; comparison only) | §3.4, §5, Supplement S5 |
@@ -60,6 +60,10 @@ the Korean adaptation of the rules is in `korea_coding_tables_v4.xlsx` (sheet �
   conditions and membership scores unchanged.
 - 2026-12-16: baseline reduced to 38 cases (Måde I/II excluded as onshore-turbine supply); HOPE recoded to
   Belgium; the 50 MW population recounted to 89 projects; robustness runs (k)–(q) added. File names unchanged.
+- 2026-12-17: status of Yara Sluiskil (Deltaurus 2) corrected to on hold (0.4; shelved by Yara, 25 Oct 2024) and
+  North Sea Wind Power Hub restored to cancelled (0; partner-reported cancellation in the IEA database); runs (r)
+  database status for the two developer-based recodings and (s) Lingen phase 1 excluded added. Core combination
+  0.777/0.722/0.456.
 
 ## Licence
 

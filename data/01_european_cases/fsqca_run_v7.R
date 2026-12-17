@@ -1,6 +1,6 @@
 # fsQCA 실행 스크립트 v7 (2026-12-13; 2026-12-16 개정: Måde 1·2단계 제외로 본 분석 38건, HOPE 국가 BEL, 강건성 (l)~(q) 추가) — 투고 논문 (가)용
 # v6의 40건에서 Måde(European Energy 1·2단계, 육상 시험 터빈)를 제외한 38건·6개 조건. 결과 변수를 '상업 규모의 성립'으로 정의해
-# 실증 사업(status == DEMO) 3건의 OUT을 0.6 -> 0.4로 재보정했다(fsqca_input_v7.csv의 OUT; v6 값은 OUT_v6).
+# 실증 사업(status == DEMO) 3건의 OUT을 0.6 -> 0.4로 재보정했다(fsqca_input_v7.csv의 OUT; OUT_v6 = 실증 0.6으로 둔 값, 그 밖의 상태 점수는 OUT과 같음).
 # 본 분석과 강건성 점검을 한 스크립트에서 모두 실행하고 result_v7.txt에 기록한다.
 # 실행: fsqca_input_v7.csv가 있는 폴더에서  Rscript fsqca_run_v7.R
 # 설치(처음 한 번): install.packages("QCA")
@@ -138,6 +138,14 @@ d_pj$NOUT <- 1 - d_pj$OUT
 cat("\n(q) project-level merge N =", nrow(d_pj), "\n")
 run_out(d_pj, conds, 2, 0.75, "(q) project-level merge, summed capacity")
 run_nout(d_pj, conds, 2, 0.75, "(q) project-level merge, summed capacity")
+
+# (r) IEA 원본 상태 적용: 사업자 자료로 IEA와 다르게 코딩한 2건(Yara Sluiskil 보류 0.4, Offshore-to-X 휴면 0.3)을 IEA대로 취소(0) — 2026-12-17
+d_iea <- d; d_iea$OUT[d_iea$id %in% c(26, 36)] <- 0; d_iea$NOUT <- 1 - d_iea$OUT
+run_out(d_iea, conds, 2, 0.75, "(r) IEA status for two recoded cases"); run_nout(d_iea, conds, 2, 0.75, "(r) IEA status for two recoded cases")
+# (s) Lingen 1단계(IEA 전력 유형 Grid+Renewables) 제외, 37건 — 2026-12-17 추가
+d_nl1 <- subset(d, id != 18); d_nl1$NOUT <- 1 - d_nl1$OUT
+cat("\n(s) Lingen phase 1 excluded N =", nrow(d_nl1), "\n")
+run_out(d_nl1, conds, 2, 0.75, "(s) Lingen phase 1 excluded"); run_nout(d_nl1, conds, 2, 0.75, "(s) Lingen phase 1 excluded")
 
 # 4. 그림 4-1: 핵심 조합 소속값 대 결과 소속값 ------------------------------
 d$CORE <- pmin(d$OFFTAKE, d$SMALL, d$SUPPORT)
