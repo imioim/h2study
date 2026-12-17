@@ -17,8 +17,8 @@ companion papers (site/cost analysis, EU–Korea legal comparison) remain there.
 
 | Path | What it is | Used in |
 |---|---|---|
-| `paper/offshore_wind_electrolysis_fsQCA_ko_v4.1_2026-12.pdf` | Korean preprint, v4.1 (December 2026) | — |
-| `paper/supplement_S1-S5_ko_v4.1_2026-12.pdf` (`.docx`) | Supplementary material S1–S5 of the Korean preprint v4.1 (38 cases; to be aligned with release 2.0.0): Figure 1-1 tables, 89 European projects ≥50 MW, coding tables, full fsQCA output, 16 Korean projects | Supplement |
+| `paper/offshore_wind_electrolysis_fsQCA_ko_v5.0_2026-12.pdf` | Korean preprint, v5.0 (December 2026; 45 cases, release 2.0.0) | — |
+| `paper/supplement_S1-S6_ko_v5.0_2026-12.pdf` (`.docx`) | Supplementary material S1–S6 of the Korean edition v5.0 (45 cases, release 2.0.0): Figure 1-1 tables, 89 European projects ≥ 50 MW, coding of the 45 cases with the nine excluded records and the screening of 69 concept/feasibility records, full fsQCA output, Korean projects, necessity and path memberships | CC BY 4.0 |
 | `data/00_source/IEA_Hydrogen_Production_Projects_Database_2026-06.xlsx` | IEA Hydrogen Production Projects Database, June 2026 edition (CC BY 4.0, unchanged) | §1.1, §2.3, §3.1 |
 | `data/00_source/summarize_electrolysis.py`, `electrolysis_summary_2026-06.csv` | Global electrolysis counts cited in §1.1 (projects, operational capacity, ≥100 MW, offshore-wind-dedicated) and the list of operational projects ≥100 MW; technology filter = all electrolysis labels, confidential-source aggregate rows excluded | §1.1 (footnote 2) |
 | `data/01_european_cases/european_cases_coding_v7.xlsx` | Coding table of the 57 candidate records (45 analysed, 9 excluded from the population, 2 government demonstration concepts kept for robustness only, 1 awaiting source confirmation) with the evidence, the correction history (column 코딩 비고, dated) and per-condition evidence status (A/B/C) for every membership score; sheets 코딩표, 코딩 지침, fsQCA 설계, fsQCA 소속값 | §3.1–3.2, Supplement S3 |

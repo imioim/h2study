@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>유럽 해상풍력 연계 수전해 사업의 성립 조건과 한국 수소정책에의 함의 — 논문과 자료</title>
-<meta name="description" content="유럽 해상풍력 연계 수전해 사업 40건의 퍼지셋 질적비교분석(fsQCA)으로 사업의 성립 조건을 확인하고 한국 재생전력 수전해 사업 16건에 적용한 논문. 논문 전문, 보충자료, 코딩표·스크립트·결과 공개">
+<meta name="description" content="유럽 해상풍력 연계 수전해 사업 45건의 퍼지셋 질적비교분석(fsQCA)으로 사업의 성립 조건을 확인하고 한국 재생전력 수전해 사업 16건에 적용한 논문. 논문 전문, 보충자료, 코딩표·스크립트·결과 공개">
 <meta property="og:type" content="article">
-<meta property="og:title" content="유럽 해상풍력 연계 수전해 사업의 성립 조건과 한국 수소정책에의 함의 — 사례 40건의 fsQCA">
-<meta property="og:description" content="유럽 40건에서 상업 규모 성립을 설명한 조건은 수요처 확보와 공적 지원의 결합이었다. 한국 16건 가운데 유럽의 상업 경로에 속하는 사업은 없다. 논문 전문과 자료·코드 공개.">
+<meta property="og:title" content="유럽 해상풍력 연계 수전해 사업의 성립 조건과 한국 수소정책에의 함의 — 사례 45건의 fsQCA">
+<meta property="og:description" content="유럽 45건에서 성립의 충분조건이 되는 조합은 없었고, 중단은 수요처 부재를 포함한 두 경로로 설명됐다. 한국 16건 가운데 유럽에서 성립한 사업의 조건 구성을 갖춘 사업은 없다. 논문 전문과 자료·코드 공개.">
 <meta property="og:image" content="https://imioim.github.io/h2study/og-paper1-20261215.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -111,15 +111,15 @@ footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--muted);f
 
 <main class="wrap">
   <div class="hero">
-    <span class="badge">게재 전 공개 원고 · 국문 v4.1 · 2026년 12월</span>
+    <span class="badge">게재 전 공개 원고 · 국문 v5.0 · 2026년 12월</span>
     <h1>유럽 해상풍력 연계 수전해 사업의 성립 조건과 한국 수소정책에의 함의</h1>
-    <p class="sub">— 사례 40건의 퍼지셋 질적비교분석(fsQCA) —</p>
-    <p class="en-title">Conditions for the Realization of Offshore-Wind-Coupled Electrolysis Projects in Europe and Implications for Korea's Hydrogen Policy: An fsQCA of 40 Cases</p>
+    <p class="sub">— 사례 45건의 퍼지셋 질적비교분석(fsQCA) —</p>
+    <p class="en-title">Conditions for the Realization of Offshore-Wind-Coupled Electrolysis Projects in Europe and Implications for Korea's Hydrogen Policy: An fsQCA of 45 Cases</p>
     <div class="author"><img src="author.jpg" alt="임정혁" width="72" height="96"><p class="meta"><b>임정혁 (Junghyuk Im)</b> · 아주대학교 대학원 과학기술정책학과 박사과정 · <a href="mailto:imioim@naver.com">imioim@naver.com</a><br>
     분석 기준일: 유럽 사례 2026년 6월(IEA 데이터베이스 2026년 6월판), 한국 재생전력 수전해 사업 2026년 11월, 해상풍력 발전사업허가 2026년 10월</p></div>
     <div class="btns">
-      <a class="btn primary" href="https://github.com/imioim/h2study/blob/main/paper/offshore_wind_electrolysis_fsQCA_ko_v4.1_2026-12.pdf">논문 전문 PDF</a>
-      <a class="btn" href="https://github.com/imioim/h2study/blob/main/paper/supplement_S1-S5_ko_v4.1_2026-12.pdf">보충자료 S1~S5</a>
+      <a class="btn primary" href="https://github.com/imioim/h2study/blob/main/paper/offshore_wind_electrolysis_fsQCA_ko_v5.0_2026-12.pdf">논문 전문 PDF</a>
+      <a class="btn" href="https://github.com/imioim/h2study/blob/main/paper/supplement_S1-S6_ko_v5.0_2026-12.pdf">보충자료 S1~S6</a>
       <a class="btn" href="#data">분석 자료·코드</a>
       <a class="btn" href="https://github.com/imioim/h2study">저장소</a>
     </div>
@@ -128,9 +128,9 @@ footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--muted);f
   <section id="problem">
     <h2>문제 제기</h2>
     <p class="ab">국제에너지기구(IEA) 수소 생산 사업 데이터베이스(2026년 6월판)에 등재된 수전해 사업은 총 2,643건이며, 이 가운데 설비 용량이 기재된 사업은 2,181건이다. 전체 집계 기준 현재 가동 중인 사업은 357건이며, 용량이 명시된 345건의 합계 용량은 3,699MW, 중앙값은 1.25MW다. 전체 수전해 사업 중 100MW 이상인 930건 가운데 실제 가동 중인 사업은 8건에 그친다. 이 8건의 전력원은 전용 재생전원이 7건, 미기재가 1건이다. 수요처는 7건이 사업자 자체 암모니아 또는 메탄올 합성 설비나 정유 공정이고, 나머지 1건은 인접 가스복합 발전소의 혼소 연료로 활용하기 위한 수소 저장 목적이다. 한편 해상풍력 연계 사업 중 100MW 이상인 63건 가운데 가동 중인 사업은 없으며, 투자 결정 또는 건설 단계에 진입한 사업은 5건이다. 해상풍력 연계 1GW 이상 사업 20건 중에서는 건설 단계에 도달한 사례가 없다.</p>
-    <p class="ab">유럽의 해상풍력 연계 수전해 사업 47건 가운데 실체나 전력원을 확인할 수 없거나 해상풍력 연계가 아닌 7건을 제외한 40건은 2026년 6월 기준 성립(투자 결정·건설·가동) 16건, 중단(취소·휴면·보류) 24건으로 집계된다. 동일한 전력원과 기술을 적용하는 사업이 성립과 중단으로 나뉘므로, 이 사례들을 통해 사업 성립과 중단을 가르는 조건의 결합을 파악할 수 있다.</p>
+    <p class="ab">유럽의 해상풍력 연계 수전해 사업 47건 가운데 실체나 전력원을 확인할 수 없거나 해상풍력 연계가 아닌 9건을 제외한 38건에, 구상·타당성 조사 단계로 분류됐으나 2026년 6월 이전의 중단이 1차 자료로 확인된 7건을 더한 45건은 2026년 6월 기준 성립(투자 결정·건설·가동·실증) 14건, 중단(취소·휴면·보류) 31건으로 집계된다. 동일한 전력원과 기술을 적용하는 사업이 성립과 중단으로 나뉘므로, 이 사례들을 통해 사업 성립과 중단을 가르는 조건의 결합을 파악할 수 있다.</p>
     <p class="ab">한국의 해상풍력 발전사업허가는 2026년 10월 기준 106건, 36,132MW 규모다. 여기에는 취소·반납된 8건, 3,767MW가 포함된다. 현재 가동 중인 재생전력 수전해 설비는 4건, 총 13.4MW로 모두 실증 규모다. 해상풍력과 수전해를 결합한 사업은 울산시가 2021년 5월 협약으로 추진한 구상 2건(100MW 실증 구상과 1,200MW 구상)뿐이며, 모두 휴면 상태다. 해상풍력 허가 물량이 크고 재생전력 수전해가 실증 단계에 머물러 있는 상황에서, 해상풍력 연계 수전해 사업이 성립하는 조건을 규명하는 일은 한국 수소정책이 우선적으로 검토해야 할 과제다.</p>
-    <p class="ab">본 연구의 주된 질문은 해상풍력 연계 수전해 사업이 어떤 조건의 결합에서 성립하고 어떤 조건에서 중단되는가, 그리고 도출된 조건이 ‘생산지 중심 수소 경제’ 명제에 부합하는가다. 생산지 중심 수소 경제는 수소 정책의 기본 단위를 최종 소비지가 아니라 수소가 생산되거나 유입되는 생산지로 설정하고, 수요는 생산지에서 수소 배관으로 연결되는 물리적 범위 안에 자리해야 한다는 명제다. 기존 선행연구는 해상풍력 연계 수전해의 균등화 수소생산단가(LCOH)를 산정하는 데 집중했고, 유럽감사원과 국제기구의 집계는 사업 지연과 중단의 사유를 사업 건수와 용량 규모로 분류했다. 어떤 조건이 함께 충족될 때 사업이 성립하고 어떤 조건이 결여될 때 중단되는지를 개별 사업 단위로 검증한 연구는 아직 없다.</p>
+    <p class="ab">본 연구는 ‘생산지 중심 수소 경제’ 명제를 제안하고, 해상풍력 연계 수전해 사업이 어떤 조건의 결합에서 성립하고 어떤 조건에서 중단되는가, 그리고 도출된 조건이 이 명제에 부합하는가를 검토한다. 생산지 중심 수소 경제는 수소 정책의 기본 단위를 최종 소비지가 아니라 수소가 생산되거나 유입되는 생산지로 설정하고, 수요는 생산지에서 수소 배관으로 연결되는 물리적 범위 안에 자리해야 한다는 명제다. 기존 선행연구는 해상풍력 연계 수전해의 균등화 수소생산단가(LCOH)를 산정하는 데 집중했고, 유럽감사원과 국제기구의 집계는 사업 지연과 중단의 사유를 사업 건수와 용량 규모로 분류했다. 어떤 조건이 함께 충족될 때 사업이 성립하고 어떤 조건이 결여될 때 중단되는지를 개별 사업 단위로 검증한 연구는 아직 없다.</p>
   </section>
 
   <section id="method">
@@ -139,10 +139,10 @@ footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--muted);f
       <table>
         <thead><tr><th>단계</th><th>자료</th><th>방법</th></tr></thead>
         <tbody>
-          <tr><td>유럽 사례의 선정과 코딩</td><td>IEA 수소 생산 사업 데이터베이스 2026년 6월판에서 해상풍력을 전력원으로 하고 전력 유형이 재생 전용인 유럽 사업 47건을 뽑고, 사업 실체나 전력원을 확인할 수 없는 3건과 해상풍력 연계 수전해가 아닌 4건을 제외한 40건(독일 11, 네덜란드 10, 영국 5, 벨기에 4, 덴마크·아일랜드 각 3, 프랑스 2, 포르투갈·폴란드 각 1)</td><td>진행 상태는 데이터베이스 값이 아니라 사업자 발표 자료, 유럽연합 집행위원회와 각국 정부의 지원 공고, 규제기관 문서로 확인한 2026년 6월 기준 상태로 판정. 중단 사유는 유럽감사원 특별보고서 11/2024의 일곱 가지로 분류</td></tr>
-          <tr><td>조건 변수의 선정</td><td>유럽 50MW 이상 수전해 사업 78건(성립 22건, 불성립 56건)의 특징 비교(표 2-1)와 생산지 중심 명제의 네 기준(전력 출처, 지역 통합, 수요, 망 연동)</td><td>산업단지·항만 입지(PORT), 계통 접속(GRID), 전용 수요처 확보(OFFTAKE), 현지 수요(LOCAL), 소규모(SMALL), 공적 지원(SUPPORT)의 여섯 조건. 결과는 상업 규모 성립(가동 1, 투자 결정·건설 0.9, 실증 0.4, 보류 0.4, 휴면 0.3, 취소 0). 보정 기준은 표 3-1</td></tr>
-          <tr><td>퍼지셋 질적비교분석</td><td>40건의 조건·결과 소속값(fsqca_input_v7.csv)</td><td>필요조건 검정(일관성 0.9), 진리표(일관성 0.75, PRI 0.5, 행당 사례 2건 이상), 복잡해·절약해·중간해, 중단의 해. 일관성 기준, 행당 사례 수, 표본, 보정값, 조건 수를 바꾼 강건성 실행 (a)~(j). R의 QCA 패키지</td></tr>
-          <tr><td>한국 사업에의 적용</td><td>2026년 11월 기준 재생전력과 연결됐거나 연결을 계획한 한국 수전해 사업 16건(정부·공공기관 공고, 사업자 공시, IEA 데이터베이스)</td><td>유럽 40건과 같은 여섯 조건과 결과로 코딩하고 유럽의 성립 경로와 중단 경로에 대한 소속값을 계산. fsQCA 모형에는 넣지 않고 비교 집단으로만 다룸</td></tr>
+          <tr><td>유럽 사례의 선정과 코딩</td><td>IEA 수소 생산 사업 데이터베이스 2026년 6월판에서 해상풍력을 전력원으로 하는 유럽 사업 47건을 뽑아 9건을 제외하고(38건), 구상·타당성 조사 단계 69건 가운데 2026년 6월 30일 이전의 중단·보류·허가 불허가 1차 자료로 확인된 7건을 더한 45건(네덜란드 12, 독일 10, 영국 8, 벨기에 5, 아일랜드 3, 프랑스 2, 덴마크·포르투갈·폴란드·스웨덴·에스토니아 각 1)</td><td>진행 상태는 데이터베이스 값을 사업자 발표 자료, 유럽연합 집행위원회와 각국 정부의 지원 공고·평가, 규제기관 문서와 대조해 2026년 6월 기준으로 판정. 중단 사유는 유럽감사원 특별보고서 11/2024의 일곱 가지로 분류</td></tr>
+          <tr><td>조건 변수의 선정</td><td>유럽 50MW 이상 수전해 사업 89건(성립 22건, 불성립 67건)의 특징 비교(표 2-1)와 생산지 중심 명제의 네 기준(전력 출처, 지역 통합, 수요, 망 연동)</td><td>산업단지·항만 입지(PORT), 계통 접속(GRID), 전용 수요처 확보(OFFTAKE), 생산과 소비의 물리적 통합(INTEGRATION), 소규모(SMALL), 공적 지원(SUPPORT)의 여섯 조건. 결과는 상업 규모 성립(가동 1, 투자 결정·건설 0.9, 실증 0.4, 보류 0.4, 휴면 0.3, 취소 0). 보정 기준은 표 3-1</td></tr>
+          <tr><td>퍼지셋 질적비교분석</td><td>45건의 조건·결과 소속값(fsqca_input_v8.csv)</td><td>필요조건 검정(일관성 0.9), 진리표(일관성 0.75, PRI 0.5, 행당 사례 2건 이상), 복잡해·절약해·중간해, 중단의 해. 표본·조건 변경을 하나씩 적용한 단계별 분석과, 일관성 기준·행당 사례 수·표본·보정값·조건 수를 바꾼 강건성 실행. R의 QCA 패키지</td></tr>
+          <tr><td>한국 사업에의 적용</td><td>2026년 11월 기준 재생전력과 연결됐거나 연결을 계획한 한국 수전해 사업 16건(정부·공공기관 공고, 사업자 공시, IEA 데이터베이스)</td><td>유럽 45건과 같은 여섯 조건과 결과로 코딩하고 유럽에서 성립한 사업의 조건 구성과 중단 경로에 대한 소속값을 계산. fsQCA 모형에는 넣지 않고 비교 집단으로만 다룸</td></tr>
         </tbody>
       </table>
     </div>
@@ -154,14 +154,14 @@ footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--muted);f
     <div class="card">
       <ol class="toc">
         <li><b>서론</b> <span>— 유럽 수전해 사업의 추이와 해상풍력 연계의 위치, 연구 질문과 범위</span></li>
-        <li><b>선행연구와 명제</b> <span>— 수전해 입지와 경제성, 수소 사업의 지연과 중단 요인, 에너지·기반시설 사업의 질적비교분석을 검토하고, 생산지 중심 수소 경제 명제와 네 가지 충족 기준을 도출한다. 유럽의 50MW 이상 수전해 사업 78건을 성립 집단과 불성립 집단으로 나누어 특성을 비교하고 6가지 조건 변수와 3가지 예측을 설정한다.</span></li>
-        <li><b>데이터와 방법</b> <span>— 유럽 40개 사례의 선정 및 코딩 기준, 조건과 결과의 보정, fsQCA의 절차, 한국 16개 사례의 코딩 기준</span></li>
+        <li><b>선행연구와 명제</b> <span>— 수전해 입지와 경제성, 수소 사업의 지연과 중단 요인, 에너지·기반시설 사업의 질적비교분석을 검토하고, 생산지 중심 수소 경제 명제와 네 가지 충족 기준을 도출한다. 유럽의 50MW 이상 수전해 사업 89건을 성립 집단과 불성립 집단으로 나누어 특성을 비교하고 6가지 조건 변수와 3가지 예측을 설정한다.</span></li>
+        <li><b>데이터와 방법</b> <span>— 유럽 45개 사례의 선정 및 코딩 기준, 조건과 결과의 보정, fsQCA의 절차, 한국 16개 사례의 코딩 기준</span></li>
         <li><b>결과</b> <span>— 필요조건 분석, 진리표, 성립의 해, 중단의 해, 강건성 검정, 중단 사유와 전력 공급 전환, 세 가지 예측과의 대조</span></li>
         <li><b>유럽 경로를 적용한 한국 사업의 위치</b> <span>— 한국 재생전력 수전해 사업 16건의 경로 소속값, 울산 해상풍력 연계 수전해 구상의 조건 평가</span></li>
         <li><b>논의</b> <span>— 분석 결과와 명제의 부합, 한국 수소정책에의 함의</span></li>
         <li><b>결론과 한계</b></li>
       </ol>
-      <p class="note" style="margin:12px 0 0">보충자료 S1~S5: 그림 1-1 집계표, 유럽 78건의 특징과 근거, 유럽 40건의 코딩표와 보정 근거, fsQCA 출력 전체(result_v7.txt), 한국 16건의 코딩표와 근거. 분석에 사용한 코딩표, 입력 자료, 분석 코드는 이 저장소에 수록해, 다른 연구자가 조건 설정을 변경하거나 최신 자료를 반영해 생산지 중심 수소 경제 명제를 재검증할 수 있도록 구성했다.</p>
+      <p class="note" style="margin:12px 0 0">보충자료 S1~S6: 그림 1-1 집계표, 유럽 89건의 특징과 근거, 유럽 45건의 코딩표와 보정 근거 및 구상·타당성 조사 단계 69건의 선별 결과, fsQCA 출력 전체(result_v8.txt), 한국 16건의 코딩표와 근거, 필요조건 검정과 경로별 소속값. 분석에 사용한 코딩표, 입력 자료, 분석 코드는 이 저장소에 수록해, 다른 연구자가 조건 설정을 변경하거나 최신 자료를 반영해 생산지 중심 수소 경제 명제를 재검증할 수 있도록 구성했다.</p>
     </div>
   </section>
 
@@ -169,58 +169,57 @@ footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--muted);f
     <h2>핵심 결과</h2>
     <div class="card">
       <ul class="hl">
-        <li>유럽의 해상풍력 연계 수전해 사업 40건의 fsQCA 분석에서 성립의 핵심 조합은 <b>전용 수요처의 확보, 소규모, 공적 지원</b>이었고(일관성 0.792, 피복도 0.456), 중단의 해는 대규모이면서 공적 지원이 없는 경우와, 계통에 접속했으나 수요처가 없는 경우였다. 성립 사업의 상업 경로는 산업단지·항만 입지, 수요처 확보, 현지 수요, 소규모, 공적 지원의 결합이었고(일관성 0.812, 피복도 0.435), 상업 규모로 성립한 10건은 모두 수요처를 확보했다.</li>
-        <li>다만 수요처를 확보하고도 공적 지원 없이 중단된 사업이 5건 있어, 수요처 확보만으로는 성립하지 않았다. <b>성립과 중단을 결정한 조건은 단가가 아니라 수요처 확보와 공적 지원이었다.</b> 단가가 가장 낮은 배치인 해상 수전해를 택한 300MW 이상으로 발표된 구상 8건은 수요처 없이 설계됐거나(7건) 수요처가 전환 계획을 보류해(1건) 모두 중단된 상태로, 수전해의 위치는 지금까지의 사례에서 성립 조건으로 작용한 적이 없었다.</li>
-        <li>‘소규모’ 조건이 핵심 조합에 들어 있는 것은 분석 시점까지 200MW를 넘는 상업 사업이 성립한 예가 없었기 때문이며, 1GW 미만을 모두 소규모로 보거나 규모 조건을 빼고 분석하면 핵심 조합은 수요처 확보와 공적 지원 두 조건으로 줄어든다. 유럽 사례의 결과는 생산지 중심 명제와 부합하며, 소규모 조건은 자료 기간 때문에 생긴 조건이다.</li>
-        <li>생산지 중심 명제는 유럽에서 사업의 성립 조건으로 확인됐다. 재생 발전 설비 옆에서 수전해를 하고 그 수소를 같은 지역의 수요처가 계약으로 구매하는 사업이 성립했고, 수요처 없이 규모를 먼저 정한 사업은 중단됐으며, 전력의 판로가 생긴 사업은 수소 생산을 포기하고 전력 공급으로 전환했다.</li>
-        <li><b>한국의 재생전력 수전해 사업 16건 가운데 유럽의 상업 경로에 속하는 사업은 없었다.</b> 가동·건설 단계의 6건은 공적 자금으로 지은 소규모 설비로 유럽의 실증 사업과 같은 방식으로 성립했고, 100MW 이상의 구상 5건은 수요처와 공적 지원이 없는 유럽의 중단 경로에 있었으며, 해상풍력 연계 울산 2건은 항만 입지와 현지 수요를 갖추고도 수요처 계약과 공적 지원이 없었다.</li>
+        <li>유럽의 해상풍력 연계 수전해 사업 45건의 fsQCA 분석에서 <b>성립의 충분조건이 되는 조합은 도출되지 않았다.</b> 상업 규모로 성립한 10건은 산업단지·항만 입지, 계통 접속, 수요처 확보, 물리적 통합, 200MW 이하의 규모, 공적 지원을 모두 갖췄으나 같은 조건을 갖춘 3건이 중단됐다. 해상풍력 연계 수전해가 아직 실증 및 초기 상업 단계에 있기 때문일 수 있으며, 상업 규모 사업이 늘어나면 성립의 충분조건이 되는 조합이 도출될 수 있다.</li>
+        <li><b>중단의 해</b>는 계통에 접속했으나 수요처가 없는 경우와, 산업단지·항만 밖에 있으면서 수요처, 물리적 통합, 공적 지원이 모두 없는 경우였다(일관성 0.971, 피복도 0.456). 이 해는 일관성 기준을 높이거나 표본과 보정을 바꾼 대부분의 실행에서 유지됐다.</li>
+        <li>상업 규모로 성립한 10건은 모두 수요처를 확보했다. 다만 수요처를 확보하고도 중단된 사업이 8건 있고 그 가운데 4건은 공적 지원을 얻지 못했으며 4건은 지원이 배정된 뒤에 중단돼, 수요처 확보만으로는 성립하지 않았다. 단가가 가장 낮은 배치인 해상 수전해를 택한 구상 10건은 수요처 없이 설계됐거나(9건) 수요처가 전환 계획을 보류해(1건) 모두 중단된 상태다.</li>
+        <li>수요처와 계약하고 그 수요처와 배관으로 이어진 생산지 밖에서 성립한 사업이 없었으므로 유럽 사례의 결과는 생산지 중심 명제와 부합한다. 수요처 없이 규모를 먼저 정한 사업은 중단됐으며, 전력의 판로가 생긴 사업은 수소 생산을 포기하고 전력 공급으로 전환했다. 분석 시점까지 200MW를 넘는 상업 사업 단계가 성립한 예는 없었다.</li>
+        <li><b>한국의 재생전력 수전해 사업 16건 가운데 유럽에서 성립한 사업의 조건 구성을 갖춘 사업은 없었다.</b> 가동·건설 단계의 6건은 공적 자금으로 지은 소규모 설비로 유럽의 실증 사업과 같은 방식으로 성립했고, 11건은 유럽의 중단 경로에 있었으며, 해상풍력 연계 울산 2건은 항만 입지를 갖추고도 수요처 계약, 수요처와의 배관 연결, 공적 지원이 없었다.</li>
       </ul>
-      <p class="ab" style="margin:16px 0 0">수요처 계약을 지원의 요건으로 하거나 수요처의 구매를 지원 대상으로 하지 않는 한, 공적 자금으로 지은 설비는 수요처 없는 실증 설비로 남고 상업 사업으로 이어지지 않는다. 울산의 정유·석유화학 수요처가 수전해 수소의 구매 계약을 맺고 그 계약에 공적 지원이 결합되는 것이, 유럽 40건의 결과에서 도출되는 한국 해상풍력 연계 수전해의 첫째 조건이다.</p>
+      <p class="ab" style="margin:16px 0 0">수요처 계약을 지원의 요건으로 하거나 수요처의 구매를 지원 대상으로 하지 않는 한, 공적 자금으로 지은 설비는 수요처 없는 실증 설비로 남고 상업 사업으로 이어지지 않는다. 울산의 정유·석유화학 수요처가 수전해 수소의 구매 계약을 맺고, 양륙 지점에서 그 수요처까지 배관이 놓이고, 그 계약에 공적 지원이 결합되는 것이, 유럽 45건의 결과에서 도출되는 한국 해상풍력 연계 수전해의 첫째 조건이다.</p>
     </div>
   </section>
 
   <section id="fsqca">
     <h2>fsQCA 결과</h2>
-    <h3>표 1. 성립과 중단의 필요조건 검정(40건)</h3>
+    <h3>표 1. 성립과 중단의 필요조건 검정(45건)</h3>
     <div class="tbl">
       <table>
         <thead><tr><th>조건</th><th class="n">성립 일관성</th><th class="n">성립 피복도</th><th class="n">중단 일관성</th><th class="n">중단 피복도</th></tr></thead>
         <tbody>
-          <tr><td>LOCAL (현지 수요)</td><td class="n">0.845</td><td class="n">0.502</td><td class="n">0.749</td><td class="n">0.595</td></tr>
-          <tr><td>PORT (산단·항만 입지)</td><td class="n">0.807</td><td class="n">0.511</td><td class="n">0.576</td><td class="n">0.489</td></tr>
-          <tr><td>SMALL (소규모)</td><td class="n">0.801</td><td class="n">0.579</td><td class="n">0.536</td><td class="n">0.519</td></tr>
-          <tr><td>OFFTAKE (수요처 확보)</td><td class="n">0.785</td><td class="n">0.662</td><td class="n">0.367</td><td class="n">0.414</td></tr>
-          <tr><td>GRID (계통 접속)</td><td class="n">0.749</td><td class="n">0.512</td><td class="n">0.533</td><td class="n">0.488</td></tr>
-          <tr><td>SUPPORT (공적 지원)</td><td class="n">0.670</td><td class="n">0.718</td><td class="n">0.284</td><td class="n">0.408</td></tr>
-          <tr><td>~SUPPORT (지원 없음)</td><td class="n">0.447</td><td class="n">0.318</td><td class="n">0.803</td><td class="n">0.765</td></tr>
-          <tr><td>~OFFTAKE (수요처 없음)</td><td class="n">0.304</td><td class="n">0.264</td><td class="n">0.700</td><td class="n">0.814</td></tr>
-          <tr><td>~SMALL (대규모)</td><td class="n">0.335</td><td class="n">0.350</td><td class="n">0.566</td><td class="n">0.792</td></tr>
-          <tr><td>~LOCAL (수출)</td><td class="n">0.319</td><td class="n">0.487</td><td class="n">0.373</td><td class="n">0.763</td></tr>
-          <tr><td>~GRID (직결만)</td><td class="n">0.251</td><td class="n">0.287</td><td class="n">0.467</td><td class="n">0.713</td></tr>
-          <tr><td>~PORT (산단·항만 밖)</td><td class="n">0.193</td><td class="n">0.254</td><td class="n">0.424</td><td class="n">0.746</td></tr>
+          <tr><td>INTEGRATION (물리적 통합)</td><td class="n">0.817</td><td class="n">0.453</td><td class="n">0.582</td><td class="n">0.626</td></tr>
+          <tr><td>PORT (산단·항만 입지)</td><td class="n">0.804</td><td class="n">0.424</td><td class="n">0.562</td><td class="n">0.576</td></tr>
+          <tr><td>SMALL (소규모)</td><td class="n">0.745</td><td class="n">0.456</td><td class="n">0.526</td><td class="n">0.625</td></tr>
+          <tr><td>OFFTAKE (수요처 확보)</td><td class="n">0.727</td><td class="n">0.515</td><td class="n">0.405</td><td class="n">0.556</td></tr>
+          <tr><td>GRID (계통 접속)</td><td class="n">0.712</td><td class="n">0.404</td><td class="n">0.542</td><td class="n">0.596</td></tr>
+          <tr><td>SUPPORT (공적 지원)</td><td class="n">0.657</td><td class="n">0.560</td><td class="n">0.323</td><td class="n">0.535</td></tr>
+          <tr><td>~SUPPORT (지원 없음)</td><td class="n">0.454</td><td class="n">0.257</td><td class="n">0.734</td><td class="n">0.806</td></tr>
+          <tr><td>~OFFTAKE (수요처 없음)</td><td class="n">0.373</td><td class="n">0.244</td><td class="n">0.646</td><td class="n">0.822</td></tr>
+          <tr><td>~SMALL (대규모)</td><td class="n">0.388</td><td class="n">0.296</td><td class="n">0.542</td><td class="n">0.805</td></tr>
+          <tr><td>~INTEGRATION (통합 없음)</td><td class="n">0.324</td><td class="n">0.285</td><td class="n">0.491</td><td class="n">0.839</td></tr>
+          <tr><td>~GRID (직결만)</td><td class="n">0.288</td><td class="n">0.244</td><td class="n">0.458</td><td class="n">0.756</td></tr>
+          <tr><td>~PORT (산단·항만 밖)</td><td class="n">0.196</td><td class="n">0.188</td><td class="n">0.438</td><td class="n">0.812</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="note">일관성은 결과(성립 또는 중단)를 보인 사업 가운데 그 조건을 가진 비율, 피복도는 그 조건을 가진 사업 가운데 결과를 보인 비율. 중단은 결과의 부정(1−OUT). 필요조건 인정 기준은 일관성 0.9. ~는 조건의 부정. 자료: result_v7.txt(논문 표 4-1).</p>
+    <p class="note">일관성은 결과(성립 또는 중단)를 보인 사업 가운데 그 조건을 가진 비율, 피복도는 그 조건을 가진 사업 가운데 결과를 보인 비율. 중단은 결과의 부정(1−OUT). 필요조건 인정 기준은 일관성 0.9. ~는 조건의 부정. 자료: result_v8.txt(논문 표 4-1).</p>
 
-    <h3>표 2. 성립과 중단의 해(40건)</h3>
+    <h3>표 2. 성립과 중단의 해(45건)</h3>
     <div class="tbl">
       <table>
         <thead><tr><th>분석</th><th>경로</th><th class="n">일관성</th><th class="n">PRI</th><th class="n">피복도</th><th class="n">고유 피복도</th><th class="n">사례 수</th></tr></thead>
         <tbody>
-          <tr><td rowspan="3">성립·중간해</td><td>PORT·OFFTAKE·LOCAL·SMALL·SUPPORT(상업 경로)</td><td class="n">0.812</td><td class="n">0.772</td><td class="n">0.435</td><td class="n">0.416</td><td class="n">10</td></tr>
-          <tr><td>~GRID·LOCAL·SMALL·SUPPORT(실증 3건의 행)</td><td class="n">0.822</td><td class="n">0.500</td><td class="n">0.122</td><td class="n">0.102</td><td class="n">4</td></tr>
-          <tr><td>해 전체</td><td class="n">0.809</td><td class="n">0.743</td><td class="n">0.537</td><td class="n"></td><td class="n"></td></tr>
-          <tr><td rowspan="2">성립·절약해</td><td>OFFTAKE·SMALL·SUPPORT(핵심 조합)</td><td class="n">0.792</td><td class="n">0.751</td><td class="n">0.456</td><td class="n">0.437</td><td class="n">10</td></tr>
-          <tr><td>~GRID·SUPPORT(동치 모형 4개 중 하나)</td><td class="n">0.694</td><td class="n">0.321</td><td class="n">0.126</td><td class="n">0.106</td><td class="n">4</td></tr>
-          <tr><td>성립·복잡해</td><td>해 전체</td><td class="n">0.813</td><td class="n">0.756</td><td class="n">0.514</td><td class="n"></td><td class="n"></td></tr>
-          <tr><td rowspan="3">중단·중간해</td><td>~SMALL·~SUPPORT</td><td class="n">0.889</td><td class="n">0.852</td><td class="n">0.527</td><td class="n">0.361</td><td class="n">15</td></tr>
-          <tr><td>GRID·~OFFTAKE</td><td class="n">1.000</td><td class="n">1.000</td><td class="n">0.278</td><td class="n">0.112</td><td class="n">9</td></tr>
-          <tr><td>해 전체</td><td class="n">0.907</td><td class="n">0.879</td><td class="n">0.639</td><td class="n"></td><td class="n"></td></tr>
+          <tr><td rowspan="3">성립의 해</td><td>복잡해: ~PORT·~GRID·~OFFTAKE·INTEGRATION·SMALL·SUPPORT(행 8)</td><td class="n">0.915</td><td class="n">0.750</td><td class="n">0.105</td><td class="n">–</td><td class="n">2</td></tr>
+          <tr><td>중간해: ~GRID·INTEGRATION·SMALL·SUPPORT(실증 3건의 행)</td><td class="n">0.870</td><td class="n">0.600</td><td class="n">0.131</td><td class="n">–</td><td class="n">3</td></tr>
+          <tr><td>절약해: ~GRID·SUPPORT(동치 모형 4개 중 하나)</td><td class="n">0.694</td><td class="n">0.321</td><td class="n">0.141</td><td class="n">–</td><td class="n">3</td></tr>
+          <tr><td rowspan="2">조합의 직접 검정</td><td>PORT·GRID·OFFTAKE·INTEGRATION·SMALL·SUPPORT(여섯 조건 모두)</td><td class="n">0.644</td><td class="n">0.600</td><td class="n">0.382</td><td class="n">–</td><td class="n">9</td></tr>
+          <tr><td>OFFTAKE·SMALL·SUPPORT</td><td class="n">0.589</td><td class="n">0.532</td><td class="n">0.418</td><td class="n">–</td><td class="n">12</td></tr>
+          <tr><td rowspan="3">중단·중간해</td><td>GRID·~OFFTAKE</td><td class="n">0.946</td><td class="n">0.934</td><td class="n">0.234</td><td class="n">0.219</td><td class="n">10</td></tr>
+          <tr><td>~PORT·~OFFTAKE·~INTEGRATION·~SUPPORT</td><td class="n">1.000</td><td class="n">1.000</td><td class="n">0.237</td><td class="n">0.222</td><td class="n">10</td></tr>
+          <tr><td>해 전체</td><td class="n">0.971</td><td class="n">0.965</td><td class="n">0.456</td><td class="n"></td><td class="n"></td></tr>
         </tbody>
       </table>
     </div>
-    <p class="note">사례 수는 경로 소속값이 0.5를 넘는 사업의 수. 성립 중간해의 첫째 경로는 PORT 대신 GRID를, 둘째 경로는 ~GRID 대신 ~PORT를 넣은 동치 모형이 있다(중간해 전체 0.774/0.709/0.514). 중단 둘째 경로는 GRID 대신 PORT를 넣은 동치 모형이 있다(0.954/0.940/0.334). 중단의 절약해는 중간해와 같다. 자료: result_v7.txt(논문 표 4-3, 표 4-4).</p>
+    <p class="note">사례 수는 경로 소속값이 0.5를 넘는 사업의 수. 성립의 기준(일관성 0.75, PRI 0.5)을 넘는 행은 실증 사업의 행 8뿐이고, 수요처 확보를 포함한 행 가운데 기준을 넘는 것은 없다(행 64 0.644, 행 60 0.697, 행 62 0.489). 직접 검정은 해당 조합의 소속값을 45건 전체에서 계산한 값이다. 중단의 절약해는 GRID·~OFFTAKE + ~PORT·~INTEGRATION(0.966/0.959/0.523). 자료: result_v8.txt(논문 표 4-3, 표 4-4).</p>
     <p class="scrollhint">표가 화면보다 넓으면 좌우로 밀어 보십시오.</p>
 
     <h3>표 3. 예측과 부합 기준별 판정</h3>
@@ -228,54 +227,54 @@ footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--muted);f
       <table>
         <thead><tr><th>2.4절의 예측·기준</th><th>결과</th><th>근거</th><th>판정</th></tr></thead>
         <tbody>
-          <tr><td>예측 1. 성립의 해에 수요처 확보, 중단의 해에 그 부정</td><td>핵심 조합 OFFTAKE·SMALL·SUPPORT; 중단 경로 GRID·~OFFTAKE. 상업 성립 10건 모두 수요처 확보, 중단 24건 중 19건 미확보</td><td>4.2절, 4.3절</td><td>일치(수요처 확보 5건의 중단은 공적 지원 부재로 설명)</td></tr>
-          <tr><td>예측 2. 규모는 수요처 확보와 함께 나타나고 단독으로 설명하지 않음</td><td>단독 필요조건 아님(일관성 0.801). 경계 1GW·규모 제외 시 핵심 조합은 OFFTAKE·SUPPORT</td><td>4.1절, 4.4절</td><td>일치(자료 기간의 단서)</td></tr>
-          <tr><td>예측 3. 수전해 위치는 성립 조건이 아님</td><td>해상 수전해 300MW 이상으로 발표된 구상 8건과 육상 GW급 5건 모두 수요처 없이 중단</td><td>4.5절</td><td>일치</td></tr>
-          <tr><td>부합 기준. 수요처 확보 없이 상업 규모로 성립한 조합의 유무</td><td>없음. 수요처 없이 성립한 실증 3건의 행은 PRI 0.500, 실증 제외 시 소멸</td><td>4.2절, 4.4절</td><td>부합</td></tr>
+          <tr><td>예측 1. 성립의 해에 수요처 확보, 중단의 해에 그 부정</td><td>성립의 해에 OFFTAKE를 포함한 행 없음(행 64 0.644). 중단 경로 GRID·~OFFTAKE와 ~PORT·~OFFTAKE·~INTEGRATION·~SUPPORT. 상업 성립 10건 모두 수요처 확보, 중단 31건 중 23건 미확보</td><td>4.2절, 4.3절</td><td>중단 쪽만 일치(수요처 확보 8건의 중단: 4건은 지원 부재, 4건은 지원 배정 뒤 중단)</td></tr>
+          <tr><td>예측 2. 규모는 수요처 확보와 함께 나타나고 단독으로 설명하지 않음</td><td>단독 필요조건 아님(일관성 0.745). 어느 해에도 나타나지 않고, 규모 제외 시 중단의 해 불변</td><td>4.1절, 4.4절</td><td>일치(자료 기간의 단서)</td></tr>
+          <tr><td>예측 3. 수전해 위치는 성립 조건이 아님</td><td>해상 수전해 구상 10건과 육상 GW급 7건 모두 중단. 일곱째 조건으로 넣으면 중단의 둘째 경로에만 들어감</td><td>4.4절, 4.5절</td><td>조건으로는 검정 불가, 사례 분포는 일치</td></tr>
+          <tr><td>부합 기준. 수요처 확보 없이 상업 규모로 성립한 조합의 유무</td><td>없음. 수요처 없이 성립한 행 8은 실증 제외 시 소멸</td><td>4.2절, 4.4절</td><td>부합(네 기준을 충족한 IPCEI 선정 3건의 중단은 명제에 없던 사실)</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="note">논문 표 4-6. 강건성 검정 19개 실행의 결과는 논문 표 4-5와 보충자료 S4에 있다.</p>
+    <p class="note">논문 표 4-6. 단계별 분석과 강건성 검정 36개 실행의 결과는 논문 표 4-5와 보충자료 S4에 있다.</p>
   </section>
 
   <section id="korea">
     <h2>유럽 경로를 적용한 한국 사업의 위치</h2>
-    <p class="ab">한국 16건 가운데 유럽의 상업 경로(PORT·OFFTAKE·LOCAL·SMALL·SUPPORT)에 속하는 사업, 곧 다섯 조건의 소속값이 모두 0.5를 넘는 사업은 없다. 어느 사업이든 항만 입지나 수요처 확보 가운데 하나 이상이 0.5 아래여서 경로 소속값은 모두 0이다. 핵심 조합(OFFTAKE·SMALL·SUPPORT)에서도 0.5를 넘는 사업은 동복·북촌 실증 1건이다. 반면 중단 경로에는 12건이 속한다.</p>
+    <p class="ab">한국 16건 가운데 유럽에서 성립한 사업의 조건 구성(PORT·GRID·OFFTAKE·INTEGRATION·SMALL·SUPPORT)을 갖춘 사업, 곧 여섯 조건의 소속값이 모두 0.5를 넘는 사업은 없다. 어느 사업이든 항만 입지나 수요처 확보 가운데 하나 이상이 0.5 아래여서 소속값은 모두 0이다. 반면 중단 경로에는 11건이 속한다. 계통에 접속했으면서 수요처가 없는 첫째 경로에 9건, 산업단지·항만 밖에서 수요처·물리적 통합·공적 지원이 없는 둘째 경로에 4건이 속하며, 이 가운데 2건은 두 경로에 모두 속한다.</p>
     <div class="tbl">
       <table>
-        <thead><tr><th>사업</th><th class="n">PORT</th><th class="n">GRID</th><th class="n">OFFTAKE</th><th class="n">LOCAL</th><th class="n">SMALL</th><th class="n">SUPPORT</th><th class="n">성립</th><th class="n">상업 경로</th><th class="n">핵심 조합</th><th class="n">중단 1</th><th class="n">중단 2</th></tr></thead>
+        <thead><tr><th>사업</th><th class="n">PORT</th><th class="n">GRID</th><th class="n">OFFTAKE</th><th class="n">INTEGRATION</th><th class="n">SMALL</th><th class="n">SUPPORT</th><th class="n">성립</th><th class="n">성립 구성</th><th class="n">중단 1</th><th class="n">중단 2</th><th class="n">중단 해</th></tr></thead>
         <tbody>
-          <tr><td>행원 그린수소</td><td class="n">0</td><td class="n">1</td><td class="n">0.33</td><td class="n">0.55</td><td class="n">1</td><td class="n">0.55</td><td class="n">1.0</td><td class="n">0</td><td class="n">0.33</td><td class="n">0</td><td class="n">0.67</td></tr>
-          <tr><td>김천 그린수소</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td class="n">0.55</td><td class="n">1</td><td class="n">0.55</td><td class="n">1.0</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td class="n">0</td></tr>
-          <tr><td>창원 그린에너지센터</td><td class="n">0</td><td class="n">1</td><td class="n">0</td><td class="n">1</td><td class="n">1</td><td class="n">0.55</td><td class="n">0.4</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td class="n">1.00</td></tr>
-          <tr><td>부안 수소 생산기지</td><td class="n">0</td><td class="n">1</td><td class="n">0.33</td><td class="n">1</td><td class="n">1</td><td class="n">0.55</td><td class="n">0.9</td><td class="n">0</td><td class="n">0.33</td><td class="n">0</td><td class="n">0.67</td></tr>
-          <tr><td>평창 수소 생산기지</td><td class="n">0</td><td class="n">1</td><td class="n">0.33</td><td class="n">0.55</td><td class="n">1</td><td class="n">0.55</td><td class="n">0.9</td><td class="n">0</td><td class="n">0.33</td><td class="n">0</td><td class="n">0.67</td></tr>
-          <tr><td>동해 수소 생산기지</td><td class="n">1</td><td class="n">1</td><td class="n">0</td><td class="n">1</td><td class="n">1</td><td class="n">0.55</td><td class="n">0.9</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td class="n">1.00</td></tr>
-          <tr><td>보령 수소 생산기지</td><td class="n">0</td><td class="n">1</td><td class="n">0.33</td><td class="n">0.55</td><td class="n">1</td><td class="n">0.55</td><td class="n">0.9</td><td class="n">0</td><td class="n">0.33</td><td class="n">0</td><td class="n">0.67</td></tr>
-          <tr><td>동복·북촌 실증</td><td class="n">0</td><td class="n">1</td><td class="n">1</td><td class="n">0.55</td><td class="n">1</td><td class="n">0.55</td><td class="n">0.4</td><td class="n">0</td><td class="n">0.55</td><td class="n">0</td><td class="n">0</td></tr>
-          <tr><td>제주 30MW 청정수소 실증</td><td class="n">0</td><td class="n">1</td><td class="n">0</td><td class="n">1</td><td class="n">1</td><td class="n">0.55</td><td class="n">0.4</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td class="n">1.00</td></tr>
-          <tr><td>새만금 태양광-수소-발전(남동발전)</td><td class="n">0</td><td class="n">0</td><td class="n">0.33</td><td class="n">1</td><td class="n">0.33</td><td class="n">0</td><td class="n">0.4</td><td class="n">0</td><td class="n">0</td><td class="n">0.67</td><td class="n">0</td></tr>
-          <tr><td>새만금 그린수소(현대차)</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td class="n">0.55</td><td class="n">0.33</td><td class="n">0</td><td class="n">0.4</td><td class="n">0</td><td class="n">0</td><td class="n">0.67</td><td class="n">0</td></tr>
-          <tr><td>새만금 100MW(2019 클러스터 과제)</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td class="n">0.55</td><td class="n">0.67</td><td class="n">0.45</td><td class="n">0.3</td><td class="n">0</td><td class="n">0</td><td class="n">0.33</td><td class="n">0</td></tr>
-          <tr><td>가스공사 행원 PEM</td><td class="n">0</td><td class="n">1</td><td class="n">0</td><td class="n">0.55</td><td class="n">1</td><td class="n">0</td><td class="n">0.4</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td class="n">1.00</td></tr>
-          <tr><td>제주 AEM 실증</td><td class="n">0</td><td class="n">1</td><td class="n">0</td><td class="n">0.55</td><td class="n">1</td><td class="n">0</td><td class="n">0.4</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td class="n">1.00</td></tr>
-          <tr><td>울산 동해1 연계 수소</td><td class="n">1</td><td class="n">0</td><td class="n">0</td><td class="n">0.55</td><td class="n">0.67</td><td class="n">0</td><td class="n">0.3</td><td class="n">0</td><td class="n">0</td><td class="n">0.33</td><td class="n">0</td></tr>
-          <tr><td>울산 HHI East Sea</td><td class="n">1</td><td class="n">0</td><td class="n">0</td><td class="n">0.55</td><td class="n">0</td><td class="n">0</td><td class="n">0.3</td><td class="n">0</td><td class="n">0</td><td class="n">1.00</td><td class="n">0</td></tr>
+          <tr><td>행원 그린수소</td><td class="n">0</td><td class="n">1</td><td class="n">0.33</td><td class="n">0.33</td><td class="n">1</td><td class="n">0.55</td><td class="n">1.0</td><td class="n">0</td><td class="n">0.67</td><td class="n">0.45</td><td class="n">0.67</td></tr>
+          <tr><td>김천 그린수소</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td class="n">0.33</td><td class="n">1</td><td class="n">0.55</td><td class="n">1.0</td><td class="n">0</td><td class="n">0</td><td class="n">0.45</td><td class="n">0.45</td></tr>
+          <tr><td>창원 그린에너지센터</td><td class="n">0</td><td class="n">1</td><td class="n">0</td><td class="n">1</td><td class="n">1</td><td class="n">0.55</td><td class="n">0.4</td><td class="n">0</td><td class="n">1.00</td><td class="n">0</td><td class="n">1.00</td></tr>
+          <tr><td>부안 수소 생산기지</td><td class="n">0</td><td class="n">1</td><td class="n">0.33</td><td class="n">1</td><td class="n">1</td><td class="n">0.55</td><td class="n">0.9</td><td class="n">0</td><td class="n">0.67</td><td class="n">0</td><td class="n">0.67</td></tr>
+          <tr><td>평창 수소 생산기지</td><td class="n">0</td><td class="n">1</td><td class="n">0.33</td><td class="n">0.33</td><td class="n">1</td><td class="n">0.55</td><td class="n">0.9</td><td class="n">0</td><td class="n">0.67</td><td class="n">0.45</td><td class="n">0.67</td></tr>
+          <tr><td>동해 수소 생산기지</td><td class="n">1</td><td class="n">1</td><td class="n">0</td><td class="n">1</td><td class="n">1</td><td class="n">0.55</td><td class="n">0.9</td><td class="n">0</td><td class="n">1.00</td><td class="n">0</td><td class="n">1.00</td></tr>
+          <tr><td>보령 수소 생산기지</td><td class="n">0</td><td class="n">1</td><td class="n">0.33</td><td class="n">0.33</td><td class="n">1</td><td class="n">0.55</td><td class="n">0.9</td><td class="n">0</td><td class="n">0.67</td><td class="n">0.45</td><td class="n">0.67</td></tr>
+          <tr><td>동복·북촌 실증</td><td class="n">0</td><td class="n">1</td><td class="n">1</td><td class="n">0.33</td><td class="n">1</td><td class="n">0.55</td><td class="n">0.4</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td class="n">0</td></tr>
+          <tr><td>제주 30MW 청정수소 실증</td><td class="n">0</td><td class="n">1</td><td class="n">0</td><td class="n">1</td><td class="n">1</td><td class="n">0.55</td><td class="n">0.4</td><td class="n">0</td><td class="n">1.00</td><td class="n">0</td><td class="n">1.00</td></tr>
+          <tr><td>새만금 태양광-수소-발전(남동발전)</td><td class="n">0</td><td class="n">0</td><td class="n">0.33</td><td class="n">1</td><td class="n">0.33</td><td class="n">0</td><td class="n">0.4</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td class="n">0</td></tr>
+          <tr><td>새만금 그린수소(현대차)</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td class="n">0.33</td><td class="n">0.33</td><td class="n">0</td><td class="n">0.4</td><td class="n">0</td><td class="n">0</td><td class="n">0.67</td><td class="n">0.67</td></tr>
+          <tr><td>새만금 100MW(2019 클러스터 과제)</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td class="n">0.33</td><td class="n">0.67</td><td class="n">0.45</td><td class="n">0.3</td><td class="n">0</td><td class="n">0</td><td class="n">0.55</td><td class="n">0.55</td></tr>
+          <tr><td>가스공사 행원 PEM</td><td class="n">0</td><td class="n">1</td><td class="n">0</td><td class="n">0.33</td><td class="n">1</td><td class="n">0</td><td class="n">0.4</td><td class="n">0</td><td class="n">1.00</td><td class="n">0.67</td><td class="n">1.00</td></tr>
+          <tr><td>제주 AEM 실증</td><td class="n">0</td><td class="n">1</td><td class="n">0</td><td class="n">0.33</td><td class="n">1</td><td class="n">0</td><td class="n">0.4</td><td class="n">0</td><td class="n">1.00</td><td class="n">0.67</td><td class="n">1.00</td></tr>
+          <tr><td>울산 동해1 연계 수소</td><td class="n">1</td><td class="n">0</td><td class="n">0</td><td class="n">0.33</td><td class="n">0.67</td><td class="n">0</td><td class="n">0.3</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td class="n">0</td></tr>
+          <tr><td>울산 HHI East Sea</td><td class="n">1</td><td class="n">0</td><td class="n">0</td><td class="n">0.33</td><td class="n">0</td><td class="n">0</td><td class="n">0.3</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td class="n">0</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="note">논문 표 5-1. 상업 경로 PORT·OFFTAKE·LOCAL·SMALL·SUPPORT, 핵심 조합 OFFTAKE·SMALL·SUPPORT, 중단 1 ~SMALL·~SUPPORT, 중단 2 GRID·~OFFTAKE. 경로 소속값은 조건 소속값의 최솟값(부정은 1−소속값). 자료: korea_coding_tables_v3.xlsx.</p>
+    <p class="note">논문 표 5-1. 성립 구성 PORT·GRID·OFFTAKE·INTEGRATION·SMALL·SUPPORT, 중단 1 GRID·~OFFTAKE, 중단 2 ~PORT·~OFFTAKE·~INTEGRATION·~SUPPORT, 중단 해는 중단 1과 중단 2 가운데 큰 값. INTEGRATION은 같은 부지 1, 트레일러 운송 0.33. 경로 소속값은 조건 소속값의 최솟값(부정은 1−소속값). 자료: korea_coding_tables_v5.xlsx.</p>
     <p class="scrollhint">표가 화면보다 넓으면 좌우로 밀어 보십시오.</p>
-    <p class="ab" style="margin-top:14px">울산은 한국에서 유럽 상업 경로의 입지 조건과 현지 수요를 모두 갖춘 유일한 지역이지만, 성립을 설명한 두 핵심 조건은 아직 어느 것도 갖춰져 있지 않다. 수전해 수소의 구매 계약을 맺은 수요처는 없고, 2024년과 2026년의 청정수소 입찰시장은 발전용 수소의 구매에 한정돼 있어 산업 원료용 수전해 수소에는 적용할 수 없으며, 수전해 직결형 사업을 받아 주는 해역 지정과 입찰에 해당하는 제도 행위도 없다.</p>
+    <p class="ab" style="margin-top:14px">울산은 한국에서 해상풍력과 항만 입지, 산업 수요가 한곳에 있는 유일한 지역이지만, 유럽에서 성립한 사업이 모두 갖췄던 수요처 계약과 공적 지원은 아직 어느 것도 갖춰져 있지 않다. 수전해 수소의 구매 계약을 맺은 수요처는 없고, 양륙 지점에서 수요처까지의 수소 배관도 없으며, 2024년과 2026년의 청정수소 입찰시장은 발전용 수소의 구매에 한정돼 있어 산업 원료용 수전해 수소에는 적용할 수 없고, 수전해 직결형 사업을 받아 주는 해역 지정과 입찰에 해당하는 제도 행위도 없다.</p>
   </section>
 
   <section id="abstract">
     <h2>초록</h2>
-    <p class="ab">본 연구의 주된 질문은 해상풍력 연계 수전해 사업이 어떤 조건의 결합에서 성립하고 어떤 조건에서 중단되는가, 그리고 도출된 조건이 '생산지 중심 수소 경제' 명제에 부합하는가다. 생산지 중심 수소 경제는 수소 정책의 기본 단위를 최종 소비지가 아니라 수소가 생산되거나 유입되는 생산지로 설정하고, 수요는 생산지에서 수소 배관으로 연결되는 물리적 범위 안에 자리해야 한다는 명제다. 유럽 사례는 IEA 수소 생산 사업 데이터베이스 2026년 6월판에서 추출했다. 분석 대상은 유럽에 있는 사업 가운데 해상풍력을 전력원으로 하고 전력 유형이 재생 전용인 사업 40건이며, 진행 상태는 가동 5건, 투자 결정·건설 8건, 실증 3건, 취소 12건, 휴면 11건, 보류 1건이다. 조건 변수는 산업단지·항만 입지, 계통 접속, 전용 수요처 확보, 현지 수요, 소규모, 공적 지원의 여섯 가지다. 퍼지셋 질적비교분석(fsQCA)에서 성립의 핵심 조합은 전용 수요처의 확보, 소규모, 공적 지원이었고(일관성 0.792, 피복도 0.456), 중단의 해는 대규모이면서 공적 지원이 없는 경우와, 계통에 접속했으나 수요처가 없는 경우였다. 상업 규모로 성립한 10건은 모두 수요처를 확보했다. 다만 수요처를 확보하고도 공적 지원 없이 중단된 사업이 5건 있어, 수요처 확보만으로는 성립하지 않았다. 단가가 가장 낮은 배치인 해상 수전해를 택한 300MW 이상으로 발표된 구상 8건은 수요처 없이 설계됐거나(7건) 전환 계획을 보류해(1건) 모두 중단된 상태로, 수전해의 위치는 지금까지의 사례에서 성립 조건으로 작용한 적이 없었다. 유럽 사례의 결과는 생산지 중심 명제와 부합하며, 소규모 조건은 자료 기간 때문에 생긴 조건이다. 한국의 재생전력 수전해 사업 16건 가운데 유럽의 상업 경로에 속하는 사업은 없었다. 가동·건설 단계의 6건은 공적 자금으로 지은 소규모 설비로 유럽의 실증 사업과 같은 방식으로 성립했고, 100MW 이상의 구상 5건은 수요처와 공적 지원이 없는 유럽의 중단 경로에 있었으며, 해상풍력 연계 울산 2건은 항만 입지와 현지 수요를 갖추고도 수요처 계약과 공적 지원이 없었다. 따라서 수요처 계약을 지원의 요건으로 하거나 수요처의 구매를 지원 대상으로 하지 않는 한, 공적 자금으로 구축한 설비는 수요처 없는 실증 설비로 남고 상업 사업으로 이어지지 않는다.</p>
+    <p class="ab">본 연구는 '생산지 중심 수소 경제' 명제를 제안하고, 해상풍력 연계 수전해 사업이 어떤 조건의 결합에서 성립하고 어떤 조건에서 중단되는가, 그리고 도출된 조건이 이 명제에 부합하는가를 검토한다. 생산지 중심 수소 경제는 수소 정책의 기본 단위를 최종 소비지가 아니라 수소가 생산되거나 유입되는 생산지로 설정하고, 수요는 생산지에서 수소 배관으로 연결되는 물리적 범위 안에 자리해야 한다는 명제다. 유럽 사례는 IEA 수소 생산 사업 데이터베이스 2026년 6월판에서 추출했다. 분석 대상은 유럽에 있는 사업 가운데 해상풍력을 전력원으로 하는 사업 45건이며, 구상·타당성 조사 단계로 분류됐으나 중단이 1차 자료로 확인된 7건을 포함한다. 진행 상태는 가동 3건, 투자 결정·건설 8건, 실증 3건, 취소 19건, 휴면 9건, 보류 3건이다. 조건 변수는 산업단지·항만 입지, 계통 접속, 전용 수요처 확보, 생산과 소비의 물리적 통합, 소규모, 공적 지원의 여섯 가지다. 퍼지셋 질적비교분석(fsQCA)에서 성립의 충분조건이 되는 조합은 도출되지 않았는데, 상업 규모로 성립한 10건이 여섯 조건을 모두 갖췄으나 같은 조건을 갖춘 사업 3건이 중단됐기 때문이다. 이는 해상풍력 연계 수전해가 아직 실증 및 초기 상업 단계에 있기 때문일 수 있으며, 상업 규모 사업이 늘어나면 성립의 충분조건이 되는 조합이 도출될 수 있다. 중단의 해는 계통에 접속했으나 수요처가 없는 경우와, 산업단지·항만 밖에 있으면서 수요처, 물리적 통합, 공적 지원이 모두 없는 경우였다(일관성 0.971, 피복도 0.456). 상업 규모로 성립한 10건은 모두 수요처를 확보했다. 다만 수요처를 확보하고도 중단된 사업이 8건 있고 그 가운데 4건은 공적 지원이 배정된 뒤에 중단돼, 수요처 확보와 공적 지원만으로는 성립하지 않았다. 단가가 가장 낮은 배치인 해상 수전해를 택한 구상 10건은 수요처 없이 설계됐거나(9건) 전환 계획을 보류해(1건) 모두 중단된 상태로, 수전해의 위치는 지금까지의 사례에서 성립 조건으로 작용한 적이 없었다. 수요처와 계약하고 그 수요처와 배관으로 이어진 생산지 밖에서 성립한 사업은 없었으므로 유럽 사례의 결과는 생산지 중심 명제와 부합하며, 200MW를 넘는 사업 단계가 성립한 사례는 자료 기간에 없었다. 한국의 재생전력 수전해 사업 16건 가운데 유럽에서 성립한 사업의 조건 구성을 갖춘 사업은 없었다. 가동·건설 단계의 6건은 공적 자금으로 지은 소규모 설비로 유럽의 실증 사업과 같은 방식으로 성립했고, 11건은 유럽의 중단 경로에 있었으며, 해상풍력 연계 울산 2건은 항만 입지를 갖추고도 수요처 계약, 수요처와의 배관 연결, 공적 지원이 없었다. 따라서 수요처 계약을 지원의 요건으로 하거나 수요처의 구매를 지원 대상으로 하지 않는 한, 공적 자금으로 구축한 설비는 수요처 없는 실증 설비로 남고 상업 사업으로 이어지지 않는다.</p>
     <p class="kw"><b>주제어</b> 생산지 중심 수소 경제, 그린수소, 해상풍력 연계 수전해, 퍼지셋 질적비교분석(fsQCA), 수요처 확보, 공적 지원, 한국 수소정책</p>
     <details>
       <summary>Abstract (English)</summary>
-      <p class="ab" lang="en" style="margin-top:10px">Offshore-wind-coupled electrolysis accounts for the largest planned electrolyser capacity of any single power source in Europe, yet worldwide no project above 100 MW has reached operation and none above 1 GW has entered construction. Prior studies have estimated the levelized cost of hydrogen for such configurations, but which combinations of conditions distinguish projects that reach investment decision from those that are cancelled or stalled has not been examined at the project level. This study applies fuzzy-set qualitative comparative analysis (fsQCA) to all 40 European projects in the IEA Hydrogen Production Projects Database (June 2026) that couple electrolysis to dedicated offshore wind and have passed the concept stage. Project status and six conditions—industrial or port site, grid connection, secured offtake, local demand, small scale, and public support—were coded from developer, regulatory, and funding documents and evaluated against a production-site-centered hydrogen economy proposition that places hydrogen demand within pipeline reach of the production site. The parsimonious solution for commercial-scale realization identifies the conjunction of secured offtake, small scale, and public support (consistency 0.792, coverage 0.456), while the intermediate solution adds industrial or port site and local demand (consistency 0.812, coverage 0.435). Non-realization is explained by large scale without public support and by grid connection without offtake (overall solution consistency 0.907, coverage 0.639). All ten commercially realized projects secured offtake, yet five projects with secured offtake and no public support also stalled or were abandoned, showing that neither condition suffices on its own. All eight large-scale concepts using offshore electrolysis—the lowest-cost configuration, announced at 300 MW to 1.5 GW—stalled without a buyer or with demand plans on hold, indicating that electrolyser siting did not distinguish project outcomes. The small-scale condition reflects the absence of commercially realized projects above 200 MW during the study period and drops out when the scale threshold is relaxed. Mapping Korea's 16 renewable-powered electrolysis projects onto the European pathways shows that none follows the European commercial path: the six operating or under-construction projects are publicly funded small-scale facilities akin to European demonstrations, while the five concepts of 100 MW or larger lack both offtake and support, including two offshore-wind-coupled concepts in Ulsan that combine port sites and nearby refinery and petrochemical demand. These findings indicate that Korean policy should condition public support on an offtake contract within the production site and size project capacity to match contracted demand rather than setting capacity ahead of it.</p>
+      <p class="ab" lang="en" style="margin-top:10px">Offshore-wind-coupled electrolysis accounts for the largest planned electrolyser capacity of any single power source in Europe, yet worldwide no project above 100 MW has reached operation and none above 1 GW has entered construction. Prior studies have estimated the levelized cost of hydrogen for such configurations, but which combinations of conditions distinguish projects that reach investment decision from those that are cancelled or stalled has not been examined at the project level. This study proposes the production-site-centered hydrogen economy, a proposition that places hydrogen demand within pipeline reach of the production site, and applies fuzzy-set qualitative comparative analysis (fsQCA) to 45 European projects in the IEA Hydrogen Production Projects Database (June 2026) that couple electrolysis to offshore wind, including seven concept- and feasibility-stage records whose termination is documented in primary sources. Project status and six conditions—industrial or port site, grid connection, secured offtake, physical integration of production and consumption, small scale, and public support—were coded from developer, regulatory, and funding documents and evaluated against the proposition. No configuration sufficient for commercial-scale realization was identified: the ten commercially realized projects met all six conditions, but three projects with the same configuration were stopped. This absence of a sufficient configuration may reflect the fact that offshore-wind-coupled electrolysis remains at the demonstration and early commercial stage; configurations sufficient for realization may emerge as commercial-scale deployment expands. Non-realization is explained by grid connection without offtake and by sites outside industrial zones or ports without offtake, physical integration, or public support (overall solution consistency 0.971, coverage 0.456). All ten commercially realized projects secured offtake, yet eight projects with secured offtake also stalled or were abandoned, four of them after public support had been awarded, showing that neither condition suffices on its own. All ten concepts using offshore electrolysis—the lowest-cost configuration—stalled without a buyer or with demand plans on hold, indicating that electrolyser siting did not distinguish project outcomes. No project was realized outside a production site with a contracted offtaker and a pipeline link to demand, which is consistent with the proposition, and no project phase above 200 MW was realized during the study period. Mapping Korea's 16 renewable-powered electrolysis projects onto the European pathways shows that none holds the configuration of the realized European projects: the six operating or under-construction projects are publicly funded small-scale facilities, eleven projects lie on a European non-realization pathway, and the two offshore-wind-coupled concepts in Ulsan have port sites but no offtake contract, no pipeline link to demand, and no public support. These findings indicate that Korean policy should condition public support on an offtake contract within the production site and size project capacity to match contracted demand rather than setting capacity ahead of it.</p>
       <p class="kw" lang="en"><b>Keywords</b> production-site-centered hydrogen economy; green hydrogen; offshore-wind-coupled electrolysis; fuzzy-set qualitative comparative analysis (fsQCA); offtake; public support; Korean hydrogen policy</p>
     </details>
   </section>
@@ -287,8 +286,8 @@ footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--muted);f
       <figcaption><b>그림 1-1 유럽 수전해 사업의 전원별 용량 추이.</b> (a) 가동 중 사업의 가동 연도별 신규 용량, (b) 투자 결정·건설 중 사업의 예정 가동 연도, (c) 계획 단계 사업의 예정 가동 연도. IEA 데이터베이스 2026년 6월판에서 유럽(EU 27개국과 영국·노르웨이·아이슬란드·스위스) 수전해 사업 1,413건을 저자가 집계. 전원 분류는 전용 재생전원 열을 따르고, 가동 연도가 없는 사업은 제외. 수치표는 보충자료 S1과 <a href="https://github.com/imioim/h2study/tree/main/figures/fig1-1">figures/fig1-1</a>.</figcaption>
     </figure>
     <figure>
-      <img class="fig" src="fig4-1_xyplot.png" alt="그림 4-1: 유럽 40건의 핵심 조합 소속값(가로)과 성립 소속값(세로). 대각선 위가 충분조건과 일치하는 사례" style="max-width:440px">
-      <figcaption><b>그림 4-1 핵심 조합과 성립 소속값(유럽 사례 40건).</b> 가로축은 세 조건(수요처 확보·소규모·공적 지원) 소속값의 최솟값, 세로축은 결과의 소속값이며 대각선 위의 사례가 충분조건과 일치한다. 같은 좌표의 사례는 표식의 크기와 숫자로 사례 수를 나타냈다. 일관성 0.792, 피복도 0.456. 상업 경로의 10건은 대각선 위쪽에, 수요처 없이 중단된 사업은 왼쪽 아래에, 수요처를 갖추고도 지원 없이 중단된 사업은 오른쪽 아래에 위치한다. 자료: <a href="https://github.com/imioim/h2study/tree/main/figures/fig4-1">figures/fig4-1</a>.</figcaption>
+      <img class="fig" src="fig4-1_xyplot.png" alt="그림 4-1: 유럽 45건의 중단의 해 소속값(가로)과 중단 소속값(세로). 대각선 위가 충분조건과 일치" loading="lazy">
+      <figcaption><b>그림 4-1 중단의 해와 중단 소속값(유럽 사례 45건).</b> 가로축은 중단의 해 두 경로(GRID·~OFFTAKE, ~PORT·~OFFTAKE·~INTEGRATION·~SUPPORT) 소속값 가운데 큰 값, 세로축은 중단의 소속값(1−결과 소속값)이며 대각선 위의 사례가 충분조건과 일치한다. 같은 좌표의 사례는 표식의 크기와 숫자로 사례 수를 나타냈다. 일관성 0.971, 피복도 0.456. 해에 속하는 20건은 대각선이나 그 위쪽에 있고, 성립한 11건과 중단됐으나 해에 속하지 않는 11건은 해의 소속값 0에 있다. 자료: figures/fig4-1.</figcaption>
     </figure>
   </section>
 
@@ -299,14 +298,14 @@ footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--muted);f
       <table>
         <thead><tr><th>본문</th><th>내용</th><th>파일</th></tr></thead>
         <tbody>
-          <tr><td>논문 전문</td><td>국문 v4.1(2026년 12월), 보충자료 S1~S5</td><td><a href="https://github.com/imioim/h2study/blob/main/paper/offshore_wind_electrolysis_fsQCA_ko_v4.1_2026-12.pdf">offshore_wind_electrolysis_fsQCA_ko_v4.1_2026-12.pdf</a>, <a href="https://github.com/imioim/h2study/blob/main/paper/supplement_S1-S5_ko_v4.1_2026-12.pdf">supplement_S1-S5_ko_v4.1_2026-12.pdf</a> (<a href="https://github.com/imioim/h2study/blob/main/paper/supplement_S1-S5_ko_v4.1_2026-12.docx">docx</a>)</td></tr>
+          <tr><td>논문 전문</td><td>국문 v5.0(2026년 12월), 보충자료 S1~S6</td><td><a href="https://github.com/imioim/h2study/blob/main/paper/offshore_wind_electrolysis_fsQCA_ko_v5.0_2026-12.pdf">offshore_wind_electrolysis_fsQCA_ko_v5.0_2026-12.pdf</a>, <a href="https://github.com/imioim/h2study/blob/main/paper/supplement_S1-S6_ko_v5.0_2026-12.pdf">supplement_S1-S6_ko_v5.0_2026-12.pdf</a> (<a href="https://github.com/imioim/h2study/blob/main/paper/supplement_S1-S6_ko_v5.0_2026-12.docx">docx</a>)</td></tr>
           <tr><td>1.1절, 각주 2</td><td>IEA 데이터베이스 원본과 세계 수전해 사업 집계표(2,643건, 가동 357건, 100MW 이상 930건, 해상풍력 연계 63건)</td><td><a href="https://github.com/imioim/h2study/blob/main/data/00_source/IEA_Hydrogen_Production_Projects_Database_2026-06.xlsx">IEA_Hydrogen_Production_Projects_Database_2026-06.xlsx</a>, <a href="https://github.com/imioim/h2study/blob/main/data/00_source/electrolysis_summary_2026-06.csv">electrolysis_summary_2026-06.csv</a>, <a href="https://github.com/imioim/h2study/blob/main/data/00_source/summarize_electrolysis.py">summarize_electrolysis.py</a></td></tr>
           <tr><td>그림 1-1, 보충자료 S1</td><td>유럽 수전해 사업 1,413건의 전원·연도·상태별 용량과 건수</td><td><a href="https://github.com/imioim/h2study/tree/main/figures/fig1-1">figures/fig1-1/</a> (fig1-1_data.xlsx, fig1-1_data.csv, make_fig1_1.py, PNG/PDF 국문·영문)</td></tr>
-          <tr><td>표 2-1, 보충자료 S2</td><td>유럽 50MW 이상 수전해 사업 78건의 특징과 근거</td><td><a href="https://github.com/imioim/h2study/blob/main/data/02_population_78/europe78_features_v2.xlsx">europe78_features_v2.xlsx</a></td></tr>
-          <tr><td>표 3-1, 표 4-2, 보충자료 S3</td><td>유럽 47건(분석 40건 + 제외 7건)의 코딩표와 근거, fsQCA 입력 소속값</td><td><a href="https://github.com/imioim/h2study/blob/main/data/01_european_cases/european_cases_coding_v6.xlsx">european_cases_coding_v6.xlsx</a>, <a href="https://github.com/imioim/h2study/blob/main/data/01_european_cases/fsqca_input_v7.csv">fsqca_input_v7.csv</a></td></tr>
-          <tr><td>표 4-1~4-5, 보충자료 S4</td><td>fsQCA 실행 스크립트(필요조건, 진리표, 세 가지 해, 중단의 해, 강건성 실행 (a)~(j))와 출력 원문</td><td><a href="https://github.com/imioim/h2study/blob/main/data/01_european_cases/fsqca_run_v7.R">fsqca_run_v7.R</a>, <a href="https://github.com/imioim/h2study/blob/main/data/01_european_cases/result_v7.txt">result_v7.txt</a></td></tr>
-          <tr><td>그림 4-1</td><td>핵심 조합 소속값 대 성립 소속값</td><td><a href="https://github.com/imioim/h2study/tree/main/figures/fig4-1">figures/fig4-1/</a> (make_fig4_1.py, PNG/PDF 국문·영문), <a href="https://github.com/imioim/h2study/blob/main/data/01_european_cases/xyplot_core_v7_data.csv">xyplot_core_v7_data.csv</a></td></tr>
-          <tr><td>표 3-2, 표 5-1, 보충자료 S5</td><td>한국 재생전력 수전해 사업 16건의 코딩표(유럽 척도)와 근거</td><td><a href="https://github.com/imioim/h2study/blob/main/data/03_korea/korea_coding_tables_v3.xlsx">korea_coding_tables_v3.xlsx</a></td></tr>
+          <tr><td>표 2-1, 보충자료 S2</td><td>유럽 50MW 이상 수전해 사업 89건의 특징과 근거</td><td><a href="https://github.com/imioim/h2study/blob/main/data/02_population_78/europe78_features_v2.xlsx">europe78_features_v2.xlsx</a></td></tr>
+          <tr><td>표 3-1, 표 4-2, 보충자료 S3</td><td>유럽 57건(분석 45건, 제외 9건, 강건성 검정용 3건)의 코딩표와 근거, fsQCA 입력 소속값, 구상·타당성 조사 단계 69건의 선별 결과</td><td><a href="https://github.com/imioim/h2study/blob/main/data/01_european_cases/european_cases_coding_v7.xlsx">european_cases_coding_v7.xlsx</a>, <a href="https://github.com/imioim/h2study/blob/main/data/01_european_cases/fsqca_input_v8.csv">fsqca_input_v8.csv</a></td></tr>
+          <tr><td>표 4-1~4-5, 보충자료 S4</td><td>fsQCA 실행 스크립트(필요조건, 진리표, 세 가지 해, 중단의 해, 단계별 분석, 강건성 실행)와 출력 원문</td><td><a href="https://github.com/imioim/h2study/blob/main/data/01_european_cases/fsqca_run_v8.R">fsqca_run_v8.R</a>, <a href="https://github.com/imioim/h2study/blob/main/data/01_european_cases/result_v8.txt">result_v8.txt</a></td></tr>
+          <tr><td>그림 4-1</td><td>중단의 해 소속값 대 중단 소속값</td><td><a href="https://github.com/imioim/h2study/tree/main/figures/fig4-1">figures/fig4-1/</a> (make_fig4_1.py, PNG/PDF 국문·영문), <a href="https://github.com/imioim/h2study/blob/main/data/01_european_cases/xyplot_nout_v8_data.csv">xyplot_nout_v8_data.csv</a></td></tr>
+          <tr><td>표 3-2, 표 5-1, 보충자료 S5</td><td>한국 재생전력 수전해 사업 16건의 코딩표(유럽 척도)와 근거</td><td><a href="https://github.com/imioim/h2study/blob/main/data/03_korea/korea_coding_tables_v5.xlsx">korea_coding_tables_v5.xlsx</a></td></tr>
           <tr><td>1.1절, 5.2절</td><td>해상풍력 발전사업허가 106건 36,132MW(전기위원회 허가대장, 2026.10.28)</td><td><a href="https://github.com/imioim/h2study/blob/main/data/03_korea/offshore_permits_list_2026-10.csv">offshore_permits_list_2026-10.csv</a></td></tr>
         </tbody>
       </table>
@@ -316,7 +315,7 @@ footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--muted);f
     <h3>재현</h3>
     <pre># fsQCA (R 4.2 이상, QCA 패키지 3.20 이상)
 cd data/01_european_cases
-Rscript fsqca_run_v7.R            # result_v7.txt, xyplot_core_v7.{pdf,png}, xyplot_core_v7_data.csv
+Rscript fsqca_run_v8.R            # result_v8.txt, xyplot_nout_v8.{pdf,png}, xyplot_nout_v8_data.csv
 
 # 1.1절 세계 집계 (Python 3.9 이상, openpyxl)
 cd data/00_source
@@ -330,7 +329,7 @@ python make_fig1_1.py --lang en   # 영문
 # 그림 4-1 (R 스크립트 실행 뒤; Python 3.9 이상, pandas, matplotlib)
 cd figures/fig4-1
 python make_fig4_1.py             # 국문·영문</pre>
-    <p class="note">보정 기준은 논문 표 3-1과 보충자료 S3, 한국 사례의 보정 규칙은 korea_coding_tables_v3.xlsx의 '코딩기준_v3' 시트와 보충자료 S5에 있다. fsqca_input_v7.csv의 <code>OUT</code>은 상업 규모 성립(실증 0.4), <code>OUT_v6</code>은 이전 보정(실증 0.6)으로 강건성 검정 (a)에 쓴다.</p>
+    <p class="note">보정 기준은 논문 표 3-1과 보충자료 S3, 한국 사례의 보정 규칙은 korea_coding_tables_v5.xlsx의 '코딩기준_v3' 시트와 보충자료 S5에 있다. fsqca_input_v8.csv의 <code>OUT</code>은 상업 규모 성립(실증 0.4), <code>OUT_v6</code>은 실증 0.6 보정, LOCAL은 종전의 현지 수요 척도, SUPPORT_opex는 지원 수단 유형 보정으로 단계별 분석과 강건성 검정에 쓴다. exclude_candidate는 0 본 분석, 1 제외, 2 강건성 검정 전용, 3 확인 대기다.</p>
 
     <h3>이용 조건</h3>
     <ul class="small">
@@ -342,15 +341,15 @@ python make_fig4_1.py             # 국문·영문</pre>
 
   <section id="cite">
     <h2>인용</h2>
-    <p class="small">임정혁 (2026). 유럽 해상풍력 연계 수전해 사업의 성립 조건과 한국 수소정책에의 함의 — 사례 40건의 퍼지셋 질적비교분석(fsQCA). 게재 전 공개 원고(국문 v4.1), 아주대학교 대학원 과학기술정책학과. https://github.com/imioim/h2study</p>
+    <p class="small">임정혁 (2026). 유럽 해상풍력 연계 수전해 사업의 성립 조건과 한국 수소정책에의 함의 — 사례 45건의 퍼지셋 질적비교분석(fsQCA). 게재 전 공개 원고(국문 v5.0), 아주대학교 대학원 과학기술정책학과. https://github.com/imioim/h2study</p>
     <details>
       <summary>BibTeX</summary>
 <pre>@unpublished{im2026offshore,
   author = {Im, Junghyuk},
-  title  = {Conditions for the Realization of Offshore-Wind-Coupled Electrolysis Projects in Europe and Implications for Korea's Hydrogen Policy: An fsQCA of 40 Cases},
+  title  = {Conditions for the Realization of Offshore-Wind-Coupled Electrolysis Projects in Europe and Implications for Korea's Hydrogen Policy: An fsQCA of 45 Cases},
   year   = {2026},
   month  = {12},
-  note   = {Preprint, Korean version v4.1. Department of Science and Technology Policy, Graduate School, Ajou University},
+  note   = {Preprint, Korean version v5.0. Department of Science and Technology Policy, Graduate School, Ajou University},
   url    = {https://github.com/imioim/h2study}
 }</pre>
     </details>
@@ -361,7 +360,7 @@ python make_fig4_1.py             # 국문·영문</pre>
 <footer>
   <div class="wrap">
     <p>임정혁 · 아주대학교 대학원 과학기술정책학과 · <a href="mailto:imioim@naver.com">imioim@naver.com</a> · <a href="https://github.com/imioim/h2study">github.com/imioim/h2study</a><br>
-    본문과 그림: CC BY 4.0. 마지막 갱신 2026-12-15.</p>
+    본문과 그림: CC BY 4.0. 마지막 갱신 2026-12-17.</p>
   </div>
 </footer>
 </body>

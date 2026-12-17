@@ -2,7 +2,7 @@
 509,"Hyoffwind Zeebrugge, expansion",BEL,Concept,75.0,100MW (phase 2: 75 MW),,H2,Zeebrugge,소식 없음,2026-12-17 검색에서 2026-06-30 이전 중단·보류·허가 불허 발표를 찾지 못함,제외: 판정 불가,2026-12-17
 1646,HydrGEN I,DEU,Concept,100.0,100 MW,,Ammonia,Weser-Ems,소식 없음,2026-12-17 검색에서 2026-06-30 이전 중단·보류·허가 불허 발표를 찾지 못함,제외: 판정 불가,2026-12-17
 3327,"H2APEX Lubmin, phase 2",DEU,Concept,500.0,600MW (phase 2: 500 MW),,H2,Lubmin,진행 중,위와 같음,제외: 진행 중,2026-12-17
-1805,Nordsee Two Offshore Wind Farm,DEU,Feasibility study,4.0,4MW,2027.0,H2,Aprox location of Nordsee Two Offshore Wind Farm,진행 중,"EU 혁신기금 N2OWF(9,600만 유로), 풍력단지 2026 건설",제외: 진행 중,2026-12-17
+1805,Nordsee Two Offshore Wind Farm,DEU,Feasibility study,4.0,4MW,2027.0,H2,Aprox location of Nordsee Two Offshore Wind Farm,확인 보류,"EU 혁신기금 N2OWF(9,600만 유로), 풍력단지 2026 건설. 검토 의견이 든 CINEA 워크숍 자료(2025-05-07)는 열람하지 못했고, CINEA 2025-11 기사에는 수소 언급 없음","본 분석 제외(확인 대기), 강건성 검정에만 포함(fsqca_input_v8.csv exclude_candidate 3)",2026-12-17
 1191,AquaVentus (completion),DEU,Concept,9972.0,10GW (phase 2-3: 9972MW),2035.0,H2,Heligoland,소식 없음,2026-12-17 검색에서 2026-06-30 이전 중단·보류·허가 불허 발표를 찾지 못함,제외: 판정 불가,2026-12-17
 1973,Wilhelmshaven - VoltH2,DEU,Feasibility study,100.0,100MW,2027.0,H2,Wilhelmshaven,진행 중,"VoltH2 독일 사업, 중단 발표 없음",제외: 진행 중,2026-12-17
 888,"AquaPrimus (AquaVentus, phase 1), Helgoland",DEU,Feasibility study,28.0,28MW,2027.0,H2,Heligoland,소식 없음,2026-12-17 검색에서 2026-06-30 이전 중단·보류·허가 불허 발표를 찾지 못함,제외: 판정 불가,2026-12-17
@@ -29,8 +29,8 @@
 1812,"Tees Green Hydrogen, phase 2",GBR,Feasibility study,120.0,120 MW,2030.0,H2,Tees Valley,소식 없음,1단계(HAR1) 진행 중; 2단계 자체의 중단·보류 발표 없음,제외: 판정 불가,2026-12-17
 1755,Eneus Energy Hammars Hill,GBR,Feasibility study,12.9,12.9 MW,2030.0,Ammonia,Woodwick,소식 없음,2026-12-17 검색에서 2026-06-30 이전 중단·보류·허가 불허 발표를 찾지 못함,제외: 판정 불가,2026-12-17
 1361,Northern Horizons wind project,GBR,Concept,,,2030.0,Various,Scottish North Sea,소식 없음,2026-12-17 검색에서 2026-06-30 이전 중단·보류·허가 불허 발표를 찾지 못함,제외: 판정 불가,2026-12-17
-1393,"Herne Bay, Kent",GBR,Concept,32.558733401430025,8-9t H2/d production,2027.0,H2,Herne Bay,소식 없음,2026-12-17 검색에서 2026-06-30 이전 중단·보류·허가 불허 발표를 찾지 못함,제외: 판정 불가,2026-12-17
-1342,Flotta Hydrogen Hub,GBR,Feasibility study,,,,H2,Flotta,소식 없음,2026-12-17 검색에서 2026-06-30 이전 중단·보류·허가 불허 발표를 찾지 못함,제외: 판정 불가,2026-12-17
+1393,"Herne Bay, Kent",GBR,Concept,32.558733401430025,8-9t H2/d production,2027.0,H2,Herne Bay,중단 확인,"켄트주의회(Kent County Council) Growing Places Fund 대출 보고(2024): 재생전력 공급 문제로 사업 추진 불가, 대출 미집행. Vattenfall Kentish Flats 육상 변전소 직결, 2019년 신청서에 TfL 버스 공급 계약","편입: 취소(0), OFFTAKE 1, SUPPORT 0.55, 사유 재생전력 조달",2026-12-17
+1342,Flotta Hydrogen Hub,GBR,Feasibility study,,,,H2,Flotta,보류 확인,"오크니 의회(Orkney Islands Council) 해상에너지 개발전략(2025-06) 23쪽: 2024년 보류, 수요처 불확실","편입: 보류(0.4), 사유 수요처 불확실",2026-12-17
 1308,Salamander,GBR,Concept,10.0,10MW,,H2,Peterhead,수소 옵션 철회,"Salamander 해상 EIA(2024-04) 대안 검토: St Fergus 수소 공급 옵션을 수요 불확실·기술 위험 이유로 제외, 전력 송전으로 확정","편입 권고: 취소(0), 사유 전력공급 전환",2026-12-17
 1048,"Humber H2ub (Green), phase 1",GBR,Feasibility study,120.0,120 MW,2029.0,H2,Killingholme Power Station,진행 중,"HAR2 후보, 건축 허가 2026-05",제외: 진행 중,2026-12-17
 1046,"Dolphyn 1, phase 2",GBR,Concept,90.0,100MW (phase 2: 90MW),2032.0,H2,15 km Southeast Aberdeen,소식 없음,2026-12-17 검색에서 2026-06-30 이전 중단·보류·허가 불허 발표를 찾지 못함,제외: 판정 불가,2026-12-17

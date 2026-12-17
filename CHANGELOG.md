@@ -8,6 +8,15 @@ dated notes in the coding table; the earlier v4/v5 coding of the 96-page study i
 
 ## 2.0.0 — 2026-12-17
 
+**Follow-up on the same day (no change to data values or results).**
+- `screening_concept_feasibility_2026-12.csv`: the verdict rows for Herne Bay (IEA 1393) and Flotta Hydrogen Hub
+  (IEA 1342) now record their admission and the primary sources (Kent County Council; Orkney Islands Council), and
+  the row for the Nordsee Two electrolyser (IEA 1805) records that it awaits confirmation and enters the robustness
+  runs only. The rows had been written before these cases were verified.
+- `paper/`: supplement rebuilt for the 45-case edition (S1–S6); the Korean manuscript PDF is replaced by the
+  45-case edition v5.0; the v4.1 files are removed.
+- `docs/index.html` and `docs/fig4-1_xyplot.png` aligned with the 45-case results.
+
 **Population (38 → 45 main cases).**
 - All 69 IEA concept/feasibility-stage European offshore-wind electrolysis records were checked against
   developer, government and permitting sources for a termination, suspension or permit refusal dated on or
